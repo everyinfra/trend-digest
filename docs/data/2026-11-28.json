@@ -1,0 +1,258 @@
+{
+ "version": 1,
+ "date": "2026-11-28",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Sat, Nov 28",
+ "keywords": [
+  "AI",
+  "agents",
+  "code"
+ ],
+ "sections": [
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1y7k1gb",
+     "source": "reddit/subreddit_posts",
+     "title": "Something bad happened to Heretic",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y7k1gb/something_bad_happened_to_heretic/",
+     "summary": "1 hour ago Heretic's author has archived the repository and posted a farewell message https://github.com/p-e-w/heretic/issues/601. I don't know if u/-p-e-w- will post or comment on it here (or if he's able to do so now)…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1364,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 203,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.4k upvotes · 203 comments · r/LocalLLaMA",
+     "why": "Developers relying on Heretic can read the author's farewell notice explaining why its repository was just archived.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "News"
+     }
+    },
+    {
+     "id": "reddit:1y7fupb",
+     "source": "reddit/subreddit_posts",
+     "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y7fupb/gguf_llm_models_with_hidden_malware_on_hugging/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 806,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 104,
+       "delta": null
+      }
+     ],
+     "metric_text": "806 upvotes · 104 comments · r/LocalLLaMA",
+     "why": "Developers downloading local GGUF weights from Hugging Face can check their exposure to malware affecting over 2,400 victims.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1y7kwv7",
+     "source": "reddit/subreddit_posts",
+     "title": "Google Released A Guide To Finetuning Gemma Models",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y7kwv7/google_released_a_guide_to_finetuning_gemma_models/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 329,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 25,
+       "delta": null
+      }
+     ],
+     "metric_text": "329 upvotes · 25 comments · r/LocalLLaMA",
+     "why": "ML engineers adapting open weights can use Google's new guide to fine-tune Gemma models.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Resources"
+     }
+    },
+    {
+     "id": "reddit:1y7l3oy",
+     "source": "reddit/subreddit_posts",
+     "title": "Are experienced data scientists becoming some of the biggest beneficiaries of the AI coding revolution? [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1y7l3oy/are_experienced_data_scientists_becoming_some_of/",
+     "summary": "I've been working in data science for around 12 years, and something I've increasingly noticed is how much more powerful my existing skill set has become with AI-assisted software development. Historically, one of the b…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 24,
+       "delta": null
+      }
+     ],
+     "metric_text": "4 upvotes · 24 comments · r/MachineLearning",
+     "why": "Experienced data scientists can see how peers leverage AI-assisted coding to amplify their existing analytical workflows.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1y759os",
+     "source": "reddit/subreddit_posts",
+     "title": "Interested about self supervised learning for audio data [R]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1y759os/interested_about_self_supervised_learning_for/",
+     "summary": "I’ve spent about 2 decades in fiber sensing (distributed acoustic sensing) and applying it to almost every possible domain. I’ve been trying to develop a 2 stream approach of solving the industry’s biggest shortcomings…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 3,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 3,
+       "delta": null
+      }
+     ],
+     "metric_text": "3 upvotes · 3 comments · r/MachineLearning",
+     "why": "Audio ML researchers can inspect a two-stream self-supervised learning approach aimed at distributed acoustic sensing problems.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:895ea84045eb",
+     "source": "google_news/search",
+     "title": "AI agents are coming for big business",
+     "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
+     "summary": "AI agents are coming for big business. The tech industry has hailed agents, which can run autonomously and take over administrative chores from ...",
+     "metrics": [],
+     "metric_text": "Financial Times · 12h ago",
+     "why": "Enterprise builders can examine how autonomous AI agents are shifting to take over corporate administrative workflows.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Financial Times",
+      "published_at": "2026-11-28T08:25:11Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:2f0579a2e04a",
+     "source": "google_news/search",
+     "title": "Meta Muse Phone Calls: Our AI Agent Called Nespresso",
+     "url": "https://www.starkinsider.com/2026/11/meta-muse-ai-phone-call-human-or-agent.html",
+     "summary": "Clint's Meta Muse agent, Hailey, called Nespresso, then rang his cell and patched him through to a real rep. Did the rep know it was AI?",
+     "metrics": [],
+     "metric_text": "Stark Insider · 1h ago",
+     "why": "Voice agent developers can see a live test of Meta Muse calling Nespresso and patching through a human representative.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Stark Insider",
+      "published_at": "2026-11-28T19:09:18Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:96fcd83b2d87",
+     "source": "google_news/search",
+     "title": "Inside Browser-Native AI Agents for Mapping",
+     "url": "https://www.esri.com/en-us/software-engineering/blog/articles/browser-native-ai-agents",
+     "summary": "See how browser-native AI agents find relevant data, choose tools, and interact with maps through natural language.",
+     "metrics": [],
+     "metric_text": "Esri · 7h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Esri",
+      "published_at": "2026-11-28T13:24:20Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:4759b969c0be",
+     "source": "google_news/search",
+     "title": "The Rule Nobody Read: What I Learned About Engineers, AI Tools and Client Code",
+     "url": "https://vocal.media/journal/the-rule-nobody-read-what-i-learned-about-engineers-ai-tools-and-client-code",
+     "summary": "Banning AI coding tools does not stop people using them, it only hides it, so here is the short set of rules a team will actually keep.",
+     "metrics": [],
+     "metric_text": "Vocal · 4h ago",
+     "why": "Engineering leads can adopt a practical set of AI coding governance rules that teams actually follow on client code.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Vocal",
+      "published_at": "2026-11-28T15:44:11Z",
+      "keyword": "AI coding tools"
+     }
+    },
+    {
+     "id": "gnews:ad85341f8135",
+     "source": "google_news/search",
+     "title": "AI Code Review Tools: $24 a Seat vs $1 a Credit",
+     "url": "https://shattered.io/ai-code-review-tools-coderabbit-qodo-greptile-copilot-graphite-24-seat-vs-1-credit-2026/",
+     "summary": "Greptile sells prepaid credits at $1 each with no seat fee. Qodo sells pooled credit packs that start at $30 a month for about 19 reviews.",
+     "metrics": [],
+     "metric_text": "shattered.io · 5h ago",
+     "why": "Team leads evaluating AI code review can compare per-seat subscriptions against Greptile's $1 credits and Qodo's $30 packs.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "shattered.io",
+      "published_at": "2026-11-28T14:59:46Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.003502,
+  "failed": [
+   {
+    "source": "producthunt/trending",
+    "reason": "empty"
+   }
+  ]
+ },
+ "index_entry": {
+  "date": "2026-11-28",
+  "title": "EveryInfra Trend Digest · Sat, Nov 28",
+  "keywords": [
+   "AI",
+   "agents",
+   "code"
+  ],
+  "count": 10
+ }
+}
