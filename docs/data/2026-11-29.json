@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-11-29",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Sun, Nov 29",
+ "keywords": [
+  "agents",
+  "coding",
+  "skills"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:elementalsouls/Claude-BugHunter",
+     "source": "github/trending",
+     "title": "elementalsouls/Claude-BugHunter",
+     "url": "https://github.com/elementalsouls/Claude-BugHunter",
+     "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure…",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 1,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 28421,
+       "delta": 1219
+      }
+     ],
+     "metric_text": "★ 28,421 (+1,219 today) · Python",
+     "why": "Security testers using Claude Code get ready-made slash commands and vulnerability patterns to audit enterprise infrastructure.",
+     "extra": {
+      "platform": "github",
+      "rank": 1,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:obra/superpowers",
+     "source": "github/trending",
+     "title": "obra/superpowers",
+     "url": "https://github.com/obra/superpowers",
+     "summary": "An agentic skills framework & software development methodology that works.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 2,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 329800,
+       "delta": 825
+      }
+     ],
+     "metric_text": "★ 329,800 (+825 today) · Shell",
+     "why": "Software builders looking for structured AI workflows get a reusable methodology for agent-driven development.",
+     "extra": {
+      "platform": "github",
+      "rank": 2,
+      "language": "Shell"
+     }
+    },
+    {
+     "id": "github:HKUDS/CLI-Anything",
+     "source": "github/trending",
+     "title": "HKUDS/CLI-Anything",
+     "url": "https://github.com/HKUDS/CLI-Anything",
+     "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 3,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 68102,
+       "delta": 617
+      }
+     ],
+     "metric_text": "★ 68,102 (+617 today) · Python",
+     "why": "Developers building tool-using agents can turn standard applications into command-line interfaces that autonomous systems operate natively.",
+     "extra": {
+      "platform": "github",
+      "rank": 3,
+      "language": "Python"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:pulldog",
+     "source": "producthunt/trending",
+     "title": "Pulldog",
+     "url": "https://www.producthunt.com/products/pulldog",
+     "summary": "All your PRs. In your pocket.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Engineers away from their desks can monitor and manage their code pull requests directly from a mobile device.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:earth-now",
+     "source": "producthunt/trending",
+     "title": "Earth Now",
+     "url": "https://www.producthunt.com/products/earth-now",
+     "summary": "The real Earth, right now, as your Mac's wallpaper",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Mac users can display live views of the planet right on their desktop background.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:yalqen-browser",
+     "source": "producthunt/trending",
+     "title": "Yalqen Browser",
+     "url": "https://www.producthunt.com/products/yalqen-browser",
+     "summary": "An open-source Arc alternative built for developers",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Developers seeking an open-source workspace browser get a customizable alternative to Arc tailored for coding workflows.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1y82vb1",
+     "source": "reddit/subreddit_posts",
+     "title": "[Inkling-2-Mini-3D-Coder] Better 3D scenes with up to 86.8% fewer tokens",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y82vb1/inkling2mini3dcoder_better_3d_scenes_with_up_to/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 557,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 84,
+       "delta": null
+      }
+     ],
+     "metric_text": "557 upvotes · 84 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "New Model"
+     }
+    },
+    {
+     "id": "reddit:1y8bk3b",
+     "source": "reddit/subreddit_posts",
+     "title": "This PCIe 5.0 Expansion Card Turns A Single x16 Slot Into Four GPU Connections, Opening Up New Possibilities For Local AI Rigs",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y8bk3b/this_pcie_50_expansion_card_turns_a_single_x16/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 400,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 101,
+       "delta": null
+      }
+     ],
+     "metric_text": "400 upvotes · 101 comments · r/LocalLLaMA",
+     "why": "Local AI builders with limited motherboard lanes can run four GPUs from a single PCIe 5.0 x16 slot.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "News"
+     }
+    },
+    {
+     "id": "reddit:1y8ks0w",
+     "source": "reddit/subreddit_posts",
+     "title": "Three LLMs hand-wrote every weight of a chess neural net with zero training. Best reached ~3,000 Elo [P]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1y8ks0w/three_llms_handwrote_every_weight_of_a_chess/",
+     "summary": "https://x.com/JackYuan35/status/2127094713996247069?s=20 I gave Claude, GPT and Gemini one rule: build a chess engine whose position evaluation is a neural network, but no training, no fitting, no auto-tuning. They had…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 52,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 28,
+       "delta": null
+      }
+     ],
+     "metric_text": "52 upvotes · 28 comments · r/MachineLearning",
+     "why": "Machine learning researchers can inspect how frontier language models manually authored neural network weights to reach roughly 3,000 Elo without training.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Project"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:a179376d8815",
+     "source": "google_news/search",
+     "title": "Meta Muse’s Black Friday Test Shows AI Agents Need Retailer Approval",
+     "url": "https://www.forbes.com/sites/maureenkerr/2026/11/29/meta-muses-black-friday-test-shows-ai-agents-need-retailer-approval/",
+     "summary": "Meta Muse, a personal AI agent from Meta, recently launched in the U.S. and the U.K., testing how retailers handle AI shopping agents.",
+     "metrics": [],
+     "metric_text": "Forbes · 2h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Forbes",
+      "published_at": "2026-11-29T18:34:43Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:08e03dbf3c02",
+     "source": "google_news/search",
+     "title": "Why giving AI agents more data can actually make them less reliable",
+     "url": "https://thenewstack.io/ai-agent-data-reliability/",
+     "summary": "More data makes AI agents less reliable. Discover why relevance beats large context windows and how to engineer better agent retrieval.",
+     "metrics": [],
+     "metric_text": "The New Stack · 6h ago",
+     "why": "Engineers designing retrieval pipelines learn how to prioritize data relevance over massive context windows to keep agents accurate.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "The New Stack",
+      "published_at": "2026-11-29T15:04:19Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:479e95e1756f",
+     "source": "google_news/search",
+     "title": "Best Free AI for Coding in 2026: DeepSeek V4 Pro, Qwen 3.6 & Kimi K2.6 Tested",
+     "url": "https://felloai.com/best-free-ai-for-coding/",
+     "summary": "The 3 Best Free AI Models for Coding in 2026 · 1. DeepSeek V4 Pro, Best Free AI for Coding Overall · 2. Kimi K3.1 Pro and Free K2.6, Best for ...",
+     "metrics": [],
+     "metric_text": "Fello AI · 3h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Fello AI",
+      "published_at": "2026-11-29T17:39:19Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-11-29",
+  "title": "EveryInfra Trend Digest · Sun, Nov 29",
+  "keywords": [
+   "agents",
+   "coding",
+   "skills"
+  ],
+  "count": 12
+ }
+}
