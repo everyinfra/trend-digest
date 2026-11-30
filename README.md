@@ -262,6 +262,12 @@ the reason goes to stderr), or for `--kind weekly` with `not enough history for 
 `n8n/` has two workflows that use only built-in n8n nodes: GitHub trending to Discord once a day,
 and new posts from one subreddit to Discord every 15 minutes. See [n8n/README.md](n8n/README.md).
 
+<!-- company-info -->
+## Company
+
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com)
+<!-- /company-info -->
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
