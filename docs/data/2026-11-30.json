@@ -1,0 +1,522 @@
+{
+ "version": 1,
+ "date": "2026-11-30",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Mon, Nov 30",
+ "keywords": [
+  "AI agents",
+  "Qwen4",
+  "Cursor"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:jingyaogong/minimind",
+     "source": "github/trending",
+     "title": "jingyaogong/minimind",
+     "url": "https://github.com/jingyaogong/minimind",
+     "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 73791,
+       "delta": 681
+      }
+     ],
+     "metric_text": "★ 73,791 (+681 today) · Python",
+     "why": "Developers learning language model training can build a small 64M parameter model from scratch in just two hours.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:cursor/plugins",
+     "source": "github/trending",
+     "title": "cursor/plugins",
+     "url": "https://github.com/cursor/plugins",
+     "summary": "Cursor plugin specification and official plugins",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 5,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 20662,
+       "delta": 247
+      }
+     ],
+     "metric_text": "★ 20,662 (+247 today) · TypeScript",
+     "why": "Developers extending the Cursor editor can reference the official specification and existing TypeScript plugins.",
+     "extra": {
+      "platform": "github",
+      "rank": 5,
+      "language": "TypeScript"
+     }
+    },
+    {
+     "id": "github:firecrawl/firecrawl",
+     "source": "github/trending",
+     "title": "firecrawl/firecrawl",
+     "url": "https://github.com/firecrawl/firecrawl",
+     "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 6,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 213860,
+       "delta": 794
+      }
+     ],
+     "metric_text": "★ 213,860 (+794 today) · TypeScript",
+     "why": "Agent developers can connect their AI systems to live web data and the Alexandria knowledge library.",
+     "extra": {
+      "platform": "github",
+      "rank": 6,
+      "language": "TypeScript"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:fastn-ai",
+     "source": "producthunt/trending",
+     "title": "fastn",
+     "url": "https://www.producthunt.com/products/fastn-ai",
+     "summary": "AI agents build integrations your customers can customize",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "SaaS teams can offer customer-customizable product integrations built by AI agents.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:episode-2",
+     "source": "producthunt/trending",
+     "title": "Episode",
+     "url": "https://www.producthunt.com/products/episode-2",
+     "summary": "Import Claude or Figma pages and A/B test them live",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Designers and frontend developers can import pages from Claude or Figma to run live A/B tests.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:trophy-1-0",
+     "source": "producthunt/trending",
+     "title": "Trophy 2.0",
+     "url": "https://www.producthunt.com/products/trophy-1-0",
+     "summary": "AI lifecycle marketing agents for consumer apps",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Consumer app teams can deploy AI agents to automate lifecycle marketing campaigns.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1y9gsrf",
+     "source": "reddit/subreddit_posts",
+     "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal.",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+     "summary": "Another source: https://www.freepressjournal.in/bhopal/41-year-old-german-it-engineer-found-dead-inside-locked-room-in-bhopal-police-probe-circumstances-and-possible-marital-discord",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1624,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 354,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.6k upvotes · 354 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "News"
+     }
+    },
+    {
+     "id": "reddit:1y9fk0i",
+     "source": "reddit/subreddit_posts",
+     "title": "Qwen4-4B, 27B and 35B-A3B spotted across multiple inference engines. A compilation of everything we know so far.",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9fk0i/qwen44b_27b_and_35ba3b_spotted_across_multiple/",
+     "summary": "**qwen4-4b, 27b and 35b-a3b spotted in multiple PRs!!** so i was going through some github prs and apparently there's a lot of qwen4 stuff popping up across sglang, openvino, rocm etc. so far these are the variants i co…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 585,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 220,
+       "delta": null
+      }
+     ],
+     "metric_text": "585 upvotes · 220 comments · r/LocalLLaMA",
+     "why": "Local LLM users can track upcoming Qwen4 model variants spotted in sglang, openvino, and rocm pull requests.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "New Model"
+     }
+    },
+    {
+     "id": "reddit:1y90cix",
+     "source": "reddit/subreddit_posts",
+     "title": "AAAI 2027 Decisions [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1y90cix/aaai_2027_decisions_d/",
+     "summary": "I opened a thread about upcoming results at AAAI '27. Wishing you all the best, guys.",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 77,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 120,
+       "delta": null
+      }
+     ],
+     "metric_text": "77 upvotes · 120 comments · r/MachineLearning",
+     "why": "Machine learning researchers awaiting AAAI 2027 paper results can compare decision statuses with peers.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:1b819ce6dafb",
+     "source": "google_news/search",
+     "title": "Amazon takes another shot at productivity software, this time with AI agents",
+     "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+     "summary": "Amazon claims the AI agents will help productivity by performing tasks, such as keeping track of a project's progress and previously made ...",
+     "metrics": [],
+     "metric_text": "Ars Technica · 7h ago",
+     "why": "Enterprise teams can evaluate Amazon's new AI agents designed to track project progress and past decisions.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Ars Technica",
+      "published_at": "2026-11-30T20:13:36Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:1ead9ef20f2b",
+     "source": "google_news/search",
+     "title": "Govern AI agents for GKE with Agent Gateway",
+     "url": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway",
+     "summary": "GKE gives AI engineering teams the flexibility to scale open-source frameworks, custom reasoning loops, and specialized toolchains. Running ...",
+     "metrics": [],
+     "metric_text": "Google Cloud · 10h ago",
+     "why": "AI engineering teams running workloads on GKE can govern open-source frameworks and custom toolchains.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Google Cloud",
+      "published_at": "2026-11-30T17:13:07Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:97af748c920c",
+     "source": "google_news/search",
+     "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+     "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+     "summary": "Attackers are spreading self-propagating malware by targeting AI coding assistants and developer repositories via poisoned coding-agent ...",
+     "metrics": [],
+     "metric_text": "Dark Reading · 11h ago",
+     "why": "Developers using AI coding assistants can learn how self-propagating malware is spreading across 400+ repositories.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Dark Reading",
+      "published_at": "2026-11-30T16:12:38Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": {
+  "repos": [
+   {
+    "id": "github:elementalsouls/Claude-BugHunter",
+    "source": "github/trending",
+    "title": "elementalsouls/Claude-BugHunter",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+9,014 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:obra/superpowers",
+    "source": "github/trending",
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+5,185 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:firecrawl/firecrawl",
+    "source": "github/trending",
+    "title": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+4,979 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:XiaoYouChR/Ghost-Downloader-3",
+    "source": "github/trending",
+    "title": "XiaoYouChR/Ghost-Downloader-3",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+4,821 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:cathrynlavery/diagram-design",
+    "source": "github/trending",
+    "title": "cathrynlavery/diagram-design",
+    "url": "https://github.com/cathrynlavery/diagram-design",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+4,372 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:zhouxiaoka/autoclip",
+    "source": "github/trending",
+    "title": "zhouxiaoka/autoclip",
+    "url": "https://github.com/zhouxiaoka/autoclip",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+4,259 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:HKUDS/CLI-Anything",
+    "source": "github/trending",
+    "title": "HKUDS/CLI-Anything",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+4,236 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:mvanhorn/last30days-skill",
+    "source": "github/trending",
+    "title": "mvanhorn/last30days-skill",
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+4,156 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:mjmirza/app-store-compliance",
+    "source": "github/trending",
+    "title": "mjmirza/app-store-compliance",
+    "url": "https://github.com/mjmirza/app-store-compliance",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+4,032 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:jingyaogong/minimind",
+    "source": "github/trending",
+    "title": "jingyaogong/minimind",
+    "url": "https://github.com/jingyaogong/minimind",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+3,650 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   }
+  ],
+  "posts": [
+   {
+    "id": "reddit:1y5ysad",
+    "source": "reddit/subreddit_posts",
+    "title": "Reuters confirms: Cutting off distillation and compute works and slows down Chinese Models massively",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y5ysad/reuters_confirms_cutting_off_distillation_and/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "439 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   },
+   {
+    "id": "reddit:1y51h3b",
+    "source": "reddit/subreddit_posts",
+    "title": "Is it true that even best open models are behind Haiku",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y51h3b/is_it_true_that_even_best_open_models_are_behind/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "401 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   },
+   {
+    "id": "reddit:1y9gsrf",
+    "source": "reddit/subreddit_posts",
+    "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal.",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "354 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   },
+   {
+    "id": "reddit:1y750i6",
+    "source": "reddit/subreddit_posts",
+    "title": "Poll: why do YOU use abliterated / uncensored models?",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y750i6/poll_why_do_you_use_abliterated_uncensored_models/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "296 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   },
+   {
+    "id": "reddit:1y8z4uo",
+    "source": "reddit/subreddit_posts",
+    "title": "What do you think about claims that \"Open Weight models have plateaued since anti-distilling measures\" ?",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y8z4uo/what_do_you_think_about_claims_that_open_weight/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "280 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   }
+  ],
+  "repos_label": "Most stars gained this week",
+  "start": "2026-11-24",
+  "end": "2026-11-30",
+  "days": 7
+ },
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-11-30",
+  "title": "EveryInfra Trend Digest · Mon, Nov 30",
+  "keywords": [
+   "AI agents",
+   "Qwen4",
+   "Cursor"
+  ],
+  "count": 12
+ }
+}
