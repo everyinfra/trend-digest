@@ -1,0 +1,285 @@
+{
+ "version": 1,
+ "date": "2026-12-02",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Wed, Dec 2",
+ "keywords": [
+  "AI",
+  "agents",
+  "open source"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:nginx/nginx",
+     "source": "github/trending",
+     "title": "nginx/nginx",
+     "url": "https://github.com/nginx/nginx",
+     "summary": "The official NGINX Open Source repository.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 7,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 34210,
+       "delta": 130
+      }
+     ],
+     "metric_text": "★ 34,210 (+130 today) · C",
+     "why": "System administrators who run web servers or reverse proxies can grab the official source code directly.",
+     "extra": {
+      "platform": "github",
+      "rank": 7,
+      "language": "C"
+     }
+    },
+    {
+     "id": "github:openvinotoolkit/openvino",
+     "source": "github/trending",
+     "title": "openvinotoolkit/openvino",
+     "url": "https://github.com/openvinotoolkit/openvino",
+     "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 8,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 13545,
+       "delta": 157
+      }
+     ],
+     "metric_text": "★ 13,545 (+157 today) · C++",
+     "why": "Engineers deploying AI models can optimize and run inference with a C++ toolkit.",
+     "extra": {
+      "platform": "github",
+      "rank": 8,
+      "language": "C++"
+     }
+    },
+    {
+     "id": "github:cathrynlavery/diagram-design",
+     "source": "github/trending",
+     "title": "cathrynlavery/diagram-design",
+     "url": "https://github.com/cathrynlavery/diagram-design",
+     "summary": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 9,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 77509,
+       "delta": 807
+      }
+     ],
+     "metric_text": "★ 77,509 (+807 today) · HTML",
+     "why": "Developers using AI coding assistants can generate 54 self-contained HTML and SVG diagrams without shadows or Mermaid.",
+     "extra": {
+      "platform": "github",
+      "rank": 9,
+      "language": "HTML"
+     }
+    },
+    {
+     "id": "github:mvanhorn/last30days-skill",
+     "source": "github/trending",
+     "title": "mvanhorn/last30days-skill",
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "summary": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 10,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 79250,
+       "delta": 691
+      }
+     ],
+     "metric_text": "★ 79,250 (+691 today) · Python",
+     "why": "Developers building AI agents can pull multi-platform research across six sources into a synthesized summary.",
+     "extra": {
+      "platform": "github",
+      "rank": 10,
+      "language": "Python"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1yaa0d8",
+     "source": "reddit/subreddit_posts",
+     "title": "Introducing Amazon Ergo",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaa0d8/introducing_amazon_ergo/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1037,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 270,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.0k upvotes · 270 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "New Model"
+     }
+    },
+    {
+     "id": "reddit:1ya5r2v",
+     "source": "reddit/subreddit_posts",
+     "title": "BEN3: State of the Art MIT Background Removal Model",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ya5r2v/ben3_state_of_the_art_mit_background_removal_model/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1022,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 112,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.0k upvotes · 112 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "New Model"
+     }
+    },
+    {
+     "id": "reddit:1ya8kym",
+     "source": "reddit/subreddit_posts",
+     "title": "TMLR is changing their review process [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1ya8kym/tmlr_is_changing_their_review_process_d/",
+     "summary": "Full post All authors must explain how each paper fits their broader research agenda. TMLR will expect more ambitious projects and encourage interactive public-facing research artifacts. Anonymity restrictions for those…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 89,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 16,
+       "delta": null
+      }
+     ],
+     "metric_text": "89 upvotes · 16 comments · r/MachineLearning",
+     "why": "Researchers submitting papers learn about new expectations for broader research agendas, ambitious work, and interactive public artifacts.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Discussion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:25739771bd0f",
+     "source": "google_news/search",
+     "title": "Legal responsibility for AI agents: Who answers when an agent acts alone?",
+     "url": "https://iapp.org/resources/article/legal-responsibility-for-ai-agents-who-answers-when-an-agent-acts-alone-",
+     "summary": "In May 2026, Singapore's Infocomm Media Development Authority published a discussion paper on legal responsibility for AI agents. The paper came ...",
+     "metrics": [],
+     "metric_text": "IAPP · 1h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "IAPP",
+      "published_at": "2026-12-02T10:21:04Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:b2042baa86f4",
+     "source": "google_news/search",
+     "title": "The Future of Work at Startups: Managing AI Agents",
+     "url": "https://www.wsj.com/pro/venture-capital/the-future-of-work-at-startups-managing-ai-agents-ac542c4b",
+     "summary": "Good day. Today's top startups are building companies where everyone, to some extent, will be a manager—just not necessarily of people.",
+     "metrics": [],
+     "metric_text": "WSJ · 4h ago",
+     "why": "Startup builders can see how top companies treat every employee as a manager of AI agents rather than people.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "WSJ",
+      "published_at": "2026-12-02T06:59:45Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:fe20c6c47e3a",
+     "source": "google_news/search",
+     "title": "Mission Cloud, a CDW Company, Launches AI-DLC Services to Help Companies Get Real Returns from AI Coding Tools",
+     "url": "https://aithority.com/machine-learning/mission-cloud-a-cdw-company-launches-ai-dlc-services-to-help-companies-get-real-returns-from-ai-coding-tools/",
+     "summary": "",
+     "metrics": [],
+     "metric_text": "AiThority · 3h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "AiThority",
+      "published_at": "2026-12-02T08:05:41Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.003502,
+  "failed": [
+   {
+    "source": "producthunt/trending",
+    "reason": "empty"
+   }
+  ]
+ },
+ "index_entry": {
+  "date": "2026-12-02",
+  "title": "EveryInfra Trend Digest · Wed, Dec 2",
+  "keywords": [
+   "AI",
+   "agents",
+   "open source"
+  ],
+  "count": 10
+ }
+}
