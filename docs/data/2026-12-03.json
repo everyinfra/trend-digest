@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-03",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Thu, Dec 3",
+ "keywords": [
+  "AI agents",
+  "open-source",
+  "security"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:google-labs-code/stitch-skills",
+     "source": "github/trending",
+     "title": "google-labs-code/stitch-skills",
+     "url": "https://github.com/google-labs-code/stitch-skills",
+     "summary": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 11,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 16007,
+       "delta": 493
+      }
+     ],
+     "metric_text": "★ 16,007 (+493 today) · TypeScript",
+     "why": null,
+     "extra": {
+      "platform": "github",
+      "rank": 11,
+      "language": "TypeScript"
+     }
+    },
+    {
+     "id": "github:mjmirza/app-store-compliance",
+     "source": "github/trending",
+     "title": "mjmirza/app-store-compliance",
+     "url": "https://github.com/mjmirza/app-store-compliance",
+     "summary": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA,…",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 12,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 10848,
+       "delta": 399
+      }
+     ],
+     "metric_text": "★ 10,848 (+399 today) · Shell",
+     "why": "Mobile developers can check apps against 128 rejection patterns and 117 regulatory deadlines before store submission.",
+     "extra": {
+      "platform": "github",
+      "rank": 12,
+      "language": "Shell"
+     }
+    },
+    {
+     "id": "github:Tracer-Cloud/opensre",
+     "source": "github/trending",
+     "title": "Tracer-Cloud/opensre",
+     "url": "https://github.com/Tracer-Cloud/opensre",
+     "summary": "The open-source agent for CI/CD reliability.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 13,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 17895,
+       "delta": 366
+      }
+     ],
+     "metric_text": "★ 17,895 (+366 today) · Python",
+     "why": "DevOps engineers can deploy an open-source agent to improve CI/CD pipeline reliability.",
+     "extra": {
+      "platform": "github",
+      "rank": 13,
+      "language": "Python"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:hicreator",
+     "source": "producthunt/trending",
+     "title": "hiCreator",
+     "url": "https://www.producthunt.com/products/hicreator",
+     "summary": "Turn a product link into a signed influencer campaign",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Marketers and founders can generate signed influencer campaigns directly from a product URL.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:createos",
+     "source": "producthunt/trending",
+     "title": "CreateOS Sandbox OSS",
+     "url": "https://www.producthunt.com/products/createos",
+     "summary": "Open-source sandboxes for AI agents. Fast and secure.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": null,
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:dark-studio",
+     "source": "producthunt/trending",
+     "title": "Dark Studio",
+     "url": "https://www.producthunt.com/products/dark-studio",
+     "summary": "Turns AI agents into skilled video editors",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Video creators and developers can automate video editing workflows using AI agents.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1ybd6vd",
+     "source": "reddit/subreddit_posts",
+     "title": "Data point: Moderna says it doesn't trust cloud and is going local",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybd6vd/data_point_moderna_says_it_doesnt_trust_cloud_and/",
+     "summary": "Moderna is buying Nvidia-powered servers to post-train open-weight AI models in-house, after relying mostly on the cloud. CEO Stéphane Bancel: “If the moat is the human data… I want to make sure the human data doesn't l…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 729,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 126,
+       "delta": null
+      }
+     ],
+     "metric_text": "729 upvotes · 126 comments · r/LocalLLaMA",
+     "why": "Enterprise AI teams can see why a major pharma company is shifting from cloud to on-premise servers to protect proprietary data.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1ybh30x",
+     "source": "reddit/subreddit_posts",
+     "title": "I deleted Linux, nvidia.ko, CUDA, C, and libc and booted Qwen3.6-35B-A3B (64K ctx) bare-metal on an RTX 3090 from a single 528 KB pure assembly UEFI file (+44% vs llama.cpp CUDA)",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybh30x/i_deleted_linux_nvidiako_cuda_c_and_libc_and/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 683,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 139,
+       "delta": null
+      }
+     ],
+     "metric_text": "683 upvotes · 139 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Resources"
+     }
+    },
+    {
+     "id": "reddit:1yb24i7",
+     "source": "reddit/subreddit_posts",
+     "title": "Optimization Methods for Large-Scale Machine Learning",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yb24i7/optimization_methods_for_largescale_machine/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 19,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 8,
+       "delta": null
+      }
+     ],
+     "metric_text": "19 upvotes · 8 comments · r/MachineLearning",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:2782bc7412ac",
+     "source": "google_news/search",
+     "title": "Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business",
+     "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+     "summary": "Agent Identity gives AI agents their own distinct identity, with Scoped Access to define what each agent can access and do on behalf of an ...",
+     "metrics": [],
+     "metric_text": "Salesforce · 2h ago",
+     "why": "Enterprise architects can see how scoped access controls limit what autonomous agents can view and execute.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Salesforce",
+      "published_at": "2026-12-03T13:17:38Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:11f999b9eec2",
+     "source": "google_news/search",
+     "title": "AI agents learned to talk big in 2026",
+     "url": "https://www.itbrew.com/stories/ai-agents-learned-to-talk-big-in-2026",
+     "summary": "",
+     "metrics": [],
+     "metric_text": "IT Brew · 42m ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "IT Brew",
+      "published_at": "2026-12-03T14:52:52Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:b7e935251be1",
+     "source": "google_news/search",
+     "title": "Autonomous AI coding agents demand a new security strategy",
+     "url": "https://www.techtarget.com/news/autonomous-ai-coding-agents-demand-a-new-security-strategy/876252/",
+     "summary": "",
+     "metrics": [],
+     "metric_text": "TechTarget · 1h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "TechTarget",
+      "published_at": "2026-12-03T14:15:59Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-03",
+  "title": "EveryInfra Trend Digest · Thu, Dec 3",
+  "keywords": [
+   "AI agents",
+   "open-source",
+   "security"
+  ],
+  "count": 12
+ }
+}
