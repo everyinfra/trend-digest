@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-04",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Fri, Dec 4",
+ "keywords": [
+  "AI",
+  "agents",
+  "privacy"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:mattpocock/skills",
+     "source": "github/trending",
+     "title": "mattpocock/skills",
+     "url": "https://github.com/mattpocock/skills",
+     "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 1,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 339430,
+       "delta": 743
+      }
+     ],
+     "metric_text": "★ 339,430 (+743 today) · Shell",
+     "why": "Software engineers using AI agents can copy ready-made shell skills directly into their local workflow.",
+     "extra": {
+      "platform": "github",
+      "rank": 1,
+      "language": "Shell"
+     }
+    },
+    {
+     "id": "github:bitcoin/bitcoin",
+     "source": "github/trending",
+     "title": "bitcoin/bitcoin",
+     "url": "https://github.com/bitcoin/bitcoin",
+     "summary": "Bitcoin Core integration/staging tree",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 2,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 90990,
+       "delta": 47
+      }
+     ],
+     "metric_text": "★ 90,990 (+47 today) · C++",
+     "why": "C++ protocol developers can inspect the active integration branch for ongoing cryptocurrency client changes.",
+     "extra": {
+      "platform": "github",
+      "rank": 2,
+      "language": "C++"
+     }
+    },
+    {
+     "id": "github:thesysdev/openui",
+     "source": "github/trending",
+     "title": "thesysdev/openui",
+     "url": "https://github.com/thesysdev/openui",
+     "summary": "The Open Standard for Generative UI",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 3,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 17094,
+       "delta": 222
+      }
+     ],
+     "metric_text": "★ 17,094 (+222 today) · TypeScript",
+     "why": "TypeScript frontend builders can adopt a shared specification for rendering AI-generated interfaces.",
+     "extra": {
+      "platform": "github",
+      "rank": 3,
+      "language": "TypeScript"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:mai-image-2-3",
+     "source": "producthunt/trending",
+     "title": "MAI Transcribe 2.5",
+     "url": "https://www.producthunt.com/products/mai-image-2-3",
+     "summary": "Speech-to-text for 65 languages at $0.10 per audio hour",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": null,
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:google",
+     "source": "producthunt/trending",
+     "title": "Google Search Console AI Insights",
+     "url": "https://www.producthunt.com/products/google",
+     "summary": "Track your website's visibility in Google AI Search",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Site owners and SEO specialists can monitor how their pages appear inside AI-generated search results.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:notchy-2",
+     "source": "producthunt/trending",
+     "title": "Notchy",
+     "url": "https://www.producthunt.com/products/notchy-2",
+     "summary": "The notch Windows never had. Now it talks back.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Windows desktop users can add an interactive, voice-responsive notch interface to their screen.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1ycc36w",
+     "source": "reddit/subreddit_posts",
+     "title": "Qwen/Qwen4-35B-A3B · Hugging Face",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycc36w/qwenqwen435ba3b_hugging_face/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 4220,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 860,
+       "delta": null
+      }
+     ],
+     "metric_text": "4.2k upvotes · 860 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "New Model"
+     }
+    },
+    {
+     "id": "reddit:1ycdks7",
+     "source": "reddit/subreddit_posts",
+     "title": "Qwen4 35B A3B Uncensored",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycdks7/qwen4_35b_a3b_uncensored/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1530,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 163,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.5k upvotes · 163 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "New Model"
+     }
+    },
+    {
+     "id": "reddit:1ycgaic",
+     "source": "reddit/subreddit_posts",
+     "title": "Which phenomenal papers, blog articles, courses, books, dissertations have you gone through that proved pivotal for your research or engineering work in ML? [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1ycgaic/which_phenomenal_papers_blog_articles_courses/",
+     "summary": "The book Numerical Linear Algebra by Trefethen & Bau was a turning point in my career in understanding linear algebra that goes on beneath all the abstraction that I learned from Axler's book. It really helped many idea…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 80,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 15,
+       "delta": null
+      }
+     ],
+     "metric_text": "80 upvotes · 15 comments · r/MachineLearning",
+     "why": "Machine learning researchers and engineers can browse foundational books, papers, and courses recommended by practitioners.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Discussion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:dfa8d4f25c35",
+     "source": "google_news/search",
+     "title": "AI agents can save you money — but this is what you have to give up",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+     "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
+     "metrics": [],
+     "metric_text": "NPR · 11h ago",
+     "why": "Developers and consumers evaluating autonomous tools can weigh cost savings against personal data exposure.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "NPR",
+      "published_at": "2026-12-04T10:00:00Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:4f1c54fb38c8",
+     "source": "google_news/search",
+     "title": "Post-quantum encryption upgrades could fall to cloud AI agents",
+     "url": "https://siliconangle.com/2026/12/04/post-quantum-encryption-upgrades-could-fall-cloud-ai-agents-awsreinvent/",
+     "summary": "Post-quantum encryption upgrades look like the patching work AI agents already handle, Cognition AI Inc. executive Jeff Wang said on ...",
+     "metrics": [],
+     "metric_text": "SiliconANGLE · 1h ago",
+     "why": "Security engineers can see how automated patching workflows might handle upcoming cryptographic migrations.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "SiliconANGLE",
+      "published_at": "2026-12-04T19:41:00Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:c36a3259aa14",
+     "source": "google_news/search",
+     "title": "Teknium touts Hermes’ privacy A as reviewer gives six AI tools an F",
+     "url": "https://digg.com/ai/ucz441z3",
+     "summary": "A reviewer says six of 25 open-source AI coding tools and agent harnesses earned Fs for opt-out bypasses, forced uploads or false “No Telemetry” ...",
+     "metrics": [],
+     "metric_text": "Digg · 12h ago",
+     "why": "Developers choosing open-source coding assistants can check which tools bypass opt-outs or misrepresent telemetry settings.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Digg",
+      "published_at": "2026-12-04T08:21:51Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-04",
+  "title": "EveryInfra Trend Digest · Fri, Dec 4",
+  "keywords": [
+   "AI",
+   "agents",
+   "privacy"
+  ],
+  "count": 12
+ }
+}
