@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-05",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Sat, Dec 5",
+ "keywords": [
+  "AI Agents",
+  "open-source",
+  "LLMs"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:Infisical/infisical",
+     "source": "github/trending",
+     "title": "Infisical/infisical",
+     "url": "https://github.com/Infisical/infisical",
+     "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 1,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 31870,
+       "delta": 513
+      }
+     ],
+     "metric_text": "★ 31,870 (+513 today) · TypeScript",
+     "why": "Security and infrastructure teams can manage credentials, certificates, and agent permissions using a single self-hosted tool.",
+     "extra": {
+      "platform": "github",
+      "rank": 1,
+      "language": "TypeScript"
+     }
+    },
+    {
+     "id": "github:jundot/omlx",
+     "source": "github/trending",
+     "title": "jundot/omlx",
+     "url": "https://github.com/jundot/omlx",
+     "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 2,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 24429,
+       "delta": 75
+      }
+     ],
+     "metric_text": "★ 24,429 (+75 today) · Python",
+     "why": "Mac developers can serve local models with continuous batching and SSD caching directly from their menu bar.",
+     "extra": {
+      "platform": "github",
+      "rank": 2,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:unslothai/unsloth",
+     "source": "github/trending",
+     "title": "unslothai/unsloth",
+     "url": "https://github.com/unslothai/unsloth",
+     "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 3,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 81145,
+       "delta": 175
+      }
+     ],
+     "metric_text": "★ 81,145 (+175 today) · Python",
+     "why": "Machine learning practitioners can fine-tune and run text or image models locally through a unified interface.",
+     "extra": {
+      "platform": "github",
+      "rank": 3,
+      "language": "Python"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:cybedefend",
+     "source": "producthunt/trending",
+     "title": "CybeDefend Open Source",
+     "url": "https://www.producthunt.com/products/cybedefend",
+     "summary": "The open source Snyk alternative your coding agent runs",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Developers using AI coding agents can automate open-source dependency and vulnerability checks within their workflow.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:marsell",
+     "source": "producthunt/trending",
+     "title": "Marsell",
+     "url": "https://www.producthunt.com/products/marsell",
+     "summary": "Content, marketing and sales on autopilot",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Founders and indie hackers can automate their content creation, marketing, and sales workflows.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:rootkey-mcp",
+     "source": "producthunt/trending",
+     "title": "ROOTKey MCP",
+     "url": "https://www.producthunt.com/products/rootkey-mcp",
+     "summary": "Connect any AI assistant to ROOTKey, with your permissions",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "AI power users can grant assistants controlled, permission-scoped access to their ROOTKey data.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1yddrhk",
+     "source": "reddit/subreddit_posts",
+     "title": "Comments on Minimax 4.1from head if DevRel at Minimax 😳",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yddrhk/comments_on_minimax_41from_head_if_devrel_at/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 537,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 49,
+       "delta": null
+      }
+     ],
+     "metric_text": "537 upvotes · 49 comments · r/LocalLLaMA",
+     "why": "Developers tracking Minimax 4.1 can read direct commentary from the company's head of developer relations.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yczz8a",
+     "source": "reddit/subreddit_posts",
+     "title": "Looped Qwen4-35b uncensored(overthinking reduced)",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yczz8a/looped_qwen435b_uncensoredoverthinking_reduced/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 432,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 66,
+       "delta": null
+      }
+     ],
+     "metric_text": "432 upvotes · 66 comments · r/LocalLLaMA",
+     "why": "People running local models can check out a modified 35B Qwen4 variant tuned to reduce overthinking.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "New Model"
+     }
+    },
+    {
+     "id": "reddit:1ydd9eg",
+     "source": "reddit/subreddit_posts",
+     "title": "Final-year ML PhD with 5 first-author A* papers but no industry experience. How would you proceed? [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1ydd9eg/finalyear_ml_phd_with_5_firstauthor_a_papers_but/",
+     "summary": "I started my PhD in 2023 in Europe and became somewhat obsessed with research and publishing. I now have five first-author papers at venues like ICML, NeurIPS and ICLR, and would consider myself an expert in my research…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 73,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 39,
+       "delta": null
+      }
+     ],
+     "metric_text": "73 upvotes · 39 comments · r/MachineLearning",
+     "why": "Graduating ML researchers without industry internships can compare career transition strategies from peers.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Discussion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:92a26df5ac2c",
+     "source": "google_news/search",
+     "title": "AWS Is Rebuilding Enterprise Computing for AI Agents. Supply Chain Software Is Next.",
+     "url": "https://logisticsviewpoints.com/2026/12/05/aws-is-rebuilding-enterprise-computing-for-ai-agents-supply-chain-software-is-next/",
+     "summary": "",
+     "metrics": [],
+     "metric_text": "Logistics Viewpoints · 5h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Logistics Viewpoints",
+      "published_at": "2026-12-05T15:29:16Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:f2f0fc4c3414",
+     "source": "google_news/search",
+     "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+     "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+     "summary": "It has a button to start recording, a mic to capture your voice, and that's about it. There's not even a charging pin, port, or case.",
+     "metrics": [],
+     "metric_text": "TechCrunch · 4h ago",
+     "why": "Hardware enthusiasts and agent builders can see how a minimal, portless $75 wearable handles voice triggers.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "TechCrunch",
+      "published_at": "2026-12-05T16:15:00Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:107138d31d72",
+     "source": "google_news/search",
+     "title": "AI Coding Platforms Want To Find Customers, Too",
+     "url": "https://wersm.com/ai-coding-platforms-moving-into-advertising/",
+     "summary": "AI coding platforms are starting to sell more than software creation. They are moving into customer acquisition, too.",
+     "metrics": [],
+     "metric_text": "WeRSM · 3h ago",
+     "why": "Builders using AI coding tools can see how platforms are expanding beyond code generation into customer acquisition.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "WeRSM",
+      "published_at": "2026-12-05T17:36:18Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-05",
+  "title": "EveryInfra Trend Digest · Sat, Dec 5",
+  "keywords": [
+   "AI Agents",
+   "open-source",
+   "LLMs"
+  ],
+  "count": 12
+ }
+}
