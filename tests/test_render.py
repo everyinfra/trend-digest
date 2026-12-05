@@ -105,12 +105,31 @@ class TelegramTest(unittest.TestCase):
     def test_a_section_that_goes_on_in_the_next_message_repeats_its_heading(self):
         bodies = telegram.render(long_message(sections=1, items=40))
         self.assertGreater(len(bodies), 1)
-        self.assertTrue(bodies[0]["text"].startswith("<b>Big digest</b>\n"))
+        self.assertIn("\n\n<b>Big digest</b>\n", bodies[0]["text"])
         for body in bodies[1:]:
             self.assertTrue(body["text"].startswith("<b>Section 0</b>\n"))
         numbers = [int(line.split(".", 1)[0]) for body in bodies for line in body["text"].split("\n")
                    if line[:1].isdigit() and ". <a href=" in line]
         self.assertEqual(numbers, list(range(1, 41)))
+
+    def test_opens_with_the_repository_that_gained_the_most_stars(self):
+        # Numbers from the digest posted on 2026-12-04; a feed shows only the first lines of a post.
+        def repo(name, stars, gained, why=None):
+            return {"id": f"gh:{name}", "title": name, "url": f"https://github.com/{name}", "summary": "About " + name,
+                    "metrics": [{"label": "rank", "value": 1, "delta": None},
+                                {"label": "stars", "value": stars, "delta": gained}],
+                    "metric_text": f"★ {stars:,} (+{gained} today)", "why": why, "extra": {}}
+        message = long_message(sections=1, items=0)
+        message["sections"] = [{"id": "github", "label": "GitHub trending", "icon_url": "", "items": [
+            repo("a/small", 15487, 399), repo("mattpocock/skills", 338986, 743, "Engineers can copy it.")]}]
+        first, second, third = telegram.render(message)[0]["text"].split("\n")[:3]
+        self.assertEqual(first, "<b>mattpocock/skills picked up 743 GitHub stars in one day.</b>")
+        self.assertEqual(second, "About mattpocock/skills")
+        self.assertEqual(third, "<i>Why it matters:</i> Engineers can copy it.")
+
+    def test_without_star_counts_it_opens_with_the_first_item(self):
+        bodies = telegram.render(long_message(sections=1, items=2, text="word "))
+        self.assertIn(" is first on Section 0 today.</b>", bodies[0]["text"].split("\n")[0])
 
     def test_daily_list_has_one_telegram_message(self):
         digest = build_digest(default_config_path(), fetch=fixture_fetch(), now=at("2026-11-24"))

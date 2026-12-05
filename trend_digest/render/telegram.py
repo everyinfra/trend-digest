@@ -5,6 +5,10 @@ not fit in one Telegram message. Bodies use `parse_mode: "HTML"` with link
 previews off, and the last one carries the two URL buttons in
 `reply_markup.inline_keyboard`.
 
+The first message opens with the day's biggest item as one sentence with one
+number (the repository that gained the most stars), because feeds and
+notifications show only the first lines of a post.
+
 Telegram allows 4,096 characters per message, counted after it has parsed the
 tags away ("1-4096 characters after entities parsing" in the Bot API docs).
 `visible_size` counts that visible text in UTF-16 code units, which is never
@@ -19,6 +23,8 @@ Telegram's HTML mode accepts only a few tags (b, i, a, ...) and needs <, > and
 import html
 import re
 
+from ..fmt import full_number
+from ..i18n import t
 from .common import links_for, utf16_size, why_label
 
 MAX_TEXT = 4096
@@ -46,11 +52,43 @@ def item_lines(number, item, why):
     return "\n".join(lines)
 
 
+def stars_gained(item):
+    for m in item.get("metrics") or []:
+        if m["label"] in ("stars", "stars_today") and (m.get("delta") or 0) > 0:
+            return m["delta"]
+        if m["label"] == "stars_today" and (m.get("value") or 0) > 0:
+            return m["value"]
+    return 0
+
+
+def lead_block(message):
+    """The opening lines: the item that gained the most stars today, or the first item."""
+    items = [item for section in message["sections"] for item in section["items"]]
+    if not items:
+        return ""
+    top = max(items, key=stars_gained)
+    gained = stars_gained(top)
+    if not gained:
+        top = items[0]
+    name = esc(top["title"])   # no link here: the item is linked once, in the list below
+    if gained:
+        first = t(message["lang"], "lead_stars", title=name, n=full_number(gained))
+    else:
+        first = t(message["lang"], "lead_top", title=name, list=esc(message["sections"][0]["label"]))
+    lines = [f"<b>{first}</b>"]
+    if top.get("summary"):
+        lines.append(esc(top["summary"]))
+    if top.get("why"):
+        lines.append(f"<i>{esc(why_label(message))}:</i> {esc(top['why'])}")
+    return "\n".join(lines)
+
+
 def header_block(message):
     head = f"<b>{esc(message['title'])}</b>"
     if message.get("subtitle"):
         head += "\n" + esc(message["subtitle"])
-    return head
+    lead = lead_block(message)
+    return lead + "\n\n" + head if lead else head
 
 
 def footer_block(message, links):
