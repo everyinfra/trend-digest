@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-06",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Sun, Dec 6",
+ "keywords": [
+  "AI",
+  "agents",
+  "Qwen4"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:Niko1221/Strata",
+     "source": "github/trending",
+     "title": "Niko1221/Strata",
+     "url": "https://github.com/Niko1221/Strata",
+     "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 1,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 53566,
+       "delta": 1171
+      }
+     ],
+     "metric_text": "★ 53,566 (+1,171 today) · C++",
+     "why": "Developers running large models on mixed GPUs or laptops can set up cross-platform inference without separate per-vendor toolchains.",
+     "extra": {
+      "platform": "github",
+      "rank": 1,
+      "language": "C++"
+     }
+    },
+    {
+     "id": "github:andrewyng/openworker",
+     "source": "github/trending",
+     "title": "andrewyng/openworker",
+     "url": "https://github.com/andrewyng/openworker",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 3,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 21296,
+       "delta": 498
+      }
+     ],
+     "metric_text": "★ 21,296 (+498 today) · Python",
+     "why": null,
+     "extra": {
+      "platform": "github",
+      "rank": 3,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:ChromeDevTools/chrome-devtools-mcp",
+     "source": "github/trending",
+     "title": "ChromeDevTools/chrome-devtools-mcp",
+     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+     "summary": "Chrome DevTools for coding agents",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 6,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 61299,
+       "delta": 405
+      }
+     ],
+     "metric_text": "★ 61,299 (+405 today) · TypeScript",
+     "why": "Engineers building automated coding agents can inspect and debug live browser behavior during development runs.",
+     "extra": {
+      "platform": "github",
+      "rank": 6,
+      "language": "TypeScript"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:ultramock",
+     "source": "producthunt/trending",
+     "title": "Ultramock",
+     "url": "https://www.producthunt.com/products/ultramock",
+     "summary": "The design tool for creating premium product visuals",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Product makers and marketers can generate polished showcase visuals for launches and landing pages.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:qwen3",
+     "source": "producthunt/trending",
+     "title": "Qwen4-35B-A3B",
+     "url": "https://www.producthunt.com/products/qwen3",
+     "summary": "The first open-weight Qwen4 model built for local setups",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Developers running open-weight models on local hardware can test a new entry in the series.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:spelly-ai",
+     "source": "producthunt/trending",
+     "title": "Spelly",
+     "url": "https://www.producthunt.com/products/spelly-ai",
+     "summary": "See where your pronunciation goes wrong, and how to fix it",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Language learners practicing spoken words can spot mispronounced sounds and get targeted correction guidance.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1ye58hn",
+     "source": "reddit/subreddit_posts",
+     "title": "[Release] Qwen4 35B A3B GSQ-RCO",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ye58hn/release_qwen4_35b_a3b_gsqrco/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 864,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 184,
+       "delta": null
+      }
+     ],
+     "metric_text": "864 upvotes · 184 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Resources"
+     }
+    },
+    {
+     "id": "reddit:1ydvqin",
+     "source": "reddit/subreddit_posts",
+     "title": "With the drop of Qwen4, want to remind you all you can Abliterate any model on your own GPUs",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydvqin/with_the_drop_of_qwen4_want_to_remind_you_all_you/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 685,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 92,
+       "delta": null
+      }
+     ],
+     "metric_text": "685 upvotes · 92 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Showcase"
+     }
+    },
+    {
+     "id": "reddit:1ydvs8k",
+     "source": "reddit/subreddit_posts",
+     "title": "Let every Transformer layer reach states at all depths (WhiteMatter) [R]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1ydvs8k/let_every_transformer_layer_reach_states_at_all/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 91,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 9,
+       "delta": null
+      }
+     ],
+     "metric_text": "91 upvotes · 9 comments · r/MachineLearning",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:de9e873ad996",
+     "source": "google_news/search",
+     "title": "Apple could build an App Store for AI agents",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+     "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services.",
+     "metrics": [],
+     "metric_text": "The Verge · 1h ago",
+     "why": "App developers and platform builders can see how third-party integrations might fit into a future Siri ecosystem.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "The Verge",
+      "published_at": "2026-12-06T19:11:59Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:4f800db8d776",
+     "source": "google_news/search",
+     "title": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough",
+     "url": "https://venturebeat.com/orchestration/when-ai-agents-rewrite-their-own-workflows-a-one-time-safety-review-is-no-longer-enough",
+     "summary": "AI agents are beginning to rewrite their own prompts, tools, and workflows. Enterprises must shift how they build and govern them: The agent ...",
+     "metrics": [],
+     "metric_text": "VentureBeat · 4h ago",
+     "why": "Enterprise platform and security teams can rethink oversight when autonomous workflows change their own instructions and tools.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "VentureBeat",
+      "published_at": "2026-12-06T17:00:00Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:f497bb9fa2cf",
+     "source": "google_news/search",
+     "title": "Anthropic was incorporating 2,500 software changes a day in May. Then it hit 30,401 in one day.",
+     "url": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
+     "summary": "Anthropic replaced Git in its main code repository with Scion after a surge in software changes. Seven people made the switch with Claude's ...",
+     "metrics": [],
+     "metric_text": "Business Insider · 8h ago",
+     "why": "Engineering leaders handling high-volume repositories can see what drove a jump from 2,500 to 30,401 daily changes.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Business Insider",
+      "published_at": "2026-12-06T13:00:00Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-06",
+  "title": "EveryInfra Trend Digest · Sun, Dec 6",
+  "keywords": [
+   "AI",
+   "agents",
+   "Qwen4"
+  ],
+  "count": 12
+ }
+}
