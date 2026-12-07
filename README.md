@@ -247,6 +247,7 @@ The file holds everything `build_digest` returns, plus:
 | `discord` | One Discord webhook body: `embeds`, `components`, `allowed_mentions`. Title and keywords are in the first embed. No `content`. |
 | `telegram` | The body of the first Telegram message: `{"text", "parse_mode": "HTML", ...}`. Kept for callers that only read this key. |
 | `telegram_parts` | The bodies of all Telegram messages, in sending order: usually one, several when the digest does not fit in one. Each has at most 4,096 visible characters. If you send to Telegram yourself, send every entry in order; sending only `telegram` drops the later messages. |
+| `telegram_news` | Only with `TREND_DIGEST_NEWS=1`, `LLM_API_KEY` set and an English daily digest: one more Telegram body, an 80 to 150 word post about one trending repository. Send it after `telegram_parts`. Its `news_item_id` names the repository and is not a Telegram field: drop it before sending. The key is missing when no repository qualifies or the model's text fails the checks (word count, repository name, every number present in the day's data, no links). |
 | `calls`, `cost_usd` | API calls made and the total charge in USD |
 | `skipped_platforms` | Sources that failed or came back empty |
 

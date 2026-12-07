@@ -5,6 +5,7 @@ themselves. The JSON is the build_digest() result plus these top-level keys:
 
     date, kind, items [{id, platform, url, title}], discord (one body),
     telegram (the first body), telegram_parts (every body, in sending order),
+    telegram_news (one more body to send after them; only with TREND_DIGEST_NEWS=1),
     calls, cost_usd, skipped_platforms
 
 A long digest is more than one Telegram message, so a caller that sends to
@@ -15,6 +16,7 @@ import json
 import sys
 from datetime import datetime, timezone
 
+from .news import news_body
 from .render import bodies_for
 
 
@@ -28,13 +30,17 @@ def used_items(digest, kind):
              "title": i["title"]} for i in items]
 
 
-def emit_document(digest, kind, date=None):
+def emit_document(digest, kind, date=None, llm=None):
     """Return the emit JSON as a dict."""
     usage = digest["usage"]
     telegram = bodies_for("telegram", digest["messages"][0])
+    date = date or datetime.now(timezone.utc).date().isoformat()
     doc = dict(digest)
+    news = news_body(digest["messages"][0], llm, date) if kind != "weekly" else None
+    if news:
+        doc["telegram_news"] = news
     doc.update({
-        "date": date or datetime.now(timezone.utc).date().isoformat(),
+        "date": date,
         "kind": kind,
         "items": used_items(digest, kind),
         "discord": digest["payloads"]["discord"][0],
