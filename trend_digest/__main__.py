@@ -155,7 +155,7 @@ def run_emit(args, config):
     if problem:
         log.error("No output written: %s", problem)
         return 1
-    write_document(emit_document(digest, args.kind, args.date), args.emit)
+    write_document(emit_document(digest, args.kind, args.date, llm_from_env(config)), args.emit)
     save_own_state(args.state, digest["state"])
     return 0
 
