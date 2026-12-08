@@ -1,0 +1,522 @@
+{
+ "version": 1,
+ "date": "2026-12-07",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Mon, Dec 7",
+ "keywords": [
+  "inference",
+  "agents",
+  "local"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:RinDig/icm-architect",
+     "source": "github/trending",
+     "title": "RinDig/icm-architect",
+     "url": "https://github.com/RinDig/icm-architect",
+     "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 1,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 8976,
+       "delta": 1293
+      }
+     ],
+     "metric_text": "★ 8,976 (+1,293 today) · Python",
+     "why": "Developers designing agent workflows can organize new or existing projects into structured folder architectures, with 14% of its stars arriving today.",
+     "extra": {
+      "platform": "github",
+      "rank": 1,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:jesdga95/basalt",
+     "source": "github/trending",
+     "title": "jesdga95/basalt",
+     "url": "https://github.com/jesdga95/basalt",
+     "summary": "Local inference engine optimized for NVIDIA Blackwell",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 6,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 4082,
+       "delta": 523
+      }
+     ],
+     "metric_text": "★ 4,082 (+523 today) · C++",
+     "why": "Developers running local inference on NVIDIA Blackwell hardware get a dedicated engine that earned 13% of its stars today.",
+     "extra": {
+      "platform": "github",
+      "rank": 6,
+      "language": "C++"
+     }
+    },
+    {
+     "id": "github:magnitudedev/magnitude",
+     "source": "github/trending",
+     "title": "magnitudedev/magnitude",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 7,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 11922,
+       "delta": 1026
+      }
+     ],
+     "metric_text": "★ 11,922 (+1,026 today) · Rust",
+     "why": null,
+     "extra": {
+      "platform": "github",
+      "rank": 7,
+      "language": "Rust"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:morrow-5",
+     "source": "producthunt/trending",
+     "title": "Morrow - Company Brain / Company OS",
+     "url": "https://www.producthunt.com/products/morrow-5",
+     "summary": "One brain for your company's people and AI agents",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Teams coordinating human staff and AI agents can centralize shared knowledge in a single workspace.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:subq-savant",
+     "source": "producthunt/trending",
+     "title": "SubQ Savant",
+     "url": "https://www.producthunt.com/products/subq-savant",
+     "summary": "A 4M-token reasoning model for long documents and code",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Engineers analyzing massive codebases or long documentation can process up to 4M tokens in a single reasoning pass.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:rudel",
+     "source": "producthunt/trending",
+     "title": "Opaline",
+     "url": "https://www.producthunt.com/products/rudel",
+     "summary": "Local analytics for Claude Code, Codex and Antigravity",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Developers using Claude Code, Codex, or Antigravity can track their local agent usage and metrics.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1yf4as0",
+     "source": "reddit/subreddit_posts",
+     "title": "MiniMax casually drops a way to replace expensive GPU memory using SSDs for AI inference, with almost no performance hit. 176x cheaper per GB.",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf4as0/minimax_casually_drops_a_way_to_replace_expensive/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1885,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 346,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.9k upvotes · 346 comments · r/LocalLLaMA",
+     "why": "Teams constrained by expensive GPU memory can cut per-GB inference costs by 176x using SSD offloading.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "News"
+     }
+    },
+    {
+     "id": "reddit:1yf9a5w",
+     "source": "reddit/subreddit_posts",
+     "title": "Qwen4-35B-A3B-Unbound is finally out (BF16, GGUF, Basalt NVFP4): A daily-driver uncensored model with shockingly strong RP performance (#1 lowest AI slop score on EQ-Bench (5.66) + Tier A on RP-Bench…",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf9a5w/qwen435ba3bunbound_is_finally_out_bf16_gguf/",
+     "summary": "our goal with this model was to create something that FELT like a delight to use -- fast, uncensored, bug-free and smart but also outstanding at creative writing and RP. the stock model came out of the lab very powerful…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 512,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 183,
+       "delta": null
+      }
+     ],
+     "metric_text": "512 upvotes · 183 comments · r/LocalLLaMA",
+     "why": "Local model users wanting uncensored creative writing or roleplay get a fast Qwen4 fine-tune available in BF16, GGUF, and NVFP4 formats.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "New Model"
+     }
+    },
+    {
+     "id": "reddit:1yew4nv",
+     "source": "reddit/subreddit_posts",
+     "title": "Is doing a PhD in AI/CS still worth it? Concerns about industry opportunities after a PhD. [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yew4nv/is_doing_a_phd_in_aics_still_worth_it_concerns/",
+     "summary": "Hi everyone, I know questions related to such topics get asked quite regularly here but I still wanted to go ahead and get fresh opinions. I'm currently in the second year of my Master's in AI at a reputable university…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 74,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 61,
+       "delta": null
+      }
+     ],
+     "metric_text": "74 upvotes · 61 comments · r/MachineLearning",
+     "why": "AI Master's students weighing academia against industry can read community perspectives on current post-PhD career prospects.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Discussion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:80950e38ce40",
+     "source": "google_news/search",
+     "title": "AI agents for retail customer service: returns and exchanges",
+     "url": "https://sierra.ai/learn/ai-agents-for-retail-customer-service",
+     "summary": "One AI agent can help shoppers choose products, track and change orders, and handle returns, exchanges, and refunds.",
+     "metrics": [],
+     "metric_text": "Sierra AI Agents · 2h ago",
+     "why": "Retail teams automating support can deploy a single agent to manage product discovery, order tracking, returns, and refunds.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Sierra AI Agents",
+      "published_at": "2026-12-08T00:08:35Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:6f0cdf922533",
+     "source": "google_news/search",
+     "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+     "url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/",
+     "summary": "Nvidia , Microsoft and OpenAI are forming a consortium to help ​users exchange data between different ‌artificial intelligence agents, ...",
+     "metrics": [],
+     "metric_text": "Reuters · 8h ago",
+     "why": "Developers building multi-agent systems face an upcoming interoperability standard backed by Nvidia, OpenAI, and Microsoft for exchanging data between agents.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Reuters",
+      "published_at": "2026-12-07T18:39:32Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:def3249f4756",
+     "source": "google_news/search",
+     "title": "Cloud-Native Developers Lead Adoption of AI Coding Tools, CNCF Research Finds",
+     "url": "https://adtmag.com/articles/2026/12/07/cloudnative-developers-lead-adoption-of-ai-coding-tools.aspx",
+     "summary": "Cloud-native developers are more likely than their counterparts outside the cloud-native ecosystem to use AI coding tools and incorporate ...",
+     "metrics": [],
+     "metric_text": "ADTmag · 4h ago",
+     "why": "Engineering leaders benchmarking AI adoption can see how cloud-native developers outpace peers in integrating coding assistants.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "ADTmag",
+      "published_at": "2026-12-07T22:29:46Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": {
+  "repos": [
+   {
+    "id": "github:Niko1221/Strata",
+    "source": "github/trending",
+    "title": "Niko1221/Strata",
+    "url": "https://github.com/Niko1221/Strata",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+4,503 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:thesysdev/openui",
+    "source": "github/trending",
+    "title": "thesysdev/openui",
+    "url": "https://github.com/thesysdev/openui",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+3,622 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:RinDig/icm-architect",
+    "source": "github/trending",
+    "title": "RinDig/icm-architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+1,840 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:Infisical/infisical",
+    "source": "github/trending",
+    "title": "Infisical/infisical",
+    "url": "https://github.com/Infisical/infisical",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+1,835 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:elementalsouls/Claude-BugHunter",
+    "source": "github/trending",
+    "title": "elementalsouls/Claude-BugHunter",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+1,632 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:ChromeDevTools/chrome-devtools-mcp",
+    "source": "github/trending",
+    "title": "ChromeDevTools/chrome-devtools-mcp",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+1,246 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:bitcoin/bitcoin",
+    "source": "github/trending",
+    "title": "bitcoin/bitcoin",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+1,100 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:firecrawl/firecrawl",
+    "source": "github/trending",
+    "title": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+1,081 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:obra/superpowers",
+    "source": "github/trending",
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+1,023 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:unslothai/unsloth",
+    "source": "github/trending",
+    "title": "unslothai/unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+1,015 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   }
+  ],
+  "posts": [
+   {
+    "id": "reddit:1ycc36w",
+    "source": "reddit/subreddit_posts",
+    "title": "Qwen/Qwen4-35B-A3B · Hugging Face",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycc36w/qwenqwen435ba3b_hugging_face/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "860 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   },
+   {
+    "id": "reddit:1ycdxl0",
+    "source": "reddit/subreddit_posts",
+    "title": "Qwen4-35B-A3B - Benchmarks, Evaluations, t/s stats, Feedback - Long thread",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycdxl0/qwen435ba3b_benchmarks_evaluations_ts_stats/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "525 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   },
+   {
+    "id": "reddit:1yf4as0",
+    "source": "reddit/subreddit_posts",
+    "title": "MiniMax casually drops a way to replace expensive GPU memory using SSDs for AI inference, with almost no performance hit. 176x cheaper per GB.",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf4as0/minimax_casually_drops_a_way_to_replace_expensive/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "346 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   },
+   {
+    "id": "reddit:1ydzlc0",
+    "source": "reddit/subreddit_posts",
+    "title": "AI is very close to being commoditized",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydzlc0/ai_is_very_close_to_being_commoditized/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "320 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   },
+   {
+    "id": "reddit:1ycr0wi",
+    "source": "reddit/subreddit_posts",
+    "title": "Qwen 4 35B A3B is the first model (at this scale) that feels like a frontier model.",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ycr0wi/qwen_4_35b_a3b_is_the_first_model_at_this_scale/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "301 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   }
+  ],
+  "repos_label": "Most stars gained this week",
+  "start": "2026-12-02",
+  "end": "2026-12-07",
+  "days": 6
+ },
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-07",
+  "title": "EveryInfra Trend Digest · Mon, Dec 7",
+  "keywords": [
+   "inference",
+   "agents",
+   "local"
+  ],
+  "count": 12
+ }
+}
