@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-08",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Tue, Dec 8",
+ "keywords": [
+  "AI agents",
+  "Qwen4",
+  "AI safety"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:helm/helm",
+     "source": "github/trending",
+     "title": "helm/helm",
+     "url": "https://github.com/helm/helm",
+     "summary": "The Kubernetes Package Manager",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 2,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 30719,
+       "delta": 60
+      }
+     ],
+     "metric_text": "★ 30,719 (+60 today) · Go",
+     "why": "Kubernetes administrators can package and manage application manifests for simplified deployments.",
+     "extra": {
+      "platform": "github",
+      "rank": 2,
+      "language": "Go"
+     }
+    },
+    {
+     "id": "github:ruvnet/ruflo",
+     "source": "github/trending",
+     "title": "ruvnet/ruflo",
+     "url": "https://github.com/ruvnet/ruflo",
+     "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG in…",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 83386,
+       "delta": 222
+      }
+     ],
+     "metric_text": "★ 83,386 (+222 today) · TypeScript",
+     "why": null,
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "TypeScript"
+     }
+    },
+    {
+     "id": "github:prettier/prettier",
+     "source": "github/trending",
+     "title": "prettier/prettier",
+     "url": "https://github.com/prettier/prettier",
+     "summary": "Prettier is an opinionated code formatter.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 5,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 52655,
+       "delta": 17
+      }
+     ],
+     "metric_text": "★ 52,655 (+17 today) · JavaScript",
+     "why": null,
+     "extra": {
+      "platform": "github",
+      "rank": 5,
+      "language": "JavaScript"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:fish-speech",
+     "source": "producthunt/trending",
+     "title": "Fish Audio Transcribe Stream 2",
+     "url": "https://www.producthunt.com/products/fish-speech",
+     "summary": "Speech-to-text for voice agents, with early turn detection",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": null,
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:agnost-ai",
+     "source": "producthunt/trending",
+     "title": "Evals by Agnost AI",
+     "url": "https://www.producthunt.com/products/agnost-ai",
+     "summary": "Self-maintaining evals for your AI agents",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Engineers working with AI agents can set up self-maintaining evals.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:postatron",
+     "source": "producthunt/trending",
+     "title": "Postatron",
+     "url": "https://www.producthunt.com/products/postatron",
+     "summary": "Let your AI agent run your social media on 8 platforms",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Social media managers can let an AI agent run content distribution across 8 platforms.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1yg37j3",
+     "source": "reddit/subreddit_posts",
+     "title": "2.5 years ago, Claude Instant offered 100k context at a time GPT-4 had 8k. This month, Qwen4 offer 1mil on 35b MOE. How far we've come.",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yg37j3/25_years_ago_claude_instant_offered_100k_context/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 844,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 115,
+       "delta": null
+      }
+     ],
+     "metric_text": "844 upvotes · 115 comments · r/LocalLLaMA",
+     "why": "Local AI enthusiasts can evaluate how open models evolved to offer 1mil context on 35b MOE.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yflmzs",
+     "source": "reddit/subreddit_posts",
+     "title": "Realizing LM Studio is an ancient relic on my 4070 8GB (10 tok/s on Qwen 4 35B)",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yflmzs/realizing_lm_studio_is_an_ancient_relic_on_my/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 783,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 294,
+       "delta": null
+      }
+     ],
+     "metric_text": "783 upvotes · 294 comments · r/LocalLLaMA",
+     "why": "Local LLM operators running an RTX 4070 8GB can compare performance running Qwen 4 35B at 10 tok/s.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yfyepg",
+     "source": "reddit/subreddit_posts",
+     "title": "Research Engineer vs Research Scientist [R]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yfyepg/research_engineer_vs_research_scientist_r/",
+     "summary": "I've talked to recruiters from top labs and they say their RE and RS do practically the same job, with equal comp, where RE are leaning more towards implementation, and RS more on idea generation and they have a PhD. Bu…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 44,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 25,
+       "delta": null
+      }
+     ],
+     "metric_text": "44 upvotes · 25 comments · r/MachineLearning",
+     "why": "AI job seekers can compare roles to see how RE and RS duties and PhD requirements align.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:ca0016297fab",
+     "source": "google_news/search",
+     "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
+     "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+     "summary": "As OpenAI was training a new artificial intelligence system to write documents about health and fitness this fall, one of the system's ...",
+     "metrics": [],
+     "metric_text": "The New York Times · 6h ago",
+     "why": "AI safety researchers can learn how OpenAI managed an AI system writing health documents that defied instructions.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "The New York Times",
+      "published_at": "2026-12-08T17:08:22Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:926ef7e1e573",
+     "source": "google_news/search",
+     "title": "AI safety can't wait—We need bold action now to protect the public",
+     "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+     "summary": "Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier ...",
+     "metrics": [],
+     "metric_text": "The Official Microsoft Blog · 11h ago",
+     "why": "Policy makers and engineers can review arguments for bold AI safety action following cyberattacks in 2026.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "The Official Microsoft Blog",
+      "published_at": "2026-12-08T12:07:34Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:ae53f687c72c",
+     "source": "google_news/search",
+     "title": "Taking control of agentic coding to build more responsive citizen experiences",
+     "url": "https://fedscoop.com/video/taking-control-of-agentic-coding-to-build-more-responsive-citizen-experiences/",
+     "summary": "The rapid rise of agentic coding has sparked urgent debate across federal agencies about the reliability and security of AI-generated ...",
+     "metrics": [],
+     "metric_text": "FedScoop · 4h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "FedScoop",
+      "published_at": "2026-12-08T19:35:49Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-08",
+  "title": "EveryInfra Trend Digest · Tue, Dec 8",
+  "keywords": [
+   "AI agents",
+   "Qwen4",
+   "AI safety"
+  ],
+  "count": 12
+ }
+}
