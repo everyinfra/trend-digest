@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-09",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Wed, Dec 9",
+ "keywords": [
+  "agents",
+  "coding",
+  "models"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:BitterSecurity/Decepticon",
+     "source": "github/trending",
+     "title": "BitterSecurity/Decepticon",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "summary": "Autonomous Hacking Agent for Red Team",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 2,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 10080,
+       "delta": 601
+      }
+     ],
+     "metric_text": "★ 10,080 (+601 today) · Python",
+     "why": "Red team security testers can explore an autonomous Python tool that picked up 6% of its stars today.",
+     "extra": {
+      "platform": "github",
+      "rank": 2,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:hindsightai/hindsight",
+     "source": "github/trending",
+     "title": "hindsightai/hindsight",
+     "url": "https://github.com/hindsightai/hindsight",
+     "summary": "Hindsight: Agent Memory That Learns",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 68544,
+       "delta": 1573
+      }
+     ],
+     "metric_text": "★ 68,544 (+1,573 today) · Python",
+     "why": "Developers building AI agents can use this Python library to give their agents memory that learns over time.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:mksglu/context-mode",
+     "source": "github/trending",
+     "title": "mksglu/context-mode",
+     "url": "https://github.com/mksglu/context-mode",
+     "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI…",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 6,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 35466,
+       "delta": 114
+      }
+     ],
+     "metric_text": "★ 35,466 (+114 today) · JavaScript",
+     "why": "Developers using CLI coding agents can locally shrink tool output by 99% to keep context windows clean.",
+     "extra": {
+      "platform": "github",
+      "rank": 6,
+      "language": "JavaScript"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:mina-meeting-assistant",
+     "source": "producthunt/trending",
+     "title": "Mina 2.0",
+     "url": "https://www.producthunt.com/products/mina-meeting-assistant",
+     "summary": "AI sales teammate that works the whole call with your reps",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Sales teams can adopt an AI teammate that assists reps throughout the entire duration of their calls.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:viktor",
+     "source": "producthunt/trending",
+     "title": "Viktor Jobs",
+     "url": "https://www.producthunt.com/products/viktor",
+     "summary": "Delegate outcomes, not tasks",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Managers and builders can try a workflow tool designed around delegating full outcomes rather than individual tasks.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:motionmallow",
+     "source": "producthunt/trending",
+     "title": "Motionmallow",
+     "url": "https://www.producthunt.com/products/motionmallow",
+     "summary": "The video editor that does the editing for you",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Creators and developers making product demos can use this tool to automate their video editing process.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1ygl75v",
+     "source": "reddit/subreddit_posts",
+     "title": "Should we ban Posts with t/s in the headline without naming the Quant in the headline too?",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ygl75v/should_we_ban_posts_with_ts_in_the_headline/",
+     "summary": "All this brainless BS posts that need one to read miles of text or follow links to identify the quant used for the \"bench\" was worthless.",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 677,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 122,
+       "delta": null
+      }
+     ],
+     "metric_text": "677 upvotes · 122 comments · r/LocalLLaMA",
+     "why": "People who run models locally can weigh in on requiring quantization details alongside speed benchmarks in headlines.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yh7a5s",
+     "source": "reddit/subreddit_posts",
+     "title": "New US bill to put local models behind identity verification",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yh7a5s/new_us_bill_to_put_local_models_behind_identity/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 525,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 313,
+       "delta": null
+      }
+     ],
+     "metric_text": "525 upvotes · 313 comments · r/LocalLLaMA",
+     "why": "People who run models locally can examine a proposed US bill that would require identity verification for local weights.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "News"
+     }
+    },
+    {
+     "id": "reddit:1ygulyh",
+     "source": "reddit/subreddit_posts",
+     "title": "Ditched LLM for a classification model [P]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1ygulyh/ditched_llm_for_a_classification_model_p/",
+     "summary": "This is a reminder that LLMs can be overkill for simple classification tasks. At my startup, we were using an LLM to extract car features like brand, model, and version from JSONs and match them to a known set of car ve…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 63,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 19,
+       "delta": null
+      }
+     ],
+     "metric_text": "63 upvotes · 19 comments · r/MachineLearning",
+     "why": "Machine learning engineers can read a startup case study on replacing an expensive LLM with a simpler classifier.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Project"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:64b7957f506d",
+     "source": "google_news/search",
+     "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+     "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+     "summary": "The Gemini AI \"minis\" agents work across Microsoft 365 and Slack, and Google will support models from OpenAI and Anthropic alongside its own ...",
+     "metrics": [],
+     "metric_text": "CNBC · 13h ago",
+     "why": "Enterprise teams can see how Google's new virtual co-workers integrate across Slack, Microsoft 365, and rival models.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "CNBC",
+      "published_at": "2026-12-09T14:30:02Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:3af2e6afc89b",
+     "source": "google_news/search",
+     "title": "AI agents are breaking the software pricing model; Microsoft is adjusting its meter",
+     "url": "https://www.cio.com/article/4258893/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter.html",
+     "summary": "",
+     "metrics": [],
+     "metric_text": "CIO · 38m ago",
+     "why": "Enterprise software buyers and SaaS builders can see how Microsoft is adapting its pricing meter for AI agents.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "CIO",
+      "published_at": "2026-12-10T03:16:05Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:fe229b0510dc",
+     "source": "google_news/search",
+     "title": "Meta Platforms (META) Moves Deeper Into AI Coding Tools",
+     "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-moves-deeper-211330219.html",
+     "summary": "Conductor's app lets developers manage several AI code generators inside one workspace, centralizing prompts, outputs, and review workflows.",
+     "metrics": [],
+     "metric_text": "Yahoo Finance · 6h ago",
+     "why": "Developers juggling multiple AI coding tools can check out a workspace that centralizes prompts, outputs, and reviews.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Yahoo Finance",
+      "published_at": "2026-12-09T21:13:30Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-09",
+  "title": "EveryInfra Trend Digest · Wed, Dec 9",
+  "keywords": [
+   "agents",
+   "coding",
+   "models"
+  ],
+  "count": 12
+ }
+}
