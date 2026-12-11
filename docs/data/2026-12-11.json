@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-11",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Fri, Dec 11",
+ "keywords": [
+  "AI",
+  "agents",
+  "tools"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:langbot-app/LangBot",
+     "source": "github/trending",
+     "title": "langbot-app/LangBot",
+     "url": "https://github.com/langbot-app/LangBot",
+     "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek,…",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 1,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 22219,
+       "delta": 832
+      }
+     ],
+     "metric_text": "★ 22,219 (+832 today) · Python",
+     "why": "Developers building chat bots get a Python plugin and workflow framework that connects models like DeepSeek across Discord, Slack, Telegram, and WeChat.",
+     "extra": {
+      "platform": "github",
+      "rank": 1,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:forcedotcom/sf-skills",
+     "source": "github/trending",
+     "title": "forcedotcom/sf-skills",
+     "url": "https://github.com/forcedotcom/sf-skills",
+     "summary": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 1407,
+       "delta": 6
+      }
+     ],
+     "metric_text": "★ 1,407 (+6 today) · Python",
+     "why": "Salesforce developers can grab ready-made agent skills for Agentforce Vibes that also work across other AI coding tools.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:NousResearch/hermes-agent",
+     "source": "github/trending",
+     "title": "NousResearch/hermes-agent",
+     "url": "https://github.com/NousResearch/hermes-agent",
+     "summary": "The agent that grows with you",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 5,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 270384,
+       "delta": 384
+      }
+     ],
+     "metric_text": "★ 270,384 (+384 today) · Python",
+     "why": "Builders experimenting with autonomous Python agents can inspect a framework designed to adapt over time.",
+     "extra": {
+      "platform": "github",
+      "rank": 5,
+      "language": "Python"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:withmantle",
+     "source": "producthunt/trending",
+     "title": "Funding Round Calculator by Mantle",
+     "url": "https://www.producthunt.com/products/withmantle",
+     "summary": "Model your next round in real time.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Startup founders raising capital can simulate dilution and round terms interactively.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:spark-38f7809f-8353-4249-8ae1-fbce08eadf61",
+     "source": "producthunt/trending",
+     "title": "Spark",
+     "url": "https://www.producthunt.com/products/spark-38f7809f-8353-4249-8ae1-fbce08eadf61",
+     "summary": "Visual library for Mac",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Mac designers and developers get a dedicated visual asset library to organize references.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:sky-by-skylark",
+     "source": "producthunt/trending",
+     "title": "Sky by SKYLARK",
+     "url": "https://www.producthunt.com/products/sky-by-skylark",
+     "summary": "Your AI travel concierge for luxury hotels",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Travelers booking high-end stays can use an AI concierge tailored to luxury hotels.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1yhsneb",
+     "source": "reddit/subreddit_posts",
+     "title": "I’m doing my part…",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yhsneb/im_doing_my_part/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 5969,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 353,
+       "delta": null
+      }
+     ],
+     "metric_text": "6.0k upvotes · 353 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Resources"
+     }
+    },
+    {
+     "id": "reddit:1yhjrsp",
+     "source": "reddit/subreddit_posts",
+     "title": "Google Research Teases 72.6B 4.1A MoE Model",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yhjrsp/google_research_teases_726b_41a_moe_model/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1149,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 226,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.1k upvotes · 226 comments · r/LocalLLaMA",
+     "why": "Local LLM enthusiasts can examine details on a newly teased 72.6B sparse mixture-of-experts model.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yhc56h",
+     "source": "reddit/subreddit_posts",
+     "title": "A warning to ML researchers considering applying to Ataraxis AI [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yhc56h/a_warning_to_ml_researchers_considering_applying/",
+     "summary": "tl;dr Ataraxis AI expects applicants to work unpaid on bespoke research solutions for its ML system, while providing no constructive feedback. I am a researcher with a PhD in machine learning and some postdoctoral exper…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 191,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 13,
+       "delta": null
+      }
+     ],
+     "metric_text": "191 upvotes · 13 comments · r/MachineLearning",
+     "why": "ML researchers interviewing for industry roles get a firsthand warning about unpaid take-home research work.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Discussion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:e27c29d9f230",
+     "source": "google_news/search",
+     "title": "Should organizations be required to maintain a human-controlled kill switch for AI agents?",
+     "url": "https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/",
+     "summary": "Some organizations allow finance, HR and customer service teams to deploy their own agents without formal IT or security approval.",
+     "metrics": [],
+     "metric_text": "Help Net Security · 22m ago",
+     "why": "Security and IT leaders get a look at the risks of unapproved departmental agents and proposals for mandatory human kill switches.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Help Net Security",
+      "published_at": "2026-12-11T06:00:11Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:3fe93c313f6e",
+     "source": "google_news/search",
+     "title": "Introducing Amazon SES Autonomous Replies: Bring AI agents into your email conversations",
+     "url": "https://aws.amazon.com/blogs/messaging-and-targeting/introducing-amazon-ses-autonomous-replies-bring-ai-agents-into-your-email-conversations/",
+     "summary": "Autonomous Replies brings together email sending, receiving, conversation management, and AI agent integration in Amazon SES.",
+     "metrics": [],
+     "metric_text": "Amazon Web Services (AWS) · 6h ago",
+     "why": "AWS developers can now wire AI agents directly into SES to manage inbound and outbound email threads.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Amazon Web Services (AWS)",
+      "published_at": "2026-12-10T23:24:37Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:521b0b39f656",
+     "source": "google_news/search",
+     "title": "MongoDB’s Atlas Grows 29% as Company Shifts Investment Toward AI Coding Tools",
+     "url": "https://finance.yahoo.com/technology/ai/articles/mongodb-atlas-grows-29-company-021223401.html",
+     "summary": "Atlas grew 29% in the latest quarter, driven by larger enterprises expanding usage across applications and workloads. MongoDB says its upmarket ...",
+     "metrics": [],
+     "metric_text": "Yahoo Finance · 4h ago",
+     "why": "Teams using MongoDB can see how enterprise Atlas adoption is funding a strategic push into AI coding tools.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Yahoo Finance",
+      "published_at": "2026-12-11T02:12:00Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-11",
+  "title": "EveryInfra Trend Digest · Fri, Dec 11",
+  "keywords": [
+   "AI",
+   "agents",
+   "tools"
+  ],
+  "count": 12
+ }
+}
