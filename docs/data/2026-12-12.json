@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-12",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Sat, Dec 12",
+ "keywords": [
+  "AI",
+  "Agent",
+  "Open-source"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:cloudflare/security-audit-skill",
+     "source": "github/trending",
+     "title": "cloudflare/security-audit-skill",
+     "url": "https://github.com/cloudflare/security-audit-skill",
+     "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 2,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 85509,
+       "delta": 462
+      }
+     ],
+     "metric_text": "★ 85,509 (+462 today) · JavaScript",
+     "why": "Security engineers using coding agents can automate multi-stage code audits and export verified vulnerability reports in structured formats.",
+     "extra": {
+      "platform": "github",
+      "rank": 2,
+      "language": "JavaScript"
+     }
+    },
+    {
+     "id": "github:koala73/worldmonitor",
+     "source": "github/trending",
+     "title": "koala73/worldmonitor",
+     "url": "https://github.com/koala73/worldmonitor",
+     "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 93087,
+       "delta": 675
+      }
+     ],
+     "metric_text": "★ 93,087 (+675 today) · TypeScript",
+     "why": "Analysts and developers building risk tools can query live geopolitical, market, and shipping data through a REST API or MCP server.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "TypeScript"
+     }
+    },
+    {
+     "id": "github:KKKKhazix/khazix-skills",
+     "source": "github/trending",
+     "title": "KKKKhazix/khazix-skills",
+     "url": "https://github.com/KKKKhazix/khazix-skills",
+     "summary": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 5,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 23547,
+       "delta": 178
+      }
+     ],
+     "metric_text": "★ 23,547 (+178 today) · Python",
+     "why": "Developers using Claude Code, Codex, or other agents can add ready-made skills for multi-model collaboration, writing, and storage analysis.",
+     "extra": {
+      "platform": "github",
+      "rank": 5,
+      "language": "Python"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:brandfetch",
+     "source": "producthunt/trending",
+     "title": "Brandfetch for ChatGPT",
+     "url": "https://www.producthunt.com/products/brandfetch",
+     "summary": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Designers and marketers working inside ChatGPT can pull authentic logos, color palettes, and typography for millions of companies.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:clarify-6",
+     "source": "producthunt/trending",
+     "title": "Clarify Signals",
+     "url": "https://www.producthunt.com/products/clarify-6",
+     "summary": "Buying signals, right in your CRM.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Sales teams can surface customer purchase intent indicators directly within their existing CRM workflows.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:frugl-3",
+     "source": "producthunt/trending",
+     "title": "frugl",
+     "url": "https://www.producthunt.com/products/frugl-3",
+     "summary": "Fine-tune a 1B LLM on your machine. No cloud GPU.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Developers running local models can customize a 1-billion-parameter language model directly on their own hardware without renting cloud GPUs.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1yi9qw5",
+     "source": "reddit/subreddit_posts",
+     "title": "🧲 Save it.",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yi9qw5/save_it/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1706,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 314,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.7k upvotes · 314 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Resources"
+     }
+    },
+    {
+     "id": "reddit:1yin14v",
+     "source": "reddit/subreddit_posts",
+     "title": "OpenFace — The Permanent Archive for Open-Source AI",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yin14v/openface_the_permanent_archive_for_opensource_ai/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 578,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 96,
+       "delta": null
+      }
+     ],
+     "metric_text": "578 upvotes · 96 comments · r/LocalLLaMA",
+     "why": "Open-source AI practitioners can find a permanent archive for preserving models and related project files.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Resources"
+     }
+    },
+    {
+     "id": "reddit:1yicvym",
+     "source": "reddit/subreddit_posts",
+     "title": "I fine-tuned my from-scratch 210M text-to-image model to 512 px on 8× RTX 5090. 80% of the gain in detail came in the first 3% of the run [P]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yicvym/i_finetuned_my_fromscratch_210m_texttoimage_model/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 15,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 3,
+       "delta": null
+      }
+     ],
+     "metric_text": "15 upvotes · 3 comments · r/MachineLearning",
+     "why": "Machine learning engineers training image generators can see how early training steps drive most resolution detail gains on consumer GPUs.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Project"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:48febd24e458",
+     "source": "google_news/search",
+     "title": "Have Your AI Agent Call My AI Agent",
+     "url": "https://spyglass.org/have-your-ai-agent-call-my-agent/",
+     "summary": "My agent knows my preferences, but it doesn't know those of my friend. But my friend's agent knows those, obviously. So rather than using humans ...",
+     "metrics": [],
+     "metric_text": "Spyglass · 6h ago",
+     "why": "Agent builders can explore how personal AI assistants might coordinate preferences directly with another person's assistant.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Spyglass",
+      "published_at": "2026-12-11T23:47:49Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:6ce448a2eaec",
+     "source": "google_news/search",
+     "title": "My Side Project: Building a Memory Engine for AI Agents",
+     "url": "https://www.starkinsider.com/2026/12/memory-engine-for-ai-agents.html",
+     "summary": "Basically it's a memory system for agents that tracks their commitments, their episodic memories, everything they know, and it's very much ...",
+     "metrics": [],
+     "metric_text": "Stark Insider · 8h ago",
+     "why": "Developers building stateful agents can see an approach to tracking episodic memories, knowledge, and past commitments.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Stark Insider",
+      "published_at": "2026-12-11T22:06:19Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:6df1eef861bf",
+     "source": "google_news/search",
+     "title": "The Code Got Cheap. Golf Didn't. AI and Golf Software at the PGA Show",
+     "url": "https://www.amateurgolf.com/golf-tournament-news/the-code-got-cheap-golf-didnt-ai-golf-apps-head-to-the-pga-show-ad05b5",
+     "summary": "AI coding tools let one person build a scoring app, a tee-sheet assistant or a league platform. Heading into Orlando, the question is no ...",
+     "metrics": [],
+     "metric_text": "AmateurGolf.com · 12h ago",
+     "why": "Solo developers using AI coding tools can see how lower development costs are reshaping niche sports software like golf platforms.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "AmateurGolf.com",
+      "published_at": "2026-12-11T17:46:48Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-12",
+  "title": "EveryInfra Trend Digest · Sat, Dec 12",
+  "keywords": [
+   "AI",
+   "Agent",
+   "Open-source"
+  ],
+  "count": 12
+ }
+}
