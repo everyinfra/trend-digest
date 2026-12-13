@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-13",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Sun, Dec 13",
+ "keywords": [
+  "AI",
+  "Agents",
+  "Security"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:zed-industries/gpui",
+     "source": "github/trending",
+     "title": "zed-industries/gpui",
+     "url": "https://github.com/zed-industries/gpui",
+     "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 2,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 6109,
+       "delta": 649
+      }
+     ],
+     "metric_text": "★ 6,109 (+649 today) · Rust",
+     "why": "Rust developers building desktop interfaces can try it because 11% of its stars came today.",
+     "extra": {
+      "platform": "github",
+      "rank": 2,
+      "language": "Rust"
+     }
+    },
+    {
+     "id": "github:BaaRai/ARTEX",
+     "source": "github/trending",
+     "title": "BaaRai/ARTEX",
+     "url": "https://github.com/BaaRai/ARTEX",
+     "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 39435,
+       "delta": 1090
+      }
+     ],
+     "metric_text": "★ 39,435 (+1,090 today) · Go",
+     "why": "Security testers can run it locally with their preferred model and get findings backed by proof.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "Go"
+     }
+    },
+    {
+     "id": "github:PathOfBuildingCommunity/PathOfBuilding-PoE2",
+     "source": "github/trending",
+     "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+     "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 5,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 2209,
+       "delta": 108
+      }
+     ],
+     "metric_text": "★ 2,209 (+108 today) · Lua",
+     "why": null,
+     "extra": {
+      "platform": "github",
+      "rank": 5,
+      "language": "Lua"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:wenya",
+     "source": "producthunt/trending",
+     "title": "Wenya",
+     "url": "https://www.producthunt.com/products/wenya",
+     "summary": "Find a time that works for everyone, right in the chat",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "People coordinating group plans inside messaging threads can pick a shared time without leaving chat.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:athletica-3",
+     "source": "producthunt/trending",
+     "title": "Athletica",
+     "url": "https://www.producthunt.com/products/athletica-3",
+     "summary": "Recovery and training for hybrid athletes",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Endurance and strength athletes can organize recovery alongside workouts in one routine.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:snapdraw",
+     "source": "producthunt/trending",
+     "title": "SnapDraw 2.0",
+     "url": "https://www.producthunt.com/products/snapdraw",
+     "summary": "Pin a screenshot on top and paste its path into your agent",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Developers guiding coding agents can pass a pinned screen capture by file path.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1yiz57j",
+     "source": "reddit/subreddit_posts",
+     "title": "So when ChatGPT assists a school shooter, giving advice on when it's best to strike and to avoid seeking professional help, OpenAI seeks to have legal actions dismissed arguing AI chats are protected…",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yiz57j/so_when_chatgpt_assists_a_school_shooter_giving/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1315,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 118,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.3k upvotes · 118 comments · r/LocalLLaMA",
+     "why": "Readers tracking AI liability can see how a company defends chat logs in court.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yiyudc",
+     "source": "reddit/subreddit_posts",
+     "title": "TRACE Act could demand your phone number for a Qwen download",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yiyudc/trace_act_could_demand_your_phone_number_for_a/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 708,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 304,
+       "delta": null
+      }
+     ],
+     "metric_text": "708 upvotes · 304 comments · r/LocalLLaMA",
+     "why": "Developers pulling open weights can check whether identity rules might affect model downloads.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "News"
+     }
+    },
+    {
+     "id": "reddit:1yj9jnm",
+     "source": "reddit/subreddit_posts",
+     "title": "End of an era [N]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/end_of_an_era_n/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 443,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 52,
+       "delta": null
+      }
+     ],
+     "metric_text": "443 upvotes · 52 comments · r/MachineLearning",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "News"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:11f654f22b4d",
+     "source": "google_news/search",
+     "title": "Deploying Autonomous AI Agents on Existing Websites: Architecture, API Security, and Frictionless UX + Video",
+     "url": "https://t.co/ObCm6LCkJ9",
+     "summary": "",
+     "metrics": [],
+     "metric_text": "Howl.Link · 1h ago",
+     "why": "Builders integrating web agents can examine design trade-offs, token protection, and user flow in one guide.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Howl.Link",
+      "published_at": "2026-12-13T03:06:12Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:4993bc0b6d8a",
+     "source": "google_news/search",
+     "title": "Top AI agents searched for their own guesses in 579 of 1,075 research runs",
+     "url": "https://runtimewire.com/article/top-ai-agents-searched-for-their-own-guesses-in-579-of-1-075-research-runs",
+     "summary": "",
+     "metrics": [],
+     "metric_text": "RuntimeWire · 11h ago",
+     "why": "AI researchers evaluating agent reliability can see how often systems look up their own assumptions.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "RuntimeWire",
+      "published_at": "2026-12-12T17:12:15Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:ec3cb72124d5",
+     "source": "google_news/search",
+     "title": "'The easy money is gone': Two AI app builders shut down in two weeks as labs sell coding tools",
+     "url": "https://fortune.com/2026/12/12/anything-rocket-ai-app-builders-shut-down/",
+     "summary": "'The easy money is gone': Two AI app builders shut down in two weeks as labs sell coding tools · From a $100 million valuation to a closure ...",
+     "metrics": [],
+     "metric_text": "Fortune · 16h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Fortune",
+      "published_at": "2026-12-12T12:59:00Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-13",
+  "title": "EveryInfra Trend Digest · Sun, Dec 13",
+  "keywords": [
+   "AI",
+   "Agents",
+   "Security"
+  ],
+  "count": 12
+ }
+}
