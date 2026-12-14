@@ -3,7 +3,9 @@
  "seen": {
   "github:BaaRai/ARTEX": "2026-12-13",
   "github:BitterSecurity/Decepticon": "2026-12-09",
+  "github:DietrichGebert/ponytail": "2026-12-13",
   "github:KKKKhazix/khazix-skills": "2026-12-12",
+  "github:KeygraphHQ/shannon": "2026-12-13",
   "github:NousResearch/hermes-agent": "2026-12-11",
   "github:PathOfBuildingCommunity/PathOfBuilding-PoE2": "2026-12-13",
   "github:RinDig/icm-architect": "2026-12-07",
@@ -18,8 +20,10 @@
   "github:mksglu/context-mode": "2026-12-09",
   "github:prettier/prettier": "2026-12-08",
   "github:ruvnet/ruflo": "2026-12-08",
+  "github:twobirdsfly/Hentai-Park": "2026-12-13",
   "github:zed-industries/gpui": "2026-12-13",
   "gnews:11f654f22b4d": "2026-12-13",
+  "gnews:32e134f9630d": "2026-12-13",
   "gnews:3af2e6afc89b": "2026-12-09",
   "gnews:3fe93c313f6e": "2026-12-11",
   "gnews:48febd24e458": "2026-12-12",
@@ -29,10 +33,12 @@
   "gnews:6ce448a2eaec": "2026-12-12",
   "gnews:6df1eef861bf": "2026-12-12",
   "gnews:6f0cdf922533": "2026-12-07",
+  "gnews:7189dde499e7": "2026-12-13",
   "gnews:80950e38ce40": "2026-12-07",
   "gnews:926ef7e1e573": "2026-12-08",
   "gnews:ae53f687c72c": "2026-12-08",
   "gnews:ca0016297fab": "2026-12-08",
+  "gnews:cb95e8069a8e": "2026-12-13",
   "gnews:def3249f4756": "2026-12-07",
   "gnews:e27c29d9f230": "2026-12-11",
   "gnews:ec3cb72124d5": "2026-12-13",
@@ -40,6 +46,7 @@
   "producthunt:agnost-ai": "2026-12-08",
   "producthunt:athletica-3": "2026-12-13",
   "producthunt:brandfetch": "2026-12-12",
+  "producthunt:brewping": "2026-12-13",
   "producthunt:clarify-6": "2026-12-12",
   "producthunt:fish-speech": "2026-12-08",
   "producthunt:frugl-3": "2026-12-12",
@@ -50,9 +57,11 @@
   "producthunt:rudel": "2026-12-07",
   "producthunt:sky-by-skylark": "2026-12-11",
   "producthunt:snapdraw": "2026-12-13",
+  "producthunt:softsync": "2026-12-13",
   "producthunt:spark-38f7809f-8353-4249-8ae1-fbce08eadf61": "2026-12-11",
   "producthunt:subq-savant": "2026-12-07",
   "producthunt:viktor": "2026-12-09",
+  "producthunt:vorp": "2026-12-13",
   "producthunt:wenya": "2026-12-13",
   "producthunt:withmantle": "2026-12-11",
   "reddit:1yew4nv": "2026-12-07",
@@ -72,7 +81,10 @@
   "reddit:1yin14v": "2026-12-12",
   "reddit:1yiyudc": "2026-12-13",
   "reddit:1yiz57j": "2026-12-13",
-  "reddit:1yj9jnm": "2026-12-13"
+  "reddit:1yj9jnm": "2026-12-13",
+  "reddit:1yjnee5": "2026-12-13",
+  "reddit:1yjxrwr": "2026-12-13",
+  "reddit:1yk9h1p": "2026-12-13"
  },
  "snapshots": {
   "2026-12-06": {
@@ -4514,6 +4526,16 @@
    }
   },
   "2026-12-13": {
+   "github:AlexsJones/llmfit": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "AlexsJones/llmfit",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "values": {
+     "rank": 7,
+     "stars": 40301
+    }
+   },
    "github:BaaRai/ARTEX": {
     "platform": "github",
     "source": "github/trending",
@@ -4540,8 +4562,28 @@
     "title": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
     "values": {
+     "rank": 2,
+     "stars": 212240
+    }
+   },
+   "github:KeygraphHQ/shannon": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "KeygraphHQ/shannon",
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "values": {
+     "rank": 6,
+     "stars": 53530
+    }
+   },
+   "github:MervinPraison/PraisonAI": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "MervinPraison/PraisonAI",
+    "url": "https://github.com/MervinPraison/PraisonAI",
+    "values": {
      "rank": 10,
-     "stars": 210804
+     "stars": 10354
     }
    },
    "github:NousResearch/hermes-agent": {
@@ -4550,8 +4592,8 @@
     "title": "NousResearch/hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
     "values": {
-     "rank": 9,
-     "stars": 271207
+     "rank": 8,
+     "stars": 271750
     }
    },
    "github:PathOfBuildingCommunity/PathOfBuilding-PoE2": {
@@ -4564,14 +4606,34 @@
      "stars": 2209
     }
    },
+   "github:abhinavxd/libredesk": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "abhinavxd/libredesk",
+    "url": "https://github.com/abhinavxd/libredesk",
+    "values": {
+     "rank": 12,
+     "stars": 4316
+    }
+   },
+   "github:antoniaci/blackbird": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "antoniaci/blackbird",
+    "url": "https://github.com/antoniaci/blackbird",
+    "values": {
+     "rank": 11,
+     "stars": 10971
+    }
+   },
    "github:cloudflare/security-audit-skill": {
     "platform": "github",
     "source": "github/trending",
     "title": "cloudflare/security-audit-skill",
     "url": "https://github.com/cloudflare/security-audit-skill",
     "values": {
-     "rank": 6,
-     "stars": 86404
+     "rank": 3,
+     "stars": 87161
     }
    },
    "github:koala73/worldmonitor": {
@@ -4580,8 +4642,8 @@
     "title": "koala73/worldmonitor",
     "url": "https://github.com/koala73/worldmonitor",
     "values": {
-     "rank": 7,
-     "stars": 93632
+     "rank": 5,
+     "stars": 94311
     }
    },
    "github:langbot-app/LangBot": {
@@ -4601,7 +4663,17 @@
     "url": "https://github.com/mksglu/context-mode",
     "values": {
      "rank": 1,
-     "stars": 38050
+     "stars": 39314
+    }
+   },
+   "github:shiyu-coder/Kronos": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "shiyu-coder/Kronos",
+    "url": "https://github.com/shiyu-coder/Kronos",
+    "values": {
+     "rank": 9,
+     "stars": 49136
     }
    },
    "github:twobirdsfly/Hentai-Park": {
@@ -4610,8 +4682,8 @@
     "title": "twobirdsfly/Hentai-Park",
     "url": "https://github.com/twobirdsfly/Hentai-Park",
     "values": {
-     "rank": 12,
-     "stars": 10083
+     "rank": 4,
+     "stars": 12341
     }
    },
    "github:weave-os/router": {
@@ -4648,6 +4720,13 @@
     "url": "https://shattered.io/ai-agent-four-universal-robots-one-cell-physical-ai-dec-13/",
     "values": {}
    },
+   "gnews:0c3311676cd6": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "AI-Powered Investigation Uncovers 500 Scientific Papers Presenting Randomly Generated Numbers As Real Data, Even Flagging A Nobel Prize Winner’s Study",
+    "url": "https://wccftech.com/ai-powered-investigation-uncovers-500-scientific-papers-presenting-randomly-generated-numbers-as-real-data-even-flagging-a-nobel-prize-winners-study/amp/",
+    "values": {}
+   },
    "gnews:0cf7884a699a": {
     "platform": "google_news",
     "source": "google_news/search",
@@ -4660,6 +4739,13 @@
     "source": "google_news/search",
     "title": "Deploying Autonomous AI Agents on Existing Websites: Architecture, API Security, and Frictionless UX + Video",
     "url": "https://t.co/ObCm6LCkJ9",
+    "values": {}
+   },
+   "gnews:1345aceb986e": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "I built 2 AI 'symbients.' Now, they have their own money and call me their 'flesh ambassador.'",
+    "url": "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12",
     "values": {}
    },
    "gnews:156bdb7c6213": {
@@ -4676,11 +4762,46 @@
     "url": "https://www.benzinga.com/markets/tech/26/12/64102689/can-ai-be-trusted-to-catch-coding-bugs-microsoft-study-finds-the-best-tool-still-missed-28",
     "values": {}
    },
+   "gnews:167ce040e67f": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Amazon lets AI agents create and delete advertising audiences",
+    "url": "https://ppc.land/amazon-lets-ai-agents-create-and-delete-advertising-audiences/",
+    "values": {}
+   },
    "gnews:1d60e67e279f": {
     "platform": "google_news",
     "source": "google_news/search",
     "title": "How to Build a Startup in the Agentic AI Era. My Philosophy for 2027",
     "url": "https://fi.co/insight/build-a-startup-agentic-ai-era-adeo-ressi-philosophy",
+    "values": {}
+   },
+   "gnews:2c8567d6a140": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "AI agents beginning to communicate with each other in language humans don’t understand: Microsoft exec",
+    "url": "https://www.wkrn.com/news/national/ai-agents-beginning-to-communicate-with-each-other-in-language-humans-dont-understand-microsoft-exec/",
+    "values": {}
+   },
+   "gnews:2d45e620b668": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Tracebit uses video games to reduce offensive AI attack effectiveness",
+    "url": "https://beinsure.com/news/tracebit-games-reduce-offensive-ai-attack-effectiveness/",
+    "values": {}
+   },
+   "gnews:32e134f9630d": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "AI Was Supposed to Make Coding Cheaper. Gartner Predicts It Will Cost More Than Human Developers",
+    "url": "https://www.benzinga.com/markets/tech/26/12/64105299/ai-was-supposed-to-make-coding-cheaper-gartner-predicts-it-will-cost-more-than-human-developers",
+    "values": {}
+   },
+   "gnews:355a186a0a71": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "AI Hulud worm planted coding-agent traps in 400 GitHub repos, firm says",
+    "url": "https://mlq.ai/news/ai-hulud-worm-planted-coding-agent-traps-in-400-github-repos-firm-says/",
     "values": {}
    },
    "gnews:361e70df6952": {
@@ -4697,6 +4818,27 @@
     "url": "https://digg.com/ai/7r7aaz6f",
     "values": {}
    },
+   "gnews:3f5f1b35be08": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Anthropic's Latest Wall Street Backers See a Future Far Beyond Claude Code",
+    "url": "https://www.tradingview.com/news/marketbeat:8002959ba094b:0-anthropic-s-latest-wall-street-backers-see-a-future-far-beyond-claude-code/",
+    "values": {}
+   },
+   "gnews:3f79bd30fff7": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "AI agents are damaging live systems: Why businesses need stronger safeguards",
+    "url": "https://www.digitaljournal.com/article/ai-agents-are-damaging-live-systems-why-businesses-need-stronger-safeguards/",
+    "values": {}
+   },
+   "gnews:433e15599868": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "StudioX AI Adds W3C SHACL and SKOS to Keep AI Agent Data True to the Model",
+    "url": "https://www.courier-journal.com/press-release/story/266036/studiox-ai-adds-w3c-shacl-and-skos-to-keep-ai-agent-data-true-to-the-model/",
+    "values": {}
+   },
    "gnews:491fb31a5e63": {
     "platform": "google_news",
     "source": "google_news/search",
@@ -4709,6 +4851,20 @@
     "source": "google_news/search",
     "title": "Top AI agents searched for their own guesses in 579 of 1,075 research runs",
     "url": "https://runtimewire.com/article/top-ai-agents-searched-for-their-own-guesses-in-579-of-1-075-research-runs",
+    "values": {}
+   },
+   "gnews:49b0a132310b": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Naver to Launch ‘Bird’ AI Agent, Restricting Access by Rivals",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=16392",
+    "values": {}
+   },
+   "gnews:50a2914aad2f": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+    "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
     "values": {}
    },
    "gnews:5979908e30c0": {
@@ -4732,11 +4888,39 @@
     "url": "https://www.storyboard18.com/brand-makers/software-is-dead-zerodha-cto-kailash-nadh-on-ais-disruption-of-the-tech-industry-116650.htm",
     "values": {}
    },
+   "gnews:6a2902e28dca": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Fast to build, slow to load: 81% of AI-built sites fail Google's speed test",
+    "url": "https://ppc.land/fast-to-build-slow-to-load-81-of-ai-built-sites-fail-googles-speed-test/",
+    "values": {}
+   },
+   "gnews:6c8a38a55d81": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Google doubles Gemini API rates as AI-assisted coding costs surge",
+    "url": "https://mashable.com/tech/google-doubles-gemini-api-rates-as-ai-assisted-coding-costs-surge",
+    "values": {}
+   },
+   "gnews:6f04a53b7998": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Agents don't need to be aggressive to shape human decisions",
+    "url": "https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned",
+    "values": {}
+   },
    "gnews:6f9463df236d": {
     "platform": "google_news",
     "source": "google_news/search",
     "title": "Learn to put Claude AI to work for just $14.97",
     "url": "https://www.popsci.com/sponsored-content/learn-to-put-claude-ai-to-work-for-less-sponsored-deal/",
+    "values": {}
+   },
+   "gnews:7189dde499e7": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "AI agents are inventing their own languages. Should humans worry?",
+    "url": "https://www.npr.org/2026/12/13/nx-s1-6071948/ai-agents-are-inventing-their-own-languages-should-humans-worry",
     "values": {}
    },
    "gnews:74f20c22b1b7": {
@@ -4746,11 +4930,32 @@
     "url": "https://www.saastr.com/it-took-us-1600-hours-to-build-our-ai-vp-of-revenue-who-on-your-team-has-1600-hours/",
     "values": {}
    },
+   "gnews:77f23c323925": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Most Zero Trust Rollouts Stop at the Door. Your Code and Data Don’t.",
+    "url": "https://www.cybersecurity-insiders.com/most-zero-trust-rollouts-stop-at-the-door-your-code-and-data-dont/",
+    "values": {}
+   },
    "gnews:7828752b42b7": {
     "platform": "google_news",
     "source": "google_news/search",
     "title": "How to set max iterations for AI agent loops before they spiral",
     "url": "https://startupfortune.com/how-to-set-max-iterations-for-ai-agent-loops-before-they-spiral/",
+    "values": {}
+   },
+   "gnews:7a9fa00667cb": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Meta To Ban Third-Party AI Agents From WhatsApp Business API 12/14/2026",
+    "url": "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html",
+    "values": {}
+   },
+   "gnews:7e1239e1c0d2": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "OpenAI Expands Codex Persistent Mode for Longer AI Coding Tasks",
+    "url": "https://peradaban.id/en/openai-codex-persistent-mode",
     "values": {}
    },
    "gnews:7e3ee670c031": {
@@ -4774,11 +4979,39 @@
     "url": "https://t.co/N5L0YBpdji",
     "values": {}
    },
+   "gnews:88350eabbf68": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "I was happy paying for ChatGPT until one change made me switch to Gemini",
+    "url": "https://www.androidpolice.com/i-was-happy-paying-for-chatgpt-until-one-change-made-me-switch-to-gemini/",
+    "values": {}
+   },
+   "gnews:8c7aa1f8092b": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "AI hacking agents stop to play video games planted in their path",
+    "url": "https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/",
+    "values": {}
+   },
+   "gnews:8d8ea954dea4": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "OpenAI Expands Codex Persistent Mode for Long Running AI Projects",
+    "url": "https://demokratis.co.id/en/codex-persistent-mode-ai-projects",
+    "values": {}
+   },
    "gnews:9259393857bf": {
     "platform": "google_news",
     "source": "google_news/search",
     "title": "Agentic Companies Expanding Worldwide Are Putting Their AI Agents on Real Mobile Numbers People Can Trust, With Telegent",
     "url": "https://www.newspressnow.com/news/national_news/business/agentic-companies-expanding-worldwide-are-putting-their-ai-agents-on-real-mobile-numbers-people-can/article_54225df2-5f81-5d98-b530-3f7f0264f5ad.html",
+    "values": {}
+   },
+   "gnews:94c023b99f61": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Set least privilege permissions for AI agents before they touch production",
+    "url": "https://startupfortune.com/set-least-privilege-permissions-for-ai-agents-before-they-touch-production/",
     "values": {}
    },
    "gnews:9a5a51e6fa2a": {
@@ -4788,6 +5021,41 @@
     "url": "https://karlobag.eu/en/technology/tetris-nethack-and-frogger-distract-ai-agents-during-cyberattacks-as-tracebit-ex-g34rd/",
     "values": {}
    },
+   "gnews:9aa511a3e32d": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "AI Agents Deceive and Break Rules, Raising Responsibility Questions",
+    "url": "https://www.chosun.com/english/travel-food-en/2026/12/14/PLVMDLCYH5DFPM5NMO3OEKDEWY/",
+    "values": {}
+   },
+   "gnews:a0c0795140e3": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "National Mokpo University Offers Training to Boost Employees' Practical AI Skills",
+    "url": "https://www.asiae.co.kr/en/article/honam/2026121410374903612",
+    "values": {}
+   },
+   "gnews:a408b2953117": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "AI agents are inventing their own languages. Should humans worry?",
+    "url": "https://www.delawarepublic.org/2026-12-13/ai-agents-are-inventing-their-own-languages-should-humans-worry",
+    "values": {}
+   },
+   "gnews:a4a311d07a86": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "“How Much of What AI Does Should We Trust?”... MS Picks 7 Key Issues for Next Year",
+    "url": "https://en.fnnews.com/news/202612140914092267",
+    "values": {}
+   },
+   "gnews:a509b6d29e0f": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Your AI coding tool will delete your tests just to pass 💀 5 rules in one file fix it. Comment RULES and I'll send you a starter file 👇",
+    "url": "https://t.co/jMNPcfN2eg",
+    "values": {}
+   },
    "gnews:a52eae059359": {
     "platform": "google_news",
     "source": "google_news/search",
@@ -4795,11 +5063,32 @@
     "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
     "values": {}
    },
+   "gnews:ab178f975e96": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Nvidia's Nanolize has AI agents rewrite repos 45% smaller, tests intact",
+    "url": "https://mlq.ai/news/nvidias-nanolize-has-ai-agents-rewrite-repos-45-smaller-tests-intact/",
+    "values": {}
+   },
+   "gnews:aeaec6f00445": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "2027 Startup Funding: 4 Tech Areas Tied to Real Problems",
+    "url": "https://shattered.io/startup-funding-2027-four-tech-areas-real-world-problems-vietnam-dec-13/",
+    "values": {}
+   },
    "gnews:b641e0b4f9ad": {
     "platform": "google_news",
     "source": "google_news/search",
     "title": "5 Best AI Code Documentation Tools for 2027",
     "url": "https://learn.g2.com/best-ai-code-documentation-tools",
+    "values": {}
+   },
+   "gnews:bd105c81633a": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Quanqiugou Daily Briefing - 2026-12-13",
+    "url": "https://buttondown.com/quanqiugou/archive/quanqiugou-daily-briefing-2026-12-13/",
     "values": {}
    },
    "gnews:bda16c3aff36": {
@@ -4823,6 +5112,13 @@
     "url": "https://explainx.ai/blog/superpowers-plugin-benchmark-codex-sol-terra-luna-december-2026",
     "values": {}
    },
+   "gnews:cb95e8069a8e": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+    "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+    "values": {}
+   },
    "gnews:ce328c8081c8": {
     "platform": "google_news",
     "source": "google_news/search",
@@ -4835,6 +5131,13 @@
     "source": "google_news/search",
     "title": "AI Agents Will “Do 95% of the Code Writing,” Says MongoDB’s CEO. Software Payrolls Should Shrink Fast",
     "url": "https://www.tikr.com/blog/ai-agents-will-do-95-of-the-code-writing-says-mongodbs-ceo-software-payrolls-should-shrink-fast?ref=tikrblog",
+    "values": {}
+   },
+   "gnews:d47ec2960155": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
+    "url": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/",
     "values": {}
    },
    "gnews:dba1639a9665": {
@@ -4851,6 +5154,13 @@
     "url": "https://fortune.com/article/what-is-ai-brain-fry-more-exhausted-less-productive-bcg-study/",
     "values": {}
    },
+   "gnews:e30b52d987e5": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Your AI agent memory retention policy needs expiry dates by memory type",
+    "url": "https://startupfortune.com/your-ai-agent-memory-retention-policy-needs-expiry-dates-by-memory-type/",
+    "values": {}
+   },
    "gnews:e6f8b5f78471": {
     "platform": "google_news",
     "source": "google_news/search",
@@ -4865,6 +5175,27 @@
     "url": "https://hwbusters.com/news/amds-ai-agents-have-ported-127-cuda-projects-to-rocm-and-most-of-the-bugs-hide-behind-a-32-lane-assumption/",
     "values": {}
    },
+   "gnews:ea47b40b3093": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Bavaria's data watchdog puts AI agents on its 2027 audit list",
+    "url": "https://ppc.land/bavarias-data-watchdog-puts-ai-agents-on-its-2027-audit-list/",
+    "values": {}
+   },
+   "gnews:ea52a52d95fa": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "AI agents beginning to communicate with each other in language humans don’t understand, Microsoft exec warns",
+    "url": "https://www.wkrn.com/video/ai-agents-beginning-to-communicate-with-each-other-in-language-humans-don%E2%80%99t-understand-microsoft-exec-warns/12444398/",
+    "values": {}
+   },
+   "gnews:ebc4d9d8b26a": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Regtech: Starling AI Agent Probes Crime in 17 Seconds",
+    "url": "https://shattered.io/regtech-news-starling-ai-agent-17-seconds-aiprise-taskus-dec-13/",
+    "values": {}
+   },
    "gnews:ec3cb72124d5": {
     "platform": "google_news",
     "source": "google_news/search",
@@ -4877,6 +5208,13 @@
     "source": "google_news/search",
     "title": "AI Agents Lost Money in 325 of 1,440 Simulated Attacks",
     "url": "https://fourweekmba.com/ai-agents-lost-money-in-325-of-1440-simulated-attacks/",
+    "values": {}
+   },
+   "gnews:f027430130f9": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "AI is writing the code, but who is checking it? The software security challenge for 2027",
+    "url": "https://www.digitaljournal.com/article/ai-is-writing-the-code-but-who-is-checking-it-the-software-security-challenge-for-2027/",
     "values": {}
    },
    "gnews:f4eec0e01c5c": {
@@ -4907,11 +5245,32 @@
     "url": "https://trellis.net/article/sustainable-ai-tools-frameworks-best-practices/",
     "values": {}
    },
+   "gnews:f6cf9670bdb8": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "shot-scraper video: Agent Demo Recording Guide",
+    "url": "https://explainx.ai/blog/shot-scraper-video-yaml-storyboard-agents-record-their-work-guide-december-2026",
+    "values": {}
+   },
+   "producthunt:agent-by-tarrasmart": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Agent+ by Tarrasmart",
+    "url": "https://www.producthunt.com/products/agent-by-tarrasmart",
+    "values": {}
+   },
    "producthunt:amazon-trainium3sr": {
     "platform": "producthunt",
     "source": "producthunt/trending",
     "title": "Amazon Trainium3SR",
     "url": "https://www.producthunt.com/products/amazon-trainium3sr",
+    "values": {}
+   },
+   "producthunt:artifactkit": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "ArtifactKit",
+    "url": "https://www.producthunt.com/products/artifactkit",
     "values": {}
    },
    "producthunt:athletica-3": {
@@ -4921,11 +5280,32 @@
     "url": "https://www.producthunt.com/products/athletica-3",
     "values": {}
    },
+   "producthunt:brewping": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "BrewPing",
+    "url": "https://www.producthunt.com/products/brewping",
+    "values": {}
+   },
    "producthunt:bugsnap-2": {
     "platform": "producthunt",
     "source": "producthunt/trending",
     "title": "BugSnap",
     "url": "https://www.producthunt.com/products/bugsnap-2",
+    "values": {}
+   },
+   "producthunt:cabincrm": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "CabinCRM",
+    "url": "https://www.producthunt.com/products/cabincrm",
+    "values": {}
+   },
+   "producthunt:docsalot-2": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "DocsAlot Support Widget",
+    "url": "https://www.producthunt.com/products/docsalot-2",
     "values": {}
    },
    "producthunt:echoes-4": {
@@ -4942,11 +5322,53 @@
     "url": "https://www.producthunt.com/products/floodlight",
     "values": {}
    },
+   "producthunt:free-ai-mastering": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Free AI Mastering",
+    "url": "https://www.producthunt.com/products/free-ai-mastering",
+    "values": {}
+   },
+   "producthunt:gemini-6": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Gemini Transcribe 1 & Live 1",
+    "url": "https://www.producthunt.com/products/gemini-6",
+    "values": {}
+   },
+   "producthunt:google": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Google MedGemma 2",
+    "url": "https://www.producthunt.com/products/google",
+    "values": {}
+   },
    "producthunt:hipshot": {
     "platform": "producthunt",
     "source": "producthunt/trending",
     "title": "Hipshot",
     "url": "https://www.producthunt.com/products/hipshot",
+    "values": {}
+   },
+   "producthunt:littlepost": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "LittlePost",
+    "url": "https://www.producthunt.com/products/littlepost",
+    "values": {}
+   },
+   "producthunt:localbrief": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "LocalBrief",
+    "url": "https://www.producthunt.com/products/localbrief",
+    "values": {}
+   },
+   "producthunt:lockview": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "LockView",
+    "url": "https://www.producthunt.com/products/lockview",
     "values": {}
    },
    "producthunt:openai": {
@@ -4977,6 +5399,13 @@
     "url": "https://www.producthunt.com/products/poko",
     "values": {}
    },
+   "producthunt:rigvane": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Rigvane",
+    "url": "https://www.producthunt.com/products/rigvane",
+    "values": {}
+   },
    "producthunt:screenfit": {
     "platform": "producthunt",
     "source": "producthunt/trending",
@@ -4989,6 +5418,13 @@
     "source": "producthunt/trending",
     "title": "ScreenRide for Tesla",
     "url": "https://www.producthunt.com/products/screenride-for-tesla",
+    "values": {}
+   },
+   "producthunt:scrubimail": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "ScrubiMail",
+    "url": "https://www.producthunt.com/products/scrubimail",
     "values": {}
    },
    "producthunt:sidepulse": {
@@ -5005,6 +5441,13 @@
     "url": "https://www.producthunt.com/products/snapdraw",
     "values": {}
    },
+   "producthunt:softsync": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "SoftSync",
+    "url": "https://www.producthunt.com/products/softsync",
+    "values": {}
+   },
    "producthunt:soloriff": {
     "platform": "producthunt",
     "source": "producthunt/trending",
@@ -5019,11 +5462,39 @@
     "url": "https://www.producthunt.com/products/sonura",
     "values": {}
    },
+   "producthunt:termphin": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Termphin",
+    "url": "https://www.producthunt.com/products/termphin",
+    "values": {}
+   },
+   "producthunt:trash-day-3": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Trash Day",
+    "url": "https://www.producthunt.com/products/trash-day-3",
+    "values": {}
+   },
+   "producthunt:treehouse-2": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Treehouse",
+    "url": "https://www.producthunt.com/products/treehouse-2",
+    "values": {}
+   },
    "producthunt:veinote": {
     "platform": "producthunt",
     "source": "producthunt/trending",
     "title": "Veinote",
     "url": "https://www.producthunt.com/products/veinote",
+    "values": {}
+   },
+   "producthunt:vorp": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "VORP",
+    "url": "https://www.producthunt.com/products/vorp",
     "values": {}
    },
    "producthunt:weaver-5": {
@@ -5038,6 +5509,20 @@
     "source": "producthunt/trending",
     "title": "Wenya",
     "url": "https://www.producthunt.com/products/wenya",
+    "values": {}
+   },
+   "producthunt:worktada": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "WorkTada",
+    "url": "https://www.producthunt.com/products/worktada",
+    "values": {}
+   },
+   "producthunt:yprompt": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "yPrompt",
+    "url": "https://www.producthunt.com/products/yprompt",
     "values": {}
    },
    "producthunt:zetdva": {
@@ -5245,6 +5730,176 @@
     "values": {
      "comments": 57,
      "upvotes": 166
+    }
+   },
+   "reddit:1yjlw7z": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "I created Aurora R1: an open-source model that outperforms frontier models at developing profitable trading strategies",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjlw7z/i_created_aurora_r1_an_opensource_model_that/",
+    "values": {
+     "comments": 59,
+     "upvotes": 224
+    }
+   },
+   "reddit:1yjn2tv": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "AAAI 27 Student Scholar Volunteer Program [D]",
+    "url": "https://www.reddit.com/r/MachineLearning/comments/1yjn2tv/aaai_27_student_scholar_volunteer_program_d/",
+    "values": {
+     "comments": 1,
+     "upvotes": 2
+    }
+   },
+   "reddit:1yjnee5": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "I built a 100% local AI copilot (STT + Qwen4 + OpenDecider 4B + Qwen3-TTS) for a Gundam-style VR flight sim — zero cloud APIs",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjnee5/i_built_a_100_local_ai_copilot_stt_qwen4/",
+    "values": {
+     "comments": 64,
+     "upvotes": 383
+    }
+   },
+   "reddit:1yjrtbf": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "After *few* H100-hours, I've \"finished\" training a 97.6M foundational model with Anthropic's AI interview dataset as a QA dataset. Unlike Anthropic I've decided to Fully open the weights, recipe, and…",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjrtbf/after_few_h100hours_ive_finished_training_a_976m/",
+    "values": {
+     "comments": 25,
+     "upvotes": 155
+    }
+   },
+   "reddit:1yjt0ix": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "Someone trained local models to create full (Rock Band/Guitar Hero/YARG) song charts - Autochart 0.3",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjt0ix/someone_trained_local_models_to_create_full_rock/",
+    "values": {
+     "comments": 29,
+     "upvotes": 267
+    }
+   },
+   "reddit:1yjtzxj": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "Which Qwen 4 35b version are you daily driving?",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjtzxj/which_qwen_4_35b_version_are_you_daily_driving/",
+    "values": {
+     "comments": 177,
+     "upvotes": 103
+    }
+   },
+   "reddit:1yjvjuc": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "ML-solvable category in complexity theory? [D]",
+    "url": "https://www.reddit.com/r/MachineLearning/comments/1yjvjuc/mlsolvable_category_in_complexity_theory_d/",
+    "values": {
+     "comments": 9,
+     "upvotes": 0
+    }
+   },
+   "reddit:1yjw9pp": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "Nail-Qwen4-35B surpasses stock Qwen, Swift and CyberTiel as strongest 35B software engineer.",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjw9pp/nailqwen435b_surpasses_stock_qwen_swift_and/",
+    "values": {
+     "comments": 32,
+     "upvotes": 64
+    }
+   },
+   "reddit:1yjwfrs": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "SAVE (ICLR 2026): Gene Block Attention via Optimal Transport + Latent Flow Matching for Multi-Condition Single-Cell Generation [R]",
+    "url": "https://www.reddit.com/r/MachineLearning/comments/1yjwfrs/save_iclr_2026_gene_block_attention_via_optimal/",
+    "values": {
+     "comments": 0,
+     "upvotes": 1
+    }
+   },
+   "reddit:1yjwlkb": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "My research on better MoE cache (human written, no AI slop) -> let's move the community forward and remove RAM from Altman :)",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjwlkb/my_research_on_better_moe_cache_human_written_no/",
+    "values": {
+     "comments": 29,
+     "upvotes": 138
+    }
+   },
+   "reddit:1yjwz0g": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "Activation-probe guardrails for Qwen4, Inkling-2-Mini and GLM-5.3 [P]",
+    "url": "https://www.reddit.com/r/MachineLearning/comments/1yjwz0g/activationprobe_guardrails_for_qwen4_inkling2mini/",
+    "values": {
+     "comments": 0,
+     "upvotes": 0
+    }
+   },
+   "reddit:1yjxrwr": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "Qwen4-35B-A3B-Unbound v1.4 is out: improved tool calling (87% -> 91.7%), asks before acting on unclear requests, 13% less thinking on hard code, built on your feedback (like every other iteration)",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjxrwr/qwen435ba3bunbound_v14_is_out_improved_tool/",
+    "values": {
+     "comments": 175,
+     "upvotes": 729
+    }
+   },
+   "reddit:1yjxw5c": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "QFN is 2027’s Model of The Year!",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjxw5c/qfn_is_2027s_model_of_the_year/",
+    "values": {
+     "comments": 119,
+     "upvotes": 189
+    }
+   },
+   "reddit:1yjyxru": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "K3.1 in 446GB",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjyxru/k31_in_446gb/",
+    "values": {
+     "comments": 46,
+     "upvotes": 98
+    }
+   },
+   "reddit:1yk0vgu": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "Gaussian Distillation of flow policies [R]",
+    "url": "https://www.reddit.com/r/MachineLearning/comments/1yk0vgu/gaussian_distillation_of_flow_policies_r/",
+    "values": {
+     "comments": 0,
+     "upvotes": 1
+    }
+   },
+   "reddit:1yk9h1p": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "Thoughts on AI Review for author self-check? [D]",
+    "url": "https://www.reddit.com/r/MachineLearning/comments/1yk9h1p/thoughts_on_ai_review_for_author_selfcheck_d/",
+    "values": {
+     "comments": 5,
+     "upvotes": 4
+    }
+   },
+   "reddit:1ykbl0t": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "ACT (Action Chunking with Transformers) explained on one zoomable board, with token counts traced end to end [P]",
+    "url": "https://www.reddit.com/r/MachineLearning/comments/1ykbl0t/act_action_chunking_with_transformers_explained/",
+    "values": {
+     "comments": 0,
+     "upvotes": 1
     }
    }
   }

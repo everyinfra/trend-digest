@@ -5,8 +5,8 @@
  "title": "EveryInfra Trend Digest · Sun, Dec 13",
  "keywords": [
   "AI",
-  "Agents",
-  "Security"
+  "agents",
+  "coding"
  ],
  "sections": [
   {
@@ -15,11 +15,11 @@
    "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
    "items": [
     {
-     "id": "github:zed-industries/gpui",
+     "id": "github:DietrichGebert/ponytail",
      "source": "github/trending",
-     "title": "zed-industries/gpui",
-     "url": "https://github.com/zed-industries/gpui",
-     "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+     "title": "DietrichGebert/ponytail",
+     "url": "https://github.com/DietrichGebert/ponytail",
+     "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
      "metrics": [
       {
        "label": "rank",
@@ -28,24 +28,24 @@
       },
       {
        "label": "stars",
-       "value": 6109,
-       "delta": 649
+       "value": 212240,
+       "delta": 1316
       }
      ],
-     "metric_text": "★ 6,109 (+649 today) · Rust",
-     "why": "Rust developers building desktop interfaces can try it because 11% of its stars came today.",
+     "metric_text": "★ 212,240 (+1,316 today) · JavaScript",
+     "why": "Developers using AI coding agents can use this JavaScript tool to keep their assistants from writing unnecessary code.",
      "extra": {
       "platform": "github",
       "rank": 2,
-      "language": "Rust"
+      "language": "JavaScript"
      }
     },
     {
-     "id": "github:BaaRai/ARTEX",
+     "id": "github:twobirdsfly/Hentai-Park",
      "source": "github/trending",
-     "title": "BaaRai/ARTEX",
-     "url": "https://github.com/BaaRai/ARTEX",
-     "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+     "title": "twobirdsfly/Hentai-Park",
+     "url": "https://github.com/twobirdsfly/Hentai-Park",
+     "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline…",
      "metrics": [
       {
        "label": "rank",
@@ -54,42 +54,42 @@
       },
       {
        "label": "stars",
-       "value": 39435,
-       "delta": 1090
+       "value": 12341,
+       "delta": 1646
       }
      ],
-     "metric_text": "★ 39,435 (+1,090 today) · Go",
-     "why": "Security testers can run it locally with their preferred model and get findings backed by proof.",
+     "metric_text": "★ 12,341 (+1,646 today) · TypeScript",
+     "why": "13% of this TypeScript project's stars came today, making it a fast-moving cross-platform client for adult media aggregation.",
      "extra": {
       "platform": "github",
       "rank": 4,
-      "language": "Go"
+      "language": "TypeScript"
      }
     },
     {
-     "id": "github:PathOfBuildingCommunity/PathOfBuilding-PoE2",
+     "id": "github:KeygraphHQ/shannon",
      "source": "github/trending",
-     "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-     "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-     "summary": "",
+     "title": "KeygraphHQ/shannon",
+     "url": "https://github.com/KeygraphHQ/shannon",
+     "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
      "metrics": [
       {
        "label": "rank",
-       "value": 5,
+       "value": 6,
        "delta": null
       },
       {
        "label": "stars",
-       "value": 2209,
-       "delta": 108
+       "value": 53530,
+       "delta": 83
       }
      ],
-     "metric_text": "★ 2,209 (+108 today) · Lua",
-     "why": null,
+     "metric_text": "★ 53,530 (+83 today) · TypeScript",
+     "why": "Security testers and web developers can use this TypeScript tool to automatically run real exploits against their source code before deployment.",
      "extra": {
       "platform": "github",
-      "rank": 5,
-      "language": "Lua"
+      "rank": 6,
+      "language": "TypeScript"
      }
     }
    ]
@@ -100,11 +100,11 @@
    "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
    "items": [
     {
-     "id": "producthunt:wenya",
+     "id": "producthunt:brewping",
      "source": "producthunt/trending",
-     "title": "Wenya",
-     "url": "https://www.producthunt.com/products/wenya",
-     "summary": "Find a time that works for everyone, right in the chat",
+     "title": "BrewPing",
+     "url": "https://www.producthunt.com/products/brewping",
+     "summary": "Control coding agents from your phone over your LAN",
      "metrics": [
       {
        "label": "rank",
@@ -113,17 +113,17 @@
       }
      ],
      "metric_text": "",
-     "why": "People coordinating group plans inside messaging threads can pick a shared time without leaving chat.",
+     "why": "Developers running coding agents can monitor and manage them remotely from a phone over a local network.",
      "extra": {
       "platform": "producthunt"
      }
     },
     {
-     "id": "producthunt:athletica-3",
+     "id": "producthunt:vorp",
      "source": "producthunt/trending",
-     "title": "Athletica",
-     "url": "https://www.producthunt.com/products/athletica-3",
-     "summary": "Recovery and training for hybrid athletes",
+     "title": "VORP",
+     "url": "https://www.producthunt.com/products/vorp",
+     "summary": "Send files to friends directly, ready before you click",
      "metrics": [
       {
        "label": "rank",
@@ -132,17 +132,17 @@
       }
      ],
      "metric_text": "",
-     "why": "Endurance and strength athletes can organize recovery alongside workouts in one routine.",
+     "why": "Anyone sharing files with friends can transfer them directly without waiting for uploads to finish.",
      "extra": {
       "platform": "producthunt"
      }
     },
     {
-     "id": "producthunt:snapdraw",
+     "id": "producthunt:softsync",
      "source": "producthunt/trending",
-     "title": "SnapDraw 2.0",
-     "url": "https://www.producthunt.com/products/snapdraw",
-     "summary": "Pin a screenshot on top and paste its path into your agent",
+     "title": "SoftSync",
+     "url": "https://www.producthunt.com/products/softsync",
+     "summary": "The all-in-one AI CRM for growth",
      "metrics": [
       {
        "label": "rank",
@@ -151,7 +151,7 @@
       }
      ],
      "metric_text": "",
-     "why": "Developers guiding coding agents can pass a pinned screen capture by file path.",
+     "why": "Teams looking to manage customer relationships can explore an AI-powered platform built for growth.",
      "extra": {
       "platform": "producthunt"
      }
@@ -164,81 +164,81 @@
    "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
    "items": [
     {
-     "id": "reddit:1yiz57j",
+     "id": "reddit:1yjxrwr",
      "source": "reddit/subreddit_posts",
-     "title": "So when ChatGPT assists a school shooter, giving advice on when it's best to strike and to avoid seeking professional help, OpenAI seeks to have legal actions dismissed arguing AI chats are protected…",
-     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yiz57j/so_when_chatgpt_assists_a_school_shooter_giving/",
+     "title": "Qwen4-35B-A3B-Unbound v1.4 is out: improved tool calling (87% -> 91.7%), asks before acting on unclear requests, 13% less thinking on hard code, built on your feedback (like every other iteration)",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjxrwr/qwen435ba3bunbound_v14_is_out_improved_tool/",
      "summary": "",
      "metrics": [
       {
        "label": "upvotes",
-       "value": 1315,
+       "value": 729,
        "delta": null
       },
       {
        "label": "comments",
-       "value": 118,
+       "value": 175,
        "delta": null
       }
      ],
-     "metric_text": "1.3k upvotes · 118 comments · r/LocalLLaMA",
-     "why": "Readers tracking AI liability can see how a company defends chat logs in court.",
-     "extra": {
-      "platform": "reddit",
-      "community": "LocalLLaMA",
-      "flair": "Discussion"
-     }
-    },
-    {
-     "id": "reddit:1yiyudc",
-     "source": "reddit/subreddit_posts",
-     "title": "TRACE Act could demand your phone number for a Qwen download",
-     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yiyudc/trace_act_could_demand_your_phone_number_for_a/",
-     "summary": "",
-     "metrics": [
-      {
-       "label": "upvotes",
-       "value": 708,
-       "delta": null
-      },
-      {
-       "label": "comments",
-       "value": 304,
-       "delta": null
-      }
-     ],
-     "metric_text": "708 upvotes · 304 comments · r/LocalLLaMA",
-     "why": "Developers pulling open weights can check whether identity rules might affect model downloads.",
-     "extra": {
-      "platform": "reddit",
-      "community": "LocalLLaMA",
-      "flair": "News"
-     }
-    },
-    {
-     "id": "reddit:1yj9jnm",
-     "source": "reddit/subreddit_posts",
-     "title": "End of an era [N]",
-     "url": "https://www.reddit.com/r/MachineLearning/comments/1yj9jnm/end_of_an_era_n/",
-     "summary": "",
-     "metrics": [
-      {
-       "label": "upvotes",
-       "value": 443,
-       "delta": null
-      },
-      {
-       "label": "comments",
-       "value": 52,
-       "delta": null
-      }
-     ],
-     "metric_text": "443 upvotes · 52 comments · r/MachineLearning",
+     "metric_text": "729 upvotes · 175 comments · r/LocalLLaMA",
      "why": null,
      "extra": {
       "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "New Model"
+     }
+    },
+    {
+     "id": "reddit:1yjnee5",
+     "source": "reddit/subreddit_posts",
+     "title": "I built a 100% local AI copilot (STT + Qwen4 + OpenDecider 4B + Qwen3-TTS) for a Gundam-style VR flight sim — zero cloud APIs",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjnee5/i_built_a_100_local_ai_copilot_stt_qwen4/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 383,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 64,
+       "delta": null
+      }
+     ],
+     "metric_text": "383 upvotes · 64 comments · r/LocalLLaMA",
+     "why": "Builders interested in offline voice assistants can see how an all-local speech and language pipeline runs inside a VR flight simulator.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Showcase"
+     }
+    },
+    {
+     "id": "reddit:1yk9h1p",
+     "source": "reddit/subreddit_posts",
+     "title": "Thoughts on AI Review for author self-check? [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yk9h1p/thoughts_on_ai_review_for_author_selfcheck_d/",
+     "summary": "I know everyone is annoyed for reciving AI generated peer reviews, mainly because they lack tastes (do not know what is important) and nitpicky, and that you were expecting a human checking your work. But what is your t…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 5,
+       "delta": null
+      }
+     ],
+     "metric_text": "4 upvotes · 5 comments · r/MachineLearning",
+     "why": "Paper authors can weigh in on using automated peer review tools to self-check drafts before submission.",
+     "extra": {
+      "platform": "reddit",
       "community": "MachineLearning",
-      "flair": "News"
+      "flair": "Discussion"
      }
     }
    ]
@@ -249,50 +249,50 @@
    "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
    "items": [
     {
-     "id": "gnews:11f654f22b4d",
+     "id": "gnews:7189dde499e7",
      "source": "google_news/search",
-     "title": "Deploying Autonomous AI Agents on Existing Websites: Architecture, API Security, and Frictionless UX + Video",
-     "url": "https://t.co/ObCm6LCkJ9",
-     "summary": "",
+     "title": "AI agents are inventing their own languages. Should humans worry?",
+     "url": "https://www.npr.org/2026/12/13/nx-s1-6071948/ai-agents-are-inventing-their-own-languages-should-humans-worry",
+     "summary": "A tech executive says AI agents are communicating in a language humans can't understand. NPR's Ayesha Rascoe speaks with MIT professor Jacob ...",
      "metrics": [],
-     "metric_text": "Howl.Link · 1h ago",
-     "why": "Builders integrating web agents can examine design trade-offs, token protection, and user flow in one guide.",
+     "metric_text": "NPR · 15h ago",
+     "why": "Engineers building multi-agent systems can follow the debate over agents developing communication methods that humans cannot read.",
      "extra": {
       "platform": "google_news",
-      "outlet": "Howl.Link",
-      "published_at": "2026-12-13T03:06:12Z",
+      "outlet": "NPR",
+      "published_at": "2026-12-13T12:15:49Z",
       "keyword": "AI agents"
      }
     },
     {
-     "id": "gnews:4993bc0b6d8a",
+     "id": "gnews:cb95e8069a8e",
      "source": "google_news/search",
-     "title": "Top AI agents searched for their own guesses in 579 of 1,075 research runs",
-     "url": "https://runtimewire.com/article/top-ai-agents-searched-for-their-own-guesses-in-579-of-1-075-research-runs",
-     "summary": "",
+     "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+     "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+     "summary": "Microsoft is warning that AI systems could become harder to supervise if people can't interpret how they reason or what they communicate.",
      "metrics": [],
-     "metric_text": "RuntimeWire · 11h ago",
-     "why": "AI researchers evaluating agent reliability can see how often systems look up their own assumptions.",
+     "metric_text": "CNBC · 13h ago",
+     "why": "AI safety and engineering teams can review Microsoft's warning on how uninterpretable agent communication complicates human oversight.",
      "extra": {
       "platform": "google_news",
-      "outlet": "RuntimeWire",
-      "published_at": "2026-12-12T17:12:15Z",
+      "outlet": "CNBC",
+      "published_at": "2026-12-13T14:48:12Z",
       "keyword": "AI agents"
      }
     },
     {
-     "id": "gnews:ec3cb72124d5",
+     "id": "gnews:32e134f9630d",
      "source": "google_news/search",
-     "title": "'The easy money is gone': Two AI app builders shut down in two weeks as labs sell coding tools",
-     "url": "https://fortune.com/2026/12/12/anything-rocket-ai-app-builders-shut-down/",
-     "summary": "'The easy money is gone': Two AI app builders shut down in two weeks as labs sell coding tools · From a $100 million valuation to a closure ...",
+     "title": "AI Was Supposed to Make Coding Cheaper. Gartner Predicts It Will Cost More Than Human Developers",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64105299/ai-was-supposed-to-make-coding-cheaper-gartner-predicts-it-will-cost-more-than-human-developers",
+     "summary": "Gartner predicts that 80% of enterprises will face significant budget overruns from usage-based AI coding tools by 2027.",
      "metrics": [],
-     "metric_text": "Fortune · 16h ago",
+     "metric_text": "Benzinga · 9h ago",
      "why": null,
      "extra": {
       "platform": "google_news",
-      "outlet": "Fortune",
-      "published_at": "2026-12-12T12:59:00Z",
+      "outlet": "Benzinga",
+      "published_at": "2026-12-13T19:00:07Z",
       "keyword": "AI coding tools"
      }
     }
@@ -310,8 +310,8 @@
   "title": "EveryInfra Trend Digest · Sun, Dec 13",
   "keywords": [
    "AI",
-   "Agents",
-   "Security"
+   "agents",
+   "coding"
   ],
   "count": 12
  }
