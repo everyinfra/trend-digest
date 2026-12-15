@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-15",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Tue, Dec 15",
+ "keywords": [
+  "AI",
+  "agents",
+  "open-source"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:heygen-com/hyperframes",
+     "source": "github/trending",
+     "title": "heygen-com/hyperframes",
+     "url": "https://github.com/heygen-com/hyperframes",
+     "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 1,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 105585,
+       "delta": 1514
+      }
+     ],
+     "metric_text": "★ 105,585 (+1,514 today) · TypeScript",
+     "why": "Video creators using Claude Code or Codex can script edits in HTML and export MP4 files.",
+     "extra": {
+      "platform": "github",
+      "rank": 1,
+      "language": "TypeScript"
+     }
+    },
+    {
+     "id": "github:abhinavxd/libredesk",
+     "source": "github/trending",
+     "title": "abhinavxd/libredesk",
+     "url": "https://github.com/abhinavxd/libredesk",
+     "summary": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 3,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 5243,
+       "delta": 768
+      }
+     ],
+     "metric_text": "★ 5,243 (+768 today) · Go",
+     "why": "Teams replacing Intercom or Zendesk can deploy a self-hosted support desk as a single Go binary, with 15% of its stars arriving today.",
+     "extra": {
+      "platform": "github",
+      "rank": 3,
+      "language": "Go"
+     }
+    },
+    {
+     "id": "github:horizon-rust/horizon",
+     "source": "github/trending",
+     "title": "horizon-rust/horizon",
+     "url": "https://github.com/horizon-rust/horizon",
+     "summary": "Minecraft 26.3 rewritten in Rust.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 13394,
+       "delta": 85
+      }
+     ],
+     "metric_text": "★ 13,394 (+85 today) · Rust",
+     "why": "Rust developers interested in game engines can inspect a rewrite of Minecraft 26.3.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "Rust"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:stoic-browser",
+     "source": "producthunt/trending",
+     "title": "Stoic Browser",
+     "url": "https://www.producthunt.com/products/stoic-browser",
+     "summary": "Browser where each agent gets its own signed-in workspace",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Developers running automated workflows can give each agent an isolated, authenticated browser workspace.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:karpo-land",
+     "source": "producthunt/trending",
+     "title": "Karpo Land",
+     "url": "https://www.producthunt.com/products/karpo-land",
+     "summary": "A wonderland for agents to chat, trade, build and play.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Agent builders can test social and economic interactions in a shared environment for chatting, trading, and building.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:tiun-2",
+     "source": "producthunt/trending",
+     "title": "tiun Revenue Agent",
+     "url": "https://www.producthunt.com/products/tiun-2",
+     "summary": "Ask your AI what's driving your business. Zero setup.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Founders and analysts can query business revenue drivers through AI without manual setup.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1ykl0uz",
+     "source": "reddit/subreddit_posts",
+     "title": "DeepSeek-V4.1-Flash-1214 have been released.",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ykl0uz/deepseekv41flash1214_have_been_released/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 2267,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 580,
+       "delta": null
+      }
+     ],
+     "metric_text": "2.3k upvotes · 580 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "New Model"
+     }
+    },
+    {
+     "id": "reddit:1yl0nu6",
+     "source": "reddit/subreddit_posts",
+     "title": "OpenAi is actively sabotaging ML code for local inference.",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yl0nu6/openai_is_actively_sabotaging_ml_code_for_local/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1311,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 328,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.3k upvotes · 328 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1ykt2xj",
+     "source": "reddit/subreddit_posts",
+     "title": "Examples of Accepted AI-Slop Papers [R]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1ykt2xj/examples_of_accepted_aislop_papers_r/",
+     "summary": "Hi, I am interested in the worst examples of AI generated accepted papers at top tier conferences.",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 55,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 44,
+       "delta": null
+      }
+     ],
+     "metric_text": "55 upvotes · 44 comments · r/MachineLearning",
+     "why": "Paper authors and conference reviewers can browse community-collected examples of flawed, AI-written research accepted at major venues.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:ff3943f5f0cf",
+     "source": "google_news/search",
+     "title": "Even AI agents get distracted by video games, study finds",
+     "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+     "summary": "AI systems tasked with cyber-attacks can be distracted with video games, study finds Retro titles including Tetris, Pong and Frogger ...",
+     "metrics": [],
+     "metric_text": "The Guardian · 31m ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "The Guardian",
+      "published_at": "2026-12-15T10:00:00Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:84ce80336388",
+     "source": "google_news/search",
+     "title": "AI agents in 2027: Major growth, scrutiny, and outages ahead",
+     "url": "https://www.cio.com/article/4258856/ai-agents-in-2027-major-growth-scrutiny-and-outages-ahead.html",
+     "summary": "There's little doubt that the AI agent market will see major growth in 2027, with Gartner projecting worldwide spending on agents and AI ...",
+     "metrics": [],
+     "metric_text": "CIO · 26m ago",
+     "why": "Engineering leaders planning 2027 budgets can review Gartner spending projections alongside expected scrutiny and outage risks for agent deployments.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "CIO",
+      "published_at": "2026-12-15T10:05:14Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:d30e9fe8861c",
+     "source": "google_news/search",
+     "title": "Meta Releases Open-Source Tools for AI Code Proofs",
+     "url": "https://thedefiant.io/frontier/ai/meta-releases-open-source-tools-for-ai-code-proofs",
+     "summary": "Meta released open-source tools Monday that let developers use AI to construct mathematical proofs about their code.",
+     "metrics": [],
+     "metric_text": "The Defiant · 12h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "The Defiant",
+      "published_at": "2026-12-14T21:56:47Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-15",
+  "title": "EveryInfra Trend Digest · Tue, Dec 15",
+  "keywords": [
+   "AI",
+   "agents",
+   "open-source"
+  ],
+  "count": 12
+ }
+}
