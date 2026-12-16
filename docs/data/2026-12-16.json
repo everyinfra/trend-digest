@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-16",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Wed, Dec 16",
+ "keywords": [
+  "AI agents",
+  "Coding",
+  "Claude Code"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:BitterSecurity/Decepticon",
+     "source": "github/trending",
+     "title": "BitterSecurity/Decepticon",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "summary": "Autonomous Hacking Agent for Red Team",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 1,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 16621,
+       "delta": 1685
+      }
+     ],
+     "metric_text": "★ 16,621 (+1,685 today) · Python",
+     "why": "Red teamers can use this autonomous tool for offensive security testing, and it gained 10% of its total stars today.",
+     "extra": {
+      "platform": "github",
+      "rank": 1,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:obra/superpowers",
+     "source": "github/trending",
+     "title": "obra/superpowers",
+     "url": "https://github.com/obra/superpowers",
+     "summary": "An agentic skills framework & software development methodology that works.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 6,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 338711,
+       "delta": 588
+      }
+     ],
+     "metric_text": "★ 338,711 (+588 today) · Shell",
+     "why": "Developers building AI agents can adopt this structured methodology and skills framework to organize their software workflows.",
+     "extra": {
+      "platform": "github",
+      "rank": 6,
+      "language": "Shell"
+     }
+    },
+    {
+     "id": "github:mksglu/context-mode",
+     "source": "github/trending",
+     "title": "mksglu/context-mode",
+     "url": "https://github.com/mksglu/context-mode",
+     "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI…",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 7,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 41371,
+       "delta": 968
+      }
+     ],
+     "metric_text": "★ 41,371 (+968 today) · JavaScript",
+     "why": "Coding agent users can cut context payload size by 99% locally using a sandbox and SQLite search.",
+     "extra": {
+      "platform": "github",
+      "rank": 7,
+      "language": "JavaScript"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:cloudflare",
+     "source": "producthunt/trending",
+     "title": "Cloudflare Clef 2",
+     "url": "https://www.producthunt.com/products/cloudflare",
+     "summary": "A more accurate decision model, now on Workers AI",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Developers on Workers AI now have access to an upgraded, higher-accuracy decision model for their applications.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:sakana-fugu",
+     "source": "producthunt/trending",
+     "title": "Sakana Code",
+     "url": "https://www.producthunt.com/products/sakana-fugu",
+     "summary": "A coding agent built for Sakana Fugu Max",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Developers working with Sakana Fugu Max get a dedicated coding agent tailored specifically for that model.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:recallnor",
+     "source": "producthunt/trending",
+     "title": "Recallnor",
+     "url": "https://www.producthunt.com/products/recallnor",
+     "summary": "Keep your Claude Code sessions beyond 30 days",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Claude Code users can retain and access their past coding sessions beyond the default 30-day limit.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1ylirh7",
+     "source": "reddit/subreddit_posts",
+     "title": "Guys, for the Love of God, Stop Advertising Running Deepseek-v4.1-Flash with 12 or 16GB Cards! You Know that's a Pile of BS!",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ylirh7/guys_for_the_love_of_god_stop_advertising_running/",
+     "summary": "To the great people of low HW, please listen to me, I love you and I want to make this very clear: YOU CANNOT RUN a 700+ billion-parameter model on 12 or 16 GB, and not even on 48 GB. I know that because I have 96 GB or…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1459,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 529,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.5k upvotes · 529 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yluxs5",
+     "source": "reddit/subreddit_posts",
+     "title": "Why is AA so dumb? This is just extreme incompetence",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yluxs5/why_is_aa_so_dumb_this_is_just_extreme/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 568,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 210,
+       "delta": null
+      }
+     ],
+     "metric_text": "568 upvotes · 210 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1ylooe5",
+     "source": "reddit/subreddit_posts",
+     "title": "For #ICML2027 will charge $20 per submission. All paid directly to OpenReview, complying with their new requirement, supporting this critical infrastructure. Discounts available for subs from low-inc…",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1ylooe5/for_icml2027_will_charge_20_per_submission_all/",
+     "summary": "See the blog post: https://blog.icml.cc/2026/12/15/introducing-icml-submission-fees/ ICML changes are ongoing to reduce submission overload.",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 93,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 48,
+       "delta": null
+      }
+     ],
+     "metric_text": "93 upvotes · 48 comments · r/MachineLearning",
+     "why": "Paper authors submitting to ICML 2027 must pay a new $20 OpenReview fee meant to curb submission overload.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Discussion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:98c6b87180fc",
+     "source": "google_news/search",
+     "title": "AI agents are running into a busywork problem",
+     "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+     "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they're actually getting done.",
+     "metrics": [],
+     "metric_text": "TechCrunch · 10h ago",
+     "why": "Teams deploying agent swarms can examine why measuring actual output remains difficult despite impressive capabilities.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "TechCrunch",
+      "published_at": "2026-12-15T19:48:51Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:b879c9832045",
+     "source": "google_news/search",
+     "title": "What Running a Sales Team Taught Me About Managing AI Agents",
+     "url": "https://hackernoon.com/what-running-a-sales-team-taught-me-about-managing-ai-agents",
+     "summary": "Learn how a sales management playbook can help organize AI agents through clear responsibilities, measurable goals, and human oversight.",
+     "metrics": [],
+     "metric_text": "HackerNoon · 39m ago",
+     "why": "Engineering leads managing AI agents can apply sales playbook tactics like clear roles and measurable goals.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "HackerNoon",
+      "published_at": "2026-12-16T05:39:34Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:6bb6c56a5a2c",
+     "source": "google_news/search",
+     "title": "AI Coding Tools Cut Junior Developer Hiring 40%",
+     "url": "https://www.reveliolabs.com/news/ai-and-work/how-ai-coding-tools-are-reshaping-technical-hiring",
+     "summary": "A study of 5414 large firms finds AI coding assistants cut junior engineer hiring 40% in a year, while senior hiring held steady and layoffs ...",
+     "metrics": [],
+     "metric_text": "Revelio Labs · 16h ago",
+     "why": "Engineering managers and job seekers can review data from 5,414 large firms showing a 40% drop in junior hiring.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Revelio Labs",
+      "published_at": "2026-12-15T14:17:03Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-16",
+  "title": "EveryInfra Trend Digest · Wed, Dec 16",
+  "keywords": [
+   "AI agents",
+   "Coding",
+   "Claude Code"
+  ],
+  "count": 12
+ }
+}
