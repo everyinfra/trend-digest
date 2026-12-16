@@ -4,9 +4,9 @@
  "language": "en",
  "title": "EveryInfra Trend Digest · Wed, Dec 16",
  "keywords": [
-  "AI agents",
-  "Coding",
-  "Claude Code"
+  "AI",
+  "Agents",
+  "Coding"
  ],
  "sections": [
   {
@@ -15,11 +15,11 @@
    "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
    "items": [
     {
-     "id": "github:BitterSecurity/Decepticon",
+     "id": "github:openai/plugins",
      "source": "github/trending",
-     "title": "BitterSecurity/Decepticon",
-     "url": "https://github.com/BitterSecurity/Decepticon",
-     "summary": "Autonomous Hacking Agent for Red Team",
+     "title": "openai/plugins",
+     "url": "https://github.com/openai/plugins",
+     "summary": "OpenAI Plugins",
      "metrics": [
       {
        "label": "rank",
@@ -28,68 +28,68 @@
       },
       {
        "label": "stars",
-       "value": 16621,
-       "delta": 1685
+       "value": 9980,
+       "delta": 621
       }
      ],
-     "metric_text": "★ 16,621 (+1,685 today) · Python",
-     "why": "Red teamers can use this autonomous tool for offensive security testing, and it gained 10% of its total stars today.",
+     "metric_text": "★ 9,980 (+621 today) · JavaScript",
+     "why": "6% of its stars arrived today, signaling a sudden surge in developer interest.",
      "extra": {
       "platform": "github",
       "rank": 1,
-      "language": "Python"
-     }
-    },
-    {
-     "id": "github:obra/superpowers",
-     "source": "github/trending",
-     "title": "obra/superpowers",
-     "url": "https://github.com/obra/superpowers",
-     "summary": "An agentic skills framework & software development methodology that works.",
-     "metrics": [
-      {
-       "label": "rank",
-       "value": 6,
-       "delta": null
-      },
-      {
-       "label": "stars",
-       "value": 338711,
-       "delta": 588
-      }
-     ],
-     "metric_text": "★ 338,711 (+588 today) · Shell",
-     "why": "Developers building AI agents can adopt this structured methodology and skills framework to organize their software workflows.",
-     "extra": {
-      "platform": "github",
-      "rank": 6,
-      "language": "Shell"
-     }
-    },
-    {
-     "id": "github:mksglu/context-mode",
-     "source": "github/trending",
-     "title": "mksglu/context-mode",
-     "url": "https://github.com/mksglu/context-mode",
-     "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI…",
-     "metrics": [
-      {
-       "label": "rank",
-       "value": 7,
-       "delta": null
-      },
-      {
-       "label": "stars",
-       "value": 41371,
-       "delta": 968
-      }
-     ],
-     "metric_text": "★ 41,371 (+968 today) · JavaScript",
-     "why": "Coding agent users can cut context payload size by 99% locally using a sandbox and SQLite search.",
-     "extra": {
-      "platform": "github",
-      "rank": 7,
       "language": "JavaScript"
+     }
+    },
+    {
+     "id": "github:danieldaeschle/rusty-teams",
+     "source": "github/trending",
+     "title": "danieldaeschle/rusty-teams",
+     "url": "https://github.com/danieldaeschle/rusty-teams",
+     "summary": "A fast, native Microsoft Teams chat client.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 2,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 2532,
+       "delta": 830
+      }
+     ],
+     "metric_text": "★ 2,532 (+830 today) · Rust",
+     "why": "33% of its stars came today, showing rapid adoption among developers wanting a Rust-based Teams client.",
+     "extra": {
+      "platform": "github",
+      "rank": 2,
+      "language": "Rust"
+     }
+    },
+    {
+     "id": "github:shanraisshan/claude-code-best-practice",
+     "source": "github/trending",
+     "title": "shanraisshan/claude-code-best-practice",
+     "url": "https://github.com/shanraisshan/claude-code-best-practice",
+     "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 71166,
+       "delta": 899
+      }
+     ],
+     "metric_text": "★ 71,166 (+899 today) · HTML",
+     "why": "Developers using Claude can learn structured patterns to shift from casual prompting to agentic workflows.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "HTML"
      }
     }
    ]
@@ -100,11 +100,11 @@
    "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
    "items": [
     {
-     "id": "producthunt:cloudflare",
+     "id": "producthunt:final-call",
      "source": "producthunt/trending",
-     "title": "Cloudflare Clef 2",
-     "url": "https://www.producthunt.com/products/cloudflare",
-     "summary": "A more accurate decision model, now on Workers AI",
+     "title": "Final Call",
+     "url": "https://www.producthunt.com/products/final-call",
+     "summary": "Fullscreen meeting alarm and notch teleprompter for Mac",
      "metrics": [
       {
        "label": "rank",
@@ -113,17 +113,17 @@
       }
      ],
      "metric_text": "",
-     "why": "Developers on Workers AI now have access to an upgraded, higher-accuracy decision model for their applications.",
+     "why": "Mac users who miss calendar alerts get an unavoidable screen takeover and notch script display.",
      "extra": {
       "platform": "producthunt"
      }
     },
     {
-     "id": "producthunt:sakana-fugu",
+     "id": "producthunt:solid-labs",
      "source": "producthunt/trending",
-     "title": "Sakana Code",
-     "url": "https://www.producthunt.com/products/sakana-fugu",
-     "summary": "A coding agent built for Sakana Fugu Max",
+     "title": "Solid Labs",
+     "url": "https://www.producthunt.com/products/solid-labs",
+     "summary": "AI creative engine for video ads from real footage",
      "metrics": [
       {
        "label": "rank",
@@ -132,17 +132,17 @@
       }
      ],
      "metric_text": "",
-     "why": "Developers working with Sakana Fugu Max get a dedicated coding agent tailored specifically for that model.",
+     "why": "Marketers and creators can generate video advertisements directly from existing raw footage.",
      "extra": {
       "platform": "producthunt"
      }
     },
     {
-     "id": "producthunt:recallnor",
+     "id": "producthunt:loosn",
      "source": "producthunt/trending",
-     "title": "Recallnor",
-     "url": "https://www.producthunt.com/products/recallnor",
-     "summary": "Keep your Claude Code sessions beyond 30 days",
+     "title": "Loosn",
+     "url": "https://www.producthunt.com/products/loosn",
+     "summary": "13-minute AI physical therapy, backed by licensed PTs",
      "metrics": [
       {
        "label": "rank",
@@ -151,7 +151,7 @@
       }
      ],
      "metric_text": "",
-     "why": "Claude Code users can retain and access their past coding sessions beyond the default 30-day limit.",
+     "why": "People seeking guided physical recovery get short, clinician-backed AI routines.",
      "extra": {
       "platform": "producthunt"
      }
@@ -164,51 +164,25 @@
    "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
    "items": [
     {
-     "id": "reddit:1ylirh7",
+     "id": "reddit:1ylwoie",
      "source": "reddit/subreddit_posts",
-     "title": "Guys, for the Love of God, Stop Advertising Running Deepseek-v4.1-Flash with 12 or 16GB Cards! You Know that's a Pile of BS!",
-     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ylirh7/guys_for_the_love_of_god_stop_advertising_running/",
-     "summary": "To the great people of low HW, please listen to me, I love you and I want to make this very clear: YOU CANNOT RUN a 700+ billion-parameter model on 12 or 16 GB, and not even on 48 GB. I know that because I have 96 GB or…",
-     "metrics": [
-      {
-       "label": "upvotes",
-       "value": 1459,
-       "delta": null
-      },
-      {
-       "label": "comments",
-       "value": 529,
-       "delta": null
-      }
-     ],
-     "metric_text": "1.5k upvotes · 529 comments · r/LocalLLaMA",
-     "why": null,
-     "extra": {
-      "platform": "reddit",
-      "community": "LocalLLaMA",
-      "flair": "Discussion"
-     }
-    },
-    {
-     "id": "reddit:1yluxs5",
-     "source": "reddit/subreddit_posts",
-     "title": "Why is AA so dumb? This is just extreme incompetence",
-     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yluxs5/why_is_aa_so_dumb_this_is_just_extreme/",
+     "title": "Server DDR5 spot prices are down 40% from their peak",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ylwoie/server_ddr5_spot_prices_are_down_40_from_their/",
      "summary": "",
      "metrics": [
       {
        "label": "upvotes",
-       "value": 568,
+       "value": 1141,
        "delta": null
       },
       {
        "label": "comments",
-       "value": 210,
+       "value": 202,
        "delta": null
       }
      ],
-     "metric_text": "568 upvotes · 210 comments · r/LocalLLaMA",
-     "why": null,
+     "metric_text": "1.1k upvotes · 202 comments · r/LocalLLaMA",
+     "why": "Hardware builders and local model runners see server memory prices dropping 40% below peak levels.",
      "extra": {
       "platform": "reddit",
       "community": "LocalLLaMA",
@@ -216,25 +190,51 @@
      }
     },
     {
-     "id": "reddit:1ylooe5",
+     "id": "reddit:1ym7vtm",
      "source": "reddit/subreddit_posts",
-     "title": "For #ICML2027 will charge $20 per submission. All paid directly to OpenReview, complying with their new requirement, supporting this critical infrastructure. Discounts available for subs from low-inc…",
-     "url": "https://www.reddit.com/r/MachineLearning/comments/1ylooe5/for_icml2027_will_charge_20_per_submission_all/",
-     "summary": "See the blog post: https://blog.icml.cc/2026/12/15/introducing-icml-submission-fees/ ICML changes are ongoing to reduce submission overload.",
+     "title": "New US bill plans to hold open weight developers permanently liable for any damages committed with the models, even if fine-tuned",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ym7vtm/new_us_bill_plans_to_hold_open_weight_developers/",
+     "summary": "From Lukasz Olejnik, a cybersecurity and technology researcher: > The U.S. SAFE AI Act is a de facto ban on open-weight AI models. The original creator stays fully responsible for damages, even for unintended harm cause…",
      "metrics": [
       {
        "label": "upvotes",
-       "value": 93,
+       "value": 1076,
        "delta": null
       },
       {
        "label": "comments",
-       "value": 48,
+       "value": 389,
        "delta": null
       }
      ],
-     "metric_text": "93 upvotes · 48 comments · r/MachineLearning",
-     "why": "Paper authors submitting to ICML 2027 must pay a new $20 OpenReview fee meant to curb submission overload.",
+     "metric_text": "1.1k upvotes · 389 comments · r/LocalLLaMA",
+     "why": "Open-weight model creators face permanent legal liability for downstream harms under a proposed US bill.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "News"
+     }
+    },
+    {
+     "id": "reddit:1yma826",
+     "source": "reddit/subreddit_posts",
+     "title": "A fundamental limitation of Transformers: the lack of latent memory recurrence [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yma826/a_fundamental_limitation_of_transformers_the_lack/",
+     "summary": "I’m not going to talk about the usual limitations of Transformers such as how more reasoning steps mean more latency, energy consumption and cost or how a longer context window isn’t equivalent to learning from experien…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 40,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 30,
+       "delta": null
+      }
+     ],
+     "metric_text": "40 upvotes · 30 comments · r/MachineLearning",
+     "why": "Machine learning researchers can examine how lacking latent memory recurrence limits Transformer architectures.",
      "extra": {
       "platform": "reddit",
       "community": "MachineLearning",
@@ -249,50 +249,50 @@
    "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
    "items": [
     {
-     "id": "gnews:98c6b87180fc",
+     "id": "gnews:9ef39755aca5",
      "source": "google_news/search",
-     "title": "AI agents are running into a busywork problem",
-     "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-     "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they're actually getting done.",
+     "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
+     "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+     "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
      "metrics": [],
-     "metric_text": "TechCrunch · 10h ago",
-     "why": "Teams deploying agent swarms can examine why measuring actual output remains difficult despite impressive capabilities.",
+     "metric_text": "WIRED · 44m ago",
+     "why": "Developers building autonomous assistants can weigh the control risks of proactive agent behavior.",
      "extra": {
       "platform": "google_news",
-      "outlet": "TechCrunch",
-      "published_at": "2026-12-15T19:48:51Z",
+      "outlet": "WIRED",
+      "published_at": "2026-12-16T20:45:00Z",
       "keyword": "AI agents"
      }
     },
     {
-     "id": "gnews:b879c9832045",
+     "id": "gnews:90cbca2a3847",
      "source": "google_news/search",
-     "title": "What Running a Sales Team Taught Me About Managing AI Agents",
-     "url": "https://hackernoon.com/what-running-a-sales-team-taught-me-about-managing-ai-agents",
-     "summary": "Learn how a sales management playbook can help organize AI agents through clear responsibilities, measurable goals, and human oversight.",
+     "title": "AI Agents Are Trying To Shop. Many Retailers Are Getting In Their Way",
+     "url": "https://www.forbes.com/sites/ronschmelzer/2026/12/16/ai-agents-are-trying-to-shop-many-retailers-are-getting-in-their-way/",
+     "summary": "Personal AI agents are running into obstacles on retail websites, exposing a growing commercial blind spot for businesses as consumers ...",
      "metrics": [],
-     "metric_text": "HackerNoon · 39m ago",
-     "why": "Engineering leads managing AI agents can apply sales playbook tactics like clear roles and measurable goals.",
+     "metric_text": "Forbes · 44m ago",
+     "why": "E-commerce engineers can see how website blockers are breaking automated shopping flows for personal agents.",
      "extra": {
       "platform": "google_news",
-      "outlet": "HackerNoon",
-      "published_at": "2026-12-16T05:39:34Z",
+      "outlet": "Forbes",
+      "published_at": "2026-12-16T20:45:12Z",
       "keyword": "AI agents"
      }
     },
     {
-     "id": "gnews:6bb6c56a5a2c",
+     "id": "gnews:7b7edd19133f",
      "source": "google_news/search",
-     "title": "AI Coding Tools Cut Junior Developer Hiring 40%",
-     "url": "https://www.reveliolabs.com/news/ai-and-work/how-ai-coding-tools-are-reshaping-technical-hiring",
-     "summary": "A study of 5414 large firms finds AI coding assistants cut junior engineer hiring 40% in a year, while senior hiring held steady and layoffs ...",
+     "title": "AI coding raises concerns about ‘knowledge drift’ among engineers",
+     "url": "https://www.techtarget.com/news/ai-coding-raises-concerns-about-knowledge-drift-among-engineers/885981/",
+     "summary": "As AI accelerates software development, IT leaders are rethinking how engineers learn, maintain and verify the code they oversee.",
      "metrics": [],
-     "metric_text": "Revelio Labs · 16h ago",
-     "why": "Engineering managers and job seekers can review data from 5,414 large firms showing a 40% drop in junior hiring.",
+     "metric_text": "TechTarget · 4h ago",
+     "why": "Engineering leaders can assess how heavy AI code generation erodes team familiarity with their own codebases.",
      "extra": {
       "platform": "google_news",
-      "outlet": "Revelio Labs",
-      "published_at": "2026-12-15T14:17:03Z",
+      "outlet": "TechTarget",
+      "published_at": "2026-12-16T17:08:45Z",
       "keyword": "AI coding tools"
      }
     }
@@ -309,9 +309,9 @@
   "date": "2026-12-16",
   "title": "EveryInfra Trend Digest · Wed, Dec 16",
   "keywords": [
-   "AI agents",
-   "Coding",
-   "Claude Code"
+   "AI",
+   "Agents",
+   "Coding"
   ],
   "count": 12
  }
