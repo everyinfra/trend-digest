@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-17",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Thu, Dec 17",
+ "keywords": [
+  "AI",
+  "agents",
+  "Skills"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:mattpocock/skills",
+     "source": "github/trending",
+     "title": "mattpocock/skills",
+     "url": "https://github.com/mattpocock/skills",
+     "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 2,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 350615,
+       "delta": 1341
+      }
+     ],
+     "metric_text": "★ 350,615 (+1,341 today) · Shell",
+     "why": "Engineers building agent workflows can copy ready-made setups from a personal directory.",
+     "extra": {
+      "platform": "github",
+      "rank": 2,
+      "language": "Shell"
+     }
+    },
+    {
+     "id": "github:google-gemini/gemini-skills",
+     "source": "github/trending",
+     "title": "google-gemini/gemini-skills",
+     "url": "https://github.com/google-gemini/gemini-skills",
+     "summary": "Skills for the Gemini API, SDK and model/agent interactions",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 5831,
+       "delta": 242
+      }
+     ],
+     "metric_text": "★ 5,831 (+242 today) · Python",
+     "why": "Developers building with Gemini tools can grab ready-made patterns for model and agent setups.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:gofiber/fiber",
+     "source": "github/trending",
+     "title": "gofiber/fiber",
+     "url": "https://github.com/gofiber/fiber",
+     "summary": "⚡️ Express inspired web framework written in Go",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 6,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 40908,
+       "delta": 388
+      }
+     ],
+     "metric_text": "★ 40,908 (+388 today) · Go",
+     "why": "Backend developers familiar with Express can build web services in Go using a similar style.",
+     "extra": {
+      "platform": "github",
+      "rank": 6,
+      "language": "Go"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:zplayer",
+     "source": "producthunt/trending",
+     "title": "ZPLAYER",
+     "url": "https://www.producthunt.com/products/zplayer",
+     "summary": "Zune HD-inspired Spotify player for Windows, Android and TV",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Retro music fans on desktop, mobile, or television can try a nostalgic listening interface.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:perfai-security-for-vibe-coded-apps",
+     "source": "producthunt/trending",
+     "title": "Security Testing for Replit, Claude Code",
+     "url": "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps",
+     "summary": "1-Prompt Security + Fixes for Replit (and other vibe tools)",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Builders using AI coding tools can check apps for flaws and apply quick patches.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:clueso",
+     "source": "producthunt/trending",
+     "title": "Clueso AI",
+     "url": "https://www.producthunt.com/products/clueso",
+     "summary": "Edit any video by chatting",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Creators who prefer talking over timeline scrubbing can modify footage through conversational prompts.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1ymnxkb",
+     "source": "reddit/subreddit_posts",
+     "title": "We served DeepSeek V4 Pro (1.6T) across 11 GPUs in 7 countries over the public internet at 17.8 tok/s (open source)",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymnxkb/we_served_deepseek_v4_pro_16t_across_11_gpus_in_7/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 852,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 88,
+       "delta": null
+      }
+     ],
+     "metric_text": "852 upvotes · 88 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Resources"
+     }
+    },
+    {
+     "id": "reddit:1yn4xut",
+     "source": "reddit/subreddit_posts",
+     "title": "Mistral NemoChonk 95BA7B & 422BA24B",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn4xut/mistral_nemochonk_95ba7b_422ba24b/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 592,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 145,
+       "delta": null
+      }
+     ],
+     "metric_text": "592 upvotes · 145 comments · r/LocalLLaMA",
+     "why": "People who run models locally can check out two new parameter scale options.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "News"
+     }
+    },
+    {
+     "id": "reddit:1ymmzib",
+     "source": "reddit/subreddit_posts",
+     "title": "ICLR decisions [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1ymmzib/iclr_decisions_d/",
+     "summary": "They should be released by AoE on 16 Dec. Time now is https://time.is/Anywhere_on_Earth At the time of posting, it could officially be any time in the next ~13 hours. However, it seems common these days for the decision…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 45,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 29,
+       "delta": null
+      }
+     ],
+     "metric_text": "45 upvotes · 29 comments · r/MachineLearning",
+     "why": "Researchers waiting on conference outcomes can track release timing around the 16 Dec deadline.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Discussion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:92f448c477cd",
+     "source": "google_news/search",
+     "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+     "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+     "summary": "JPMorgan is rolling out more than 25 specialized AI agents to nearly 11,000 wealth management advisors to automate tasks and boost productivity.",
+     "metrics": [],
+     "metric_text": "CNBC · 3h ago",
+     "why": "Builders of enterprise assistants can see a large-scale deployment across nearly 11,000 advisors.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "CNBC",
+      "published_at": "2026-12-17T14:30:01Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:fcb1ec913b06",
+     "source": "google_news/search",
+     "title": "HSBC prevents AI agents from accessing customer accounts",
+     "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+     "summary": "HSBC is preventing AI agents from accessing its customers' accounts after warning that autonomous assistants could “go astray”.",
+     "metrics": [],
+     "metric_text": "The Guardian · 2h ago",
+     "why": "Teams designing autonomous assistants can see a major bank block account access over safety concerns.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "The Guardian",
+      "published_at": "2026-12-17T15:54:00Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:655838caa116",
+     "source": "google_news/search",
+     "title": "Recent tech outages have enterprises rethinking legacy IT. AI makes fixing it faster, but also riskier.",
+     "url": "https://www.businessinsider.com/sc/ai-assisted-development-helps-enterprises-cut-tech-debt",
+     "summary": "Enterprises can use AI-powered platforms to modernize their systems quickly without introducing more risk. AI makes modernization more urgent ...",
+     "metrics": [],
+     "metric_text": "Business Insider · 1h ago",
+     "why": "IT leaders modernizing older systems can weigh faster AI-driven updates against added operational risk.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Business Insider",
+      "published_at": "2026-12-17T17:02:00Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-17",
+  "title": "EveryInfra Trend Digest · Thu, Dec 17",
+  "keywords": [
+   "AI",
+   "agents",
+   "Skills"
+  ],
+  "count": 12
+ }
+}
