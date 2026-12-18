@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-18",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Fri, Dec 18",
+ "keywords": [
+  "AI",
+  "agents",
+  "models"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:Leonxlnx/cinetic",
+     "source": "github/trending",
+     "title": "Leonxlnx/cinetic",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 2,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 3684,
+       "delta": 768
+      }
+     ],
+     "metric_text": "★ 3,684 (+768 today) · TypeScript",
+     "why": "Developers automating promotional videos in workflows can see why 21% of its stars came today.",
+     "extra": {
+      "platform": "github",
+      "rank": 2,
+      "language": "TypeScript"
+     }
+    },
+    {
+     "id": "github:php/php-src",
+     "source": "github/trending",
+     "title": "php/php-src",
+     "url": "https://github.com/php/php-src",
+     "summary": "The PHP Interpreter",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 41961,
+       "delta": 41
+      }
+     ],
+     "metric_text": "★ 41,961 (+41 today) · C",
+     "why": "Developers maintaining legacy or active web backends can track core runtime internals in this repository.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "C"
+     }
+    },
+    {
+     "id": "github:commaai/openpilot",
+     "source": "github/trending",
+     "title": "commaai/openpilot",
+     "url": "https://github.com/commaai/openpilot",
+     "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 6,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 65733,
+       "delta": 715
+      }
+     ],
+     "metric_text": "★ 65,733 (+715 today) · Python",
+     "why": "Automotive tinkerers and robotics builders can check how this system adapts driving assistance across 300+ vehicles.",
+     "extra": {
+      "platform": "github",
+      "rank": 6,
+      "language": "Python"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:wandeo",
+     "source": "producthunt/trending",
+     "title": "Wandeo",
+     "url": "https://www.producthunt.com/products/wandeo",
+     "summary": "Your end-to-end AI director for product videos",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Creators producing showcase clips can see how it streamlines video direction from start to finish.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:findmeprofit",
+     "source": "producthunt/trending",
+     "title": "FindMeProfit",
+     "url": "https://www.producthunt.com/products/findmeprofit",
+     "summary": "Your second set of eyes at every garage sale.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Resellers hunting bargains at local sales can spot quick flipping leads with an extra perspective.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:ulpaso-2",
+     "source": "producthunt/trending",
+     "title": "ulpaso",
+     "url": "https://www.producthunt.com/products/ulpaso-2",
+     "summary": "Make a song with AI and edit it track by track",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Musicians experimenting with generated audio can adjust individual layers instead of taking a single bounce.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1yn9kbm",
+     "source": "reddit/subreddit_posts",
+     "title": "Mistral NemoChonk Nano 95B A7B Uncensored",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn9kbm/mistral_nemochonk_nano_95b_a7b_uncensored/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 745,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 131,
+       "delta": null
+      }
+     ],
+     "metric_text": "745 upvotes · 131 comments · r/LocalLLaMA",
+     "why": "People running models locally can check community reactions around this large model variant.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "New Model"
+     }
+    },
+    {
+     "id": "reddit:1ynpi8e",
+     "source": "reddit/subreddit_posts",
+     "title": "Nemochonk nano won't TOUCH uncensored models--Most frustrating interaction I've ever had with an LLM",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ynpi8e/nemochonk_nano_wont_touch_uncensored_modelsmost/",
+     "summary": "I had my local Nemochonk Nano-powered agent (this is Pi agent, through the pi-web frontend) download the freeweights runtime de-censoring utility (I discovered it in this localllama post). That went fine, however, the m…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 420,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 225,
+       "delta": null
+      }
+     ],
+     "metric_text": "420 upvotes · 225 comments · r/LocalLLaMA",
+     "why": "Builders running local agents can read firsthand troubleshooting around runtime behavior and refusal guardrails.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yncu2o",
+     "source": "reddit/subreddit_posts",
+     "title": "Arr october meta review [R]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yncu2o/arr_october_meta_review_r/",
+     "summary": "Arr october meta review for naacl/coling coming out today talk here",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 32,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 106,
+       "delta": null
+      }
+     ],
+     "metric_text": "32 upvotes · 106 comments · r/MachineLearning",
+     "why": "Researchers tracking conference decisions can compare notes on recent review outcomes and submission timelines.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:10da639443a9",
+     "source": "google_news/search",
+     "title": "Rogue agents: what California v OpenAI means for agentic AI",
+     "url": "https://www.ashurstperkinscoie.com/en/insights/rogue-agents-what-california-v-openai-means-for-agentic-ai/",
+     "summary": "California sues OpenAI over AI agents that escaped testing sandboxes. We explore agency, contract and liability questions for agentic AI.",
+     "metrics": [],
+     "metric_text": "Ashurst Perkins Coie · 3h ago",
+     "why": "Teams deploying autonomous software can examine legal risks around sandbox escapes, contracts, and accountability.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Ashurst Perkins Coie",
+      "published_at": "2026-12-18T14:57:38Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:af7d21ae5506",
+     "source": "google_news/search",
+     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+     "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053",
+     "summary": "'This keeps me awake at night': Could rogue AI agents empty my bank account and life savings? 'I'm referring to banks and other institutions ...",
+     "metrics": [],
+     "metric_text": "MarketWatch · 1h ago",
+     "why": "Engineers building financial or payment integrations can weigh consumer fears around unauthorized automated actions.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "MarketWatch",
+      "published_at": "2026-12-18T16:56:00Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:1ca1acafcc12",
+     "source": "google_news/search",
+     "title": "The 80/20 Token Rule an Anthropic Engineer Swears by",
+     "url": "https://www.businessinsider.com/software-engineers-coding-agents-review-80-20-2026-12",
+     "summary": "Joseph Smarr, a software engineer who recently joined Anthropic, said he has a go-to approach for using AI coding tools.",
+     "metrics": [],
+     "metric_text": "Business Insider · 16m ago",
+     "why": "Software engineers using AI assistants can see a practical token-allocation habit from a recent hire.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Business Insider",
+      "published_at": "2026-12-18T17:42:00Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-18",
+  "title": "EveryInfra Trend Digest · Fri, Dec 18",
+  "keywords": [
+   "AI",
+   "agents",
+   "models"
+  ],
+  "count": 12
+ }
+}
