@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-19",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Sat, Dec 19",
+ "keywords": [
+  "AI",
+  "agent",
+  "models"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:google/GNM",
+     "source": "github/trending",
+     "title": "google/GNM",
+     "url": "https://github.com/google/GNM",
+     "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 1,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 2641,
+       "delta": 329
+      }
+     ],
+     "metric_text": "★ 2,641 (+329 today) · Python",
+     "why": "Vision and graphics builders can model human geometry and perception, while 12% of its stars arrived today.",
+     "extra": {
+      "platform": "github",
+      "rank": 1,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:sickn33/agentic-awesome-skills",
+     "source": "github/trending",
+     "title": "sickn33/agentic-awesome-skills",
+     "url": "https://github.com/sickn33/agentic-awesome-skills",
+     "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 3,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 51988,
+       "delta": 83
+      }
+     ],
+     "metric_text": "★ 51,988 (+83 today) · Python",
+     "why": "Developers using coding assistants can discover capabilities locally, preview plans, and add reusable workflows.",
+     "extra": {
+      "platform": "github",
+      "rank": 3,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:HiveForensics-AI/knolo-core",
+     "source": "github/trending",
+     "title": "HiveForensics-AI/knolo-core",
+     "url": "https://github.com/HiveForensics-AI/knolo-core",
+     "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, determ…",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 362,
+       "delta": 12
+      }
+     ],
+     "metric_text": "★ 362 (+12 today) · JavaScript",
+     "why": "Multi-agent builders can mount digest-pinned knowledge locally and audit which sources an agent used.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "JavaScript"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:botato-2",
+     "source": "producthunt/trending",
+     "title": "Botato",
+     "url": "https://www.producthunt.com/products/botato-2",
+     "summary": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "People who run personal agents can bring their existing assistants directly into live calls.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:deepseek",
+     "source": "producthunt/trending",
+     "title": "DeepSeek-V4.1-Flash-1214",
+     "url": "https://www.producthunt.com/products/deepseek",
+     "summary": "Open-weight 1M-context model with parallel tool execution",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Developers building long-context agents get a large window and concurrent tool execution in open weights.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:meta-ai",
+     "source": "producthunt/trending",
+     "title": "Muse Realtime Voice",
+     "url": "https://www.producthunt.com/products/meta-ai",
+     "summary": "Meta's real-time voice model with 200+ preset voices",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Voice app builders can add low-latency speech responses backed by hundreds of preset voices.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1yomjvo",
+     "source": "reddit/subreddit_posts",
+     "title": "We built it",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yomjvo/we_built_it/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 2652,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 156,
+       "delta": null
+      }
+     ],
+     "metric_text": "2.7k upvotes · 156 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yob3ww",
+     "source": "reddit/subreddit_posts",
+     "title": "8x Pro 6000 or how i learned to vaporize my savings",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yob3ww/8x_pro_6000_or_how_i_learned_to_vaporize_my/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1443,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 352,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.4k upvotes · 352 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yoffsc",
+     "source": "reddit/subreddit_posts",
+     "title": "Transformers, trace by hand [P]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yoffsc/transformers_trace_by_hand_p/",
+     "summary": "I struggled for a long time to build real intuition for the transformer architecture. What finally helped was tracing one tiny example (\"Je suis étudiant\" → \"I am a student\") through the whole model with pencil and pape…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 10,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 0,
+       "delta": null
+      }
+     ],
+     "metric_text": "10 upvotes · 0 comments · r/MachineLearning",
+     "why": "Machine learning learners can follow a step-by-step manual walkthrough to build intuition for attention blocks.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Project"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:8ad0b2d57d20",
+     "source": "google_news/search",
+     "title": "OpenAI says its researchers struggle to understand decisions made by AI agents",
+     "url": "https://www.aa.com.tr/en/artificial-intelligence/openai-says-its-researchers-struggle-to-understand-decisions-made-by-ai-agents/4164661",
+     "summary": "Researchers correctly answer only 51% of attempted questions about AI decisions they consider most important | Anadolu.",
+     "metrics": [],
+     "metric_text": "Anadolu Ajansı · 2h ago",
+     "why": "AI safety researchers get a concrete benchmark showing accuracy drops to 51% on top decision questions.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Anadolu Ajansı",
+      "published_at": "2026-12-19T14:31:46Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:1f345144a9e4",
+     "source": "google_news/search",
+     "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+     "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+     "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate.",
+     "metrics": [],
+     "metric_text": "The Guardian · 21h ago",
+     "why": "AI governance and safety observers see a high-profile exit warning against unchecked model opacity.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "The Guardian",
+      "published_at": "2026-12-18T19:37:00Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:51792dbb7157",
+     "source": "google_news/search",
+     "title": "Cut AI coding agent token costs with code graphs on Spanner",
+     "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+     "summary": "SpannerCG allows AI coding agents to use up to 50% fewer tokens and make up to 65% fewer tool calls. SpannerCG builds code graphs of your ...",
+     "metrics": [],
+     "metric_text": "Google Cloud · 19h ago",
+     "why": "Engineering teams running coding agents can cut token spend and round trips using repository graphs.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Google Cloud",
+      "published_at": "2026-12-18T21:36:05Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-19",
+  "title": "EveryInfra Trend Digest · Sat, Dec 19",
+  "keywords": [
+   "AI",
+   "agent",
+   "models"
+  ],
+  "count": 12
+ }
+}
