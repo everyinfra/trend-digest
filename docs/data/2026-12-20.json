@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-20",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Sun, Dec 20",
+ "keywords": [
+  "AI agents",
+  "Claude",
+  "coding"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:ag-ui-protocol/ag-ui",
+     "source": "github/trending",
+     "title": "ag-ui-protocol/ag-ui",
+     "url": "https://github.com/ag-ui-protocol/ag-ui",
+     "summary": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 23221,
+       "delta": 91
+      }
+     ],
+     "metric_text": "★ 23,221 (+91 today) · TypeScript",
+     "why": "Frontend engineers can connect web or client apps to autonomous agents using one shared event stream.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "TypeScript"
+     }
+    },
+    {
+     "id": "github:1jehuang/jcode",
+     "source": "github/trending",
+     "title": "1jehuang/jcode",
+     "url": "https://github.com/1jehuang/jcode",
+     "summary": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 5,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 22948,
+       "delta": 180
+      }
+     ],
+     "metric_text": "★ 22,948 (+180 today) · Rust",
+     "why": "Engineers running several coding agents at once can coordinate parallel repo sessions with lower memory overhead.",
+     "extra": {
+      "platform": "github",
+      "rank": 5,
+      "language": "Rust"
+     }
+    },
+    {
+     "id": "github:antirez/ds4",
+     "source": "github/trending",
+     "title": "antirez/ds4",
+     "url": "https://github.com/antirez/ds4",
+     "summary": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 6,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 24991,
+       "delta": 202
+      }
+     ],
+     "metric_text": "★ 24,991 (+202 today) · C",
+     "why": "Developers who run models locally on Apple silicon or GPUs can execute DeepSeek 4 locally.",
+     "extra": {
+      "platform": "github",
+      "rank": 6,
+      "language": "C"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:morgen",
+     "source": "producthunt/trending",
+     "title": "Morgen MCP",
+     "url": "https://www.producthunt.com/products/morgen",
+     "summary": "Plan your day by asking Claude or ChatGPT",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "People who use Claude or ChatGPT can manage daily schedules directly through an assistant.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:hue-5",
+     "source": "producthunt/trending",
+     "title": "Hue",
+     "url": "https://www.producthunt.com/products/hue-5",
+     "summary": "Test your AI agent in simulated Gmail, Slack and more",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Agent builders can test tool behavior inside fake Gmail and Slack environments before live runs.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:awake-6",
+     "source": "producthunt/trending",
+     "title": "Awake",
+     "url": "https://www.producthunt.com/products/awake-6",
+     "summary": "Keep your Mac awake when you need it",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Mac users can prevent system sleep during long tasks without changing global power settings.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1yp6p2z",
+     "source": "reddit/subreddit_posts",
+     "title": "Claude sabotaged latest Strata 0.2.35 release",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yp6p2z/claude_sabotaged_latest_strata_0235_release/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 2721,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 493,
+       "delta": null
+      }
+     ],
+     "metric_text": "2.7k upvotes · 493 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "News"
+     }
+    },
+    {
+     "id": "reddit:1yotka2",
+     "source": "reddit/subreddit_posts",
+     "title": "MITNC LICENCE (OPEN FOR ANYONE EXCEPT ANTHROPIC)",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yotka2/mitnc_licence_open_for_anyone_except_anthropic/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1109,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 108,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.1k upvotes · 108 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1ypcj10",
+     "source": "reddit/subreddit_posts",
+     "title": "Switching from Anthropic models to other labs, your thoughts? [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1ypcj10/switching_from_anthropic_models_to_other_labs/",
+     "summary": "Hey All, I am currently using Anthropic models for research purposes, and I have a Claude Max subscription (the 100-euro one). I regularly use Claude Code to reproduce papers and aid me with my own research design as we…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 87,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 40,
+       "delta": null
+      }
+     ],
+     "metric_text": "87 upvotes · 40 comments · r/MachineLearning",
+     "why": "Researchers relying on Anthropic tools for paper reproduction and study design can compare alternatives from other labs.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Discussion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:072c8142bfba",
+     "source": "google_news/search",
+     "title": "I Gave a Team of AI Agents $1,000 to Trade Stocks. They Lost a Third of It.",
+     "url": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd",
+     "summary": "An artificial-intelligence team managed my portfolio for weeks. Many of the trades were busts.",
+     "metrics": [],
+     "metric_text": "WSJ · 17h ago",
+     "why": "Retail traders and fintech builders can see how autonomous trading agents handled real money over weeks.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "WSJ",
+      "published_at": "2026-12-20T00:00:00Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:dc6b2d862293",
+     "source": "google_news/search",
+     "title": "AI, Tech and Money Live: When AI Agents Become Your Customers",
+     "url": "https://www.adweek.com/webinars/ai-tech-and-money-live-when-ai-agents-become-your-customers/",
+     "summary": "AI agents are taking on a growing role in advertising and commerce, from planning and buying media to researching products and making purchases ...",
+     "metrics": [],
+     "metric_text": "ADWEEK · 4h ago",
+     "why": "Marketers and commerce builders can see how automated buyers are changing ad planning and purchasing.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "ADWEEK",
+      "published_at": "2026-12-20T13:25:37Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:b520753d3873",
+     "source": "google_news/search",
+     "title": "SpaceX Struggles to Keep Users Locked Into Grok in AI Coding Tool",
+     "url": "https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool",
+     "summary": "SpaceX loses more margin when customers choose Claude or other third-party models over Grok. Grok went from zero usage inside Cursor in June to ...",
+     "metrics": [],
+     "metric_text": "The Information · 1h ago",
+     "why": "AI tool makers and model providers can see how third-party model choice pressures native model adoption.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "The Information",
+      "published_at": "2026-12-20T16:00:00Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-20",
+  "title": "EveryInfra Trend Digest · Sun, Dec 20",
+  "keywords": [
+   "AI agents",
+   "Claude",
+   "coding"
+  ],
+  "count": 12
+ }
+}
