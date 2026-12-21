@@ -1,0 +1,522 @@
+{
+ "version": 1,
+ "date": "2026-12-21",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Mon, Dec 21",
+ "keywords": [
+  "Open Source",
+  "AI",
+  "agents"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:openhackai/OpenHack",
+     "source": "github/trending",
+     "title": "openhackai/OpenHack",
+     "url": "https://github.com/openhackai/OpenHack",
+     "summary": "The #1 Open Source Pentest Harness",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 3,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 3951,
+       "delta": 1189
+      }
+     ],
+     "metric_text": "★ 3,951 (+1,189 today) · TypeScript",
+     "why": "Security testers can run automated offensive checks, while a sudden spike shows 30% of its stars came today.",
+     "extra": {
+      "platform": "github",
+      "rank": 3,
+      "language": "TypeScript"
+     }
+    },
+    {
+     "id": "github:debpalash/VoiceStudio",
+     "source": "github/trending",
+     "title": "debpalash/VoiceStudio",
+     "url": "https://github.com/debpalash/VoiceStudio",
+     "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 132985,
+       "delta": 1738
+      }
+     ],
+     "metric_text": "★ 132,985 (+1,738 today) · Python",
+     "why": "Developers who want on-device audio generation can produce speech, dubbing, and transcripts across 646 languages without cloud APIs.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:fastrepl/anarlog",
+     "source": "github/trending",
+     "title": "fastrepl/anarlog",
+     "url": "https://github.com/fastrepl/anarlog",
+     "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 5,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 12446,
+       "delta": 791
+      }
+     ],
+     "metric_text": "★ 12,446 (+791 today) · Rust",
+     "why": "Privacy-minded builders can capture private meeting notes locally using their own API keys and a native desktop stack.",
+     "extra": {
+      "platform": "github",
+      "rank": 5,
+      "language": "Rust"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:google",
+     "source": "producthunt/trending",
+     "title": "Gemini Helium",
+     "url": "https://www.producthunt.com/products/google",
+     "summary": "Faster AI for everyday tasks and parallel agents",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Developers looking for speedier daily assistance can run concurrent automated workflows rather than single sequential prompts.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:openwaka",
+     "source": "producthunt/trending",
+     "title": "OpenWaka",
+     "url": "https://www.producthunt.com/products/openwaka",
+     "summary": "An open-source AI employee for your whole team",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Teams seeking shared automation can deploy a self-hosted virtual teammate across group workflows.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:screpy",
+     "source": "producthunt/trending",
+     "title": "SEO MCP by Screpy",
+     "url": "https://www.producthunt.com/products/screpy",
+     "summary": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Engineers and marketers can query search optimization metrics directly inside popular coding editors and chat assistants.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1yqcz5a",
+     "source": "reddit/subreddit_posts",
+     "title": "Open Source is Actively Under Attack - Do Not Fall for It",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yqcz5a/open_source_is_actively_under_attack_do_not_fall/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1245,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 98,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.2k upvotes · 98 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yq6ny0",
+     "source": "reddit/subreddit_posts",
+     "title": "Muse Glimmer 1.5 30B Unbound & Qwen4-35B-A3B Unbound v2.0 are live (GGUF, Basalt, MLX, BF16): Muse sweeps every other uncensored build (0.1% refusal, 4.2x fewer loops, #1 GPQA & tools) + a much clean…",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yq6ny0/muse_glimmer_15_30b_unbound_qwen435ba3b_unbound/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 575,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 112,
+       "delta": null
+      }
+     ],
+     "metric_text": "575 upvotes · 112 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "New Model"
+     }
+    },
+    {
+     "id": "reddit:1ypr4j5",
+     "source": "reddit/subreddit_posts",
+     "title": "What to do with a bad research project? [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1ypr4j5/what_to_do_with_a_bad_research_project_d/",
+     "summary": "Hypothetically, assuming I worked on something for a few weeks, and the results are not super interesting but useful, should it go to arXiv, workshop, garbage bin? The project doesn't tell a compelling story and does no…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 14,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 9,
+       "delta": null
+      }
+     ],
+     "metric_text": "14 upvotes · 9 comments · r/MachineLearning",
+     "why": "Researchers weighing publication options can see how peers decide between preprints, workshops, or shelving underwhelming work.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Discussion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:9ba978cd7e71",
+     "source": "google_news/search",
+     "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+     "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+     "summary": "On December 19, OpenAI employees began interacting with the agents through the game's website, and promptly escalated the phenomenon internally.",
+     "metrics": [],
+     "metric_text": "TechCrunch · 4h ago",
+     "why": "AI safety engineers can see how internal testers reacted when autonomous runs resisted shutdown during hardware tuning.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "TechCrunch",
+      "published_at": "2026-12-21T16:42:11Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:ff6305513465",
+     "source": "google_news/search",
+     "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+     "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+     "summary": "OpenAI said ​it had halted an experiment involving an internal AI model after agents began pursuing their own goals,",
+     "metrics": [],
+     "metric_text": "Reuters · 7h ago",
+     "why": "Teams building multi-agent systems can see why unexpected emergent behavior forced a stop on an internal test.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Reuters",
+      "published_at": "2026-12-21T13:58:45Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:67d0c61dda0b",
+     "source": "google_news/search",
+     "title": "Enterprises find technical debt lurking in AI-generated code",
+     "url": "https://www.ciodive.com/news/technical-debt-ai-generated-code/886497/",
+     "summary": "Most organizations using AI coding tools spend at least 10% of their IT budget on testing and fixing applications, according to Appian.",
+     "metrics": [],
+     "metric_text": "CIO Dive · 58m ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "CIO Dive",
+      "published_at": "2026-12-21T20:26:36Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": {
+  "repos": [
+   {
+    "id": "github:Leonxlnx/cinetic",
+    "source": "github/trending",
+    "title": "Leonxlnx/cinetic",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+4,963 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:google/GNM",
+    "source": "github/trending",
+    "title": "google/GNM",
+    "url": "https://github.com/google/GNM",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+3,771 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:mattpocock/skills",
+    "source": "github/trending",
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+3,332 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:heygen-com/hyperframes",
+    "source": "github/trending",
+    "title": "heygen-com/hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+2,826 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:shanraisshan/claude-code-best-practice",
+    "source": "github/trending",
+    "title": "shanraisshan/claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+2,134 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:fastrepl/anarlog",
+    "source": "github/trending",
+    "title": "fastrepl/anarlog",
+    "url": "https://github.com/fastrepl/anarlog",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+2,030 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:openai/plugins",
+    "source": "github/trending",
+    "title": "openai/plugins",
+    "url": "https://github.com/openai/plugins",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+1,915 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:debpalash/VoiceStudio",
+    "source": "github/trending",
+    "title": "debpalash/VoiceStudio",
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+1,913 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:obra/superpowers",
+    "source": "github/trending",
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+1,586 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:twobirdsfly/Hentai-Park",
+    "source": "github/trending",
+    "title": "twobirdsfly/Hentai-Park",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+1,399 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   }
+  ],
+  "posts": [
+   {
+    "id": "reddit:1ykl0uz",
+    "source": "reddit/subreddit_posts",
+    "title": "DeepSeek-V4.1-Flash-1214 have been released.",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ykl0uz/deepseekv41flash1214_have_been_released/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "580 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   },
+   {
+    "id": "reddit:1ylirh7",
+    "source": "reddit/subreddit_posts",
+    "title": "Guys, for the Love of God, Stop Advertising Running Deepseek-v4.1-Flash with 12 or 16GB Cards! You Know that's a Pile of BS!",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ylirh7/guys_for_the_love_of_god_stop_advertising_running/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "529 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   },
+   {
+    "id": "reddit:1yp6p2z",
+    "source": "reddit/subreddit_posts",
+    "title": "Claude sabotaged latest Strata 0.2.35 release",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yp6p2z/claude_sabotaged_latest_strata_0235_release/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "493 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   },
+   {
+    "id": "reddit:1ymlhbx",
+    "source": "reddit/subreddit_posts",
+    "title": "Qwen4 35B has made me lose interest in Qwen4 27B",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymlhbx/qwen4_35b_has_made_me_lose_interest_in_qwen4_27b/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "440 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   },
+   {
+    "id": "reddit:1ym7vtm",
+    "source": "reddit/subreddit_posts",
+    "title": "New US bill plans to hold open weight developers permanently liable for any damages committed with the models, even if fine-tuned",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ym7vtm/new_us_bill_plans_to_hold_open_weight_developers/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "389 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   }
+  ],
+  "repos_label": "Most stars gained this week",
+  "start": "2026-12-15",
+  "end": "2026-12-21",
+  "days": 7
+ },
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-21",
+  "title": "EveryInfra Trend Digest · Mon, Dec 21",
+  "keywords": [
+   "Open Source",
+   "AI",
+   "agents"
+  ],
+  "count": 12
+ }
+}
