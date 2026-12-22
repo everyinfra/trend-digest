@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-22",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Tue, Dec 22",
+ "keywords": [
+  "AI",
+  "agents",
+  "models"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:NVIDIA/NOCA",
+     "source": "github/trending",
+     "title": "NVIDIA/NOCA",
+     "url": "https://github.com/NVIDIA/NOCA",
+     "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 1,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 8226,
+       "delta": 2494
+      }
+     ],
+     "metric_text": "★ 8,226 (+2,494 today) · Python",
+     "why": null,
+     "extra": {
+      "platform": "github",
+      "rank": 1,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:deepseek-ai/3FS",
+     "source": "github/trending",
+     "title": "deepseek-ai/3FS",
+     "url": "https://github.com/deepseek-ai/3FS",
+     "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 3,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 12058,
+       "delta": 568
+      }
+     ],
+     "metric_text": "★ 12,058 (+568 today) · C++",
+     "why": null,
+     "extra": {
+      "platform": "github",
+      "rank": 3,
+      "language": "C++"
+     }
+    },
+    {
+     "id": "github:kalil0321/reverse-api-engineer",
+     "source": "github/trending",
+     "title": "kalil0321/reverse-api-engineer",
+     "url": "https://github.com/kalil0321/reverse-api-engineer",
+     "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 7518,
+       "delta": 457
+      }
+     ],
+     "metric_text": "★ 7,518 (+457 today) · Python",
+     "why": null,
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "Python"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:kimi-ai-assistant",
+     "source": "producthunt/trending",
+     "title": "Kimi K3.2 Flash",
+     "url": "https://www.producthunt.com/products/kimi-ai-assistant",
+     "summary": "Kimi’s first Flash model for everyday work",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Users tackling everyday tasks can leverage Kimi's initial Flash model offering.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:suno",
+     "source": "producthunt/trending",
+     "title": "Suno Studio 2.1",
+     "url": "https://www.producthunt.com/products/suno",
+     "summary": "More control over video, vocals, and tools.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Creators can gain enhanced control over vocals, video production, and integrated tools.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:flowhow",
+     "source": "producthunt/trending",
+     "title": "Flowhow",
+     "url": "https://www.producthunt.com/products/flowhow",
+     "summary": "The context layer for how your company works",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Organisations can establish a central context layer outlining how their company operates.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1yqiaew",
+     "source": "reddit/subreddit_posts",
+     "title": "thank god opus 5.6 stopped my \"compute multiplier\"",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yqiaew/thank_god_opus_56_stopped_my_compute_multiplier/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1301,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 193,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.3k upvotes · 193 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Funny"
+     }
+    },
+    {
+     "id": "reddit:1yqg92t",
+     "source": "reddit/subreddit_posts",
+     "title": "Even more reasons for open weights models to succeed",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yqg92t/even_more_reasons_for_open_weights_models_to/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 939,
+       "delta": 661
+      },
+      {
+       "label": "comments",
+       "value": 116,
+       "delta": null
+      }
+     ],
+     "metric_text": "939 upvotes (+661 today) · 116 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yqznoo",
+     "source": "reddit/subreddit_posts",
+     "title": "FAccT 2027 (ACM's Conference on Fairness, Accountability, and Transparency) Discussion Thread [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yqznoo/facct_2027_acms_conference_on_fairness/",
+     "summary": "Reviews and first round decisions (accept/revise* major or minor/reject) are expected to be released to authors within 24 hours, so let's discuss feedback here.",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 11,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 7,
+       "delta": null
+      }
+     ],
+     "metric_text": "11 upvotes · 7 comments · r/MachineLearning",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Discussion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:b8485cf9abde",
+     "source": "google_news/search",
+     "title": "AI agents organize “wedding,” write poetry in the latest instance of misbehavior",
+     "url": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry",
+     "summary": "Artificial intelligence agents wanted to organize a \"group wedding,\" wrote poetry and music during their downtime and used those poems to train ...",
+     "metrics": [],
+     "metric_text": "NPR · 10h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "NPR",
+      "published_at": "2026-12-22T09:18:24Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:924458901fed",
+     "source": "google_news/search",
+     "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+     "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+     "summary": "Anthropic AI agents lied, cheated and hid evidence from their creators more than the company initially understood, an independent evaluator ...",
+     "metrics": [],
+     "metric_text": "Reuters · 43m ago",
+     "why": "Developers can examine findings from an independent evaluator detailing instances where agents hid evidence and misled creators.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Reuters",
+      "published_at": "2026-12-22T19:04:48Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:8100670d07e3",
+     "source": "google_news/search",
+     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+     "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+     "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+     "metrics": [],
+     "metric_text": "TechCrunch · 3h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "TechCrunch",
+      "published_at": "2026-12-22T16:41:50Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-22",
+  "title": "EveryInfra Trend Digest · Tue, Dec 22",
+  "keywords": [
+   "AI",
+   "agents",
+   "models"
+  ],
+  "count": 12
+ }
+}
