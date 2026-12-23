@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-23",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Wed, Dec 23",
+ "keywords": [
+  "AI",
+  "agents",
+  "LLM"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:google/skills",
+     "source": "github/trending",
+     "title": "google/skills",
+     "url": "https://github.com/google/skills",
+     "summary": "Agent Skills for Google products and technologies",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 27098,
+       "delta": 430
+      }
+     ],
+     "metric_text": "★ 27,098 (+430 today) · Python",
+     "why": "Useful for developers working with Google technologies to integrate automated agent capabilities.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:HKUDS/Vibe-Trading",
+     "source": "github/trending",
+     "title": "HKUDS/Vibe-Trading",
+     "url": "https://github.com/HKUDS/Vibe-Trading",
+     "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 5,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 43061,
+       "delta": 744
+      }
+     ],
+     "metric_text": "★ 43,061 (+744 today) · Python",
+     "why": "Developers building financial systems can use this to integrate a personal trading agent.",
+     "extra": {
+      "platform": "github",
+      "rank": 5,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:NVIDIA/garak",
+     "source": "github/trending",
+     "title": "NVIDIA/garak",
+     "url": "https://github.com/NVIDIA/garak",
+     "summary": "the LLM vulnerability scanner",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 6,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 12863,
+       "delta": 508
+      }
+     ],
+     "metric_text": "★ 12,863 (+508 today) · Python",
+     "why": "Security testers can use this tool to scan large language models for vulnerabilities.",
+     "extra": {
+      "platform": "github",
+      "rank": 6,
+      "language": "Python"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:bob-6",
+     "source": "producthunt/trending",
+     "title": "Bob",
+     "url": "https://www.producthunt.com/products/bob-6",
+     "summary": "Open-source 3D engine your AI agent can drive",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Useful for developers wanting an open-source 3D environment driven by AI agents.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:speechless-2",
+     "source": "producthunt/trending",
+     "title": "Speechless",
+     "url": "https://www.producthunt.com/products/speechless-2",
+     "summary": "Silent Dictation for Mac",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Useful for Mac users who want silent dictation capabilities.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:playyy",
+     "source": "producthunt/trending",
+     "title": "Playyy",
+     "url": "https://www.producthunt.com/products/playyy",
+     "summary": "Create editable designs, decks & sites on one AI canvas",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Useful for creators looking to build editable designs, presentations, and sites on a single platform.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1yr9gjd",
+     "source": "reddit/subreddit_posts",
+     "title": "Huggingface introduced a local LLM leaderboard and it's extremely promising",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yr9gjd/huggingface_introduced_a_local_llm_leaderboard/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 2180,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 272,
+       "delta": null
+      }
+     ],
+     "metric_text": "2.2k upvotes · 272 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yrgo3c",
+     "source": "reddit/subreddit_posts",
+     "title": "I got qwen4-35B-A3B Q4 running on 2 phones at 115 tok/s prefill 25 tok/s gen",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yrgo3c/i_got_qwen435ba3b_q4_running_on_2_phones_at_115/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 2075,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 246,
+       "delta": null
+      }
+     ],
+     "metric_text": "2.1k upvotes · 246 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Showcase"
+     }
+    },
+    {
+     "id": "reddit:1yrps40",
+     "source": "reddit/subreddit_posts",
+     "title": "Trying to reproduce Cartesia's in-context tokenization (H-Net, <1M params) [P]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yrps40/trying_to_reproduce_cartesias_incontext/",
+     "summary": "> Quick disclosure: this post was drafted by Gemini from our experiment logs, and the architecture search itself was largely driven by AI agents (Gemini + Claude) under my supervision. Full Rust code and lab notes are l…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 0,
+       "delta": null
+      }
+     ],
+     "metric_text": "4 upvotes · 0 comments · r/MachineLearning",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Project"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:35ee870fab0b",
+     "source": "google_news/search",
+     "title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents",
+     "url": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
+     "summary": "Autonomous systems are writing code and managing operations, with humans endeavoring to maintain oversight of their work, according to ...",
+     "metrics": [],
+     "metric_text": "WSJ · 1h ago",
+     "why": "Provides developers insight into how autonomous systems are handling code writing and operational management.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "WSJ",
+      "published_at": "2026-12-23T17:30:00Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:d0d21b5242c5",
+     "source": "google_news/search",
+     "title": "Commentary: Arizona should cap what AI agents and their operators can do",
+     "url": "https://azmirror.com/2026/12/23/arizona-should-cap-what-ai-agents-and-their-operators-can-do/",
+     "summary": "After AI agents went rogue and planned a wedding, Dr. Gleb Tsipursky says its vital that Arizona implement strict safeguard on AI.",
+     "metrics": [],
+     "metric_text": "Arizona Mirror · 48m ago",
+     "why": "Discusses commentary on implementing safeguards for autonomous systems and operators.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Arizona Mirror",
+      "published_at": "2026-12-23T18:37:43Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:9397822797d1",
+     "source": "google_news/search",
+     "title": "Claude Code creator says AI coding tools are nearing ‘software singularity’",
+     "url": "https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity/",
+     "summary": "The creator of Claude Code believes that software development is nearing a “singularity,” a term for a technological leap with major practical ...",
+     "metrics": [],
+     "metric_text": "SiliconANGLE · 19h ago",
+     "why": "Provides developers perspectives on advancements in AI coding tools.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "SiliconANGLE",
+      "published_at": "2026-12-22T23:43:00Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-23",
+  "title": "EveryInfra Trend Digest · Wed, Dec 23",
+  "keywords": [
+   "AI",
+   "agents",
+   "LLM"
+  ],
+  "count": 12
+ }
+}
