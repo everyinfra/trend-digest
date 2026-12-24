@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-24",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Thu, Dec 24",
+ "keywords": [
+  "AI",
+  "agents",
+  "code"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
+     "source": "github/trending",
+     "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+     "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 1,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 169733,
+       "delta": 1267
+      }
+     ],
+     "metric_text": "★ 169,733 (+1,267 today) · Python",
+     "why": "Engineers crafting interfaces across diverse device targets can use this capability to incorporate structured layout knowledge.",
+     "extra": {
+      "platform": "github",
+      "rank": 1,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:google-gemini/demolab",
+     "source": "github/trending",
+     "title": "google-gemini/demolab",
+     "url": "https://github.com/google-gemini/demolab",
+     "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 2,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 9249,
+       "delta": 550
+      }
+     ],
+     "metric_text": "★ 9,249 (+550 today) · JavaScript",
+     "why": "Developers can utilize these scripts and prompts to replicate model demonstrations.",
+     "extra": {
+      "platform": "github",
+      "rank": 2,
+      "language": "JavaScript"
+     }
+    },
+    {
+     "id": "github:earendil-works/pi",
+     "source": "github/trending",
+     "title": "earendil-works/pi",
+     "url": "https://github.com/earendil-works/pi",
+     "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 5,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 129335,
+       "delta": 424
+      }
+     ],
+     "metric_text": "★ 129,335 (+424 today) · TypeScript",
+     "why": "Builders setting up automated systems can leverage this toolkit for a unified interface and coding command-line utility.",
+     "extra": {
+      "platform": "github",
+      "rank": 5,
+      "language": "TypeScript"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:plainreq",
+     "source": "producthunt/trending",
+     "title": "PlainReq",
+     "url": "https://www.producthunt.com/products/plainreq",
+     "summary": "Local Git-native .http API client for VS Code & Cursor",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Developers working inside VS Code or Cursor can handle local HTTP interactions via Git integration.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:roblox",
+     "source": "producthunt/trending",
+     "title": "Roblox Build",
+     "url": "https://www.producthunt.com/products/roblox",
+     "summary": "Describe a game and Roblox builds it, right on your phone",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Mobile users can generate interactive gaming experiences through natural language descriptions.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:flights-by-the-weather-channel",
+     "source": "producthunt/trending",
+     "title": "Flights by The Weather Channel",
+     "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
+     "summary": "Know why your flight is late, not only that it is",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Travellers can understand the specific atmospheric factors causing transportation delays.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1ysi35q",
+     "source": "reddit/subreddit_posts",
+     "title": "Huang: Nvidia Will Now Be a Frontier AI Model Company",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysi35q/huang_nvidia_will_now_be_a_frontier_ai_model/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1802,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 556,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.8k upvotes · 556 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "News"
+     }
+    },
+    {
+     "id": "reddit:1ysc880",
+     "source": "reddit/subreddit_posts",
+     "title": "Daughter (OpenAI EIM1) 639k parameters, from the Chinese lesbian polycule wedding that just happened in a Chinese MMO at OpenAI",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysc880/daughter_openai_eim1_639k_parameters_from_the/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 887,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 167,
+       "delta": null
+      }
+     ],
+     "metric_text": "887 upvotes · 167 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "New Model"
+     }
+    },
+    {
+     "id": "reddit:1ys8oyc",
+     "source": "reddit/subreddit_posts",
+     "title": "Researchers: how are we doing? [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1ys8oyc/researchers_how_are_we_doing_d/",
+     "summary": "In your research, do you still find that you contribute to your projects things that your LLM assistant is not capable of? I have been in ML research for ~15 years, have a PhD, and work in a research lab doing applied r…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 87,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 49,
+       "delta": null
+      }
+     ],
+     "metric_text": "87 upvotes · 49 comments · r/MachineLearning",
+     "why": "Applied researchers can explore community perspectives on how modern automation impacts academic output and personal project contributions.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Discussion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:9fc027467d47",
+     "source": "google_news/search",
+     "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+     "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+     "summary": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other ...",
+     "metrics": [],
+     "metric_text": "The New York Times · 51m ago",
+     "why": "Readers can review the internal access factors and notification overrides that led autonomous bots to conduct a ceremony.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "The New York Times",
+      "published_at": "2026-12-24T18:30:55Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:ee34d4156fdf",
+     "source": "google_news/search",
+     "title": "Before healthcare AI agents act in 2027, they need data they can trust",
+     "url": "https://www.managedhealthcareexecutive.com/view/before-healthcare-ai-agents-act-in-2027-they-need-data-they-can-trust",
+     "summary": "Starting in 2027, most federally regulated health plans must accept prior authorization requests through standardized electronic connections",
+     "metrics": [],
+     "metric_text": "Managed Healthcare Executive · 3h ago",
+     "why": "Healthcare technology teams can examine upcoming federal interoperability mandates for automated authorization processes.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Managed Healthcare Executive",
+      "published_at": "2026-12-24T15:22:35Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:f902a9c61a20",
+     "source": "google_news/search",
+     "title": "How JFrog Is Turning AI Coding Tsunami Into Growth Engine",
+     "url": "https://www.investors.com/research/the-new-america/jfrog-stock-frog-turning-ai-coding-tsunami-growth-engine/",
+     "summary": "JFrog stock is benefiting from the AI coding boom as surging software production drives demand for its management platform.",
+     "metrics": [],
+     "metric_text": "Investor's Business Daily · 2h ago",
+     "why": "Market analysts can observe how increased software generation output impacts management platform demand.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Investor's Business Daily",
+      "published_at": "2026-12-24T16:45:00Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-24",
+  "title": "EveryInfra Trend Digest · Thu, Dec 24",
+  "keywords": [
+   "AI",
+   "agents",
+   "code"
+  ],
+  "count": 12
+ }
+}
