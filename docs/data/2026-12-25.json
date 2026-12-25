@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-25",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Fri, Dec 25",
+ "keywords": [
+  "AI",
+  "agents",
+  "code"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:ccch1mneyyy/dsh-Go",
+     "source": "github/trending",
+     "title": "ccch1mneyyy/dsh-Go",
+     "url": "https://github.com/ccch1mneyyy/dsh-Go",
+     "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 1,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 77388,
+       "delta": 2386
+      }
+     ],
+     "metric_text": "★ 77,388 (+2,386 today) · Dart",
+     "why": "Useful for developers wanting to run agents locally on their mobile devices or remotely control their computers.",
+     "extra": {
+      "platform": "github",
+      "rank": 1,
+      "language": "Dart"
+     }
+    },
+    {
+     "id": "github:alibaba/open-code-review",
+     "source": "github/trending",
+     "title": "alibaba/open-code-review",
+     "url": "https://github.com/alibaba/open-code-review",
+     "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS…",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 3,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 61198,
+       "delta": 455
+      }
+     ],
+     "metric_text": "★ 61,198 (+455 today) · Go",
+     "why": "Useful for engineering teams seeking a secure, automated hybrid code review tool with line-level analysis.",
+     "extra": {
+      "platform": "github",
+      "rank": 3,
+      "language": "Go"
+     }
+    },
+    {
+     "id": "github:mlflow/mlflow",
+     "source": "github/trending",
+     "title": "mlflow/mlflow",
+     "url": "https://github.com/mlflow/mlflow",
+     "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managin…",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 30245,
+       "delta": 95
+      }
+     ],
+     "metric_text": "★ 30,245 (+95 today) · Python",
+     "why": "Useful for AI engineering teams to monitor, debug, and optimize production applications while managing costs.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "Python"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:bun-4",
+     "source": "producthunt/trending",
+     "title": "Bun 1.5",
+     "url": "https://www.producthunt.com/products/bun-4",
+     "summary": "Compile TypeScript and JavaScript to native executables",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": null,
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:hey-mint",
+     "source": "producthunt/trending",
+     "title": "Hey Mint",
+     "url": "https://www.producthunt.com/products/hey-mint",
+     "summary": "Open-source voice assistant that lives in your Mac's notch",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": null,
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:vercel",
+     "source": "producthunt/trending",
+     "title": "Vercel Drives",
+     "url": "https://www.producthunt.com/products/vercel",
+     "summary": "Persistent file storage for AI agents without a sandbox",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": null,
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1ysu9cc",
+     "source": "reddit/subreddit_posts",
+     "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average — MacBook Pro could run AI as capable as Claude Fable 5 by mid-2027",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysu9cc/frontier_ai_capabilities_reach_48gb_laptops_in/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1688,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 309,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.7k upvotes · 309 comments · r/LocalLLaMA",
+     "why": "Highlights data on how consumer hardware is adapting to advanced frontier AI capabilities over time.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "News"
+     }
+    },
+    {
+     "id": "reddit:1ysv0nw",
+     "source": "reddit/subreddit_posts",
+     "title": "The market is flooded with GPUs now. Why?",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysv0nw/the_market_is_flooded_with_gpus_now_why/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1019,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 507,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.0k upvotes · 507 comments · r/LocalLLaMA",
+     "why": "Explores current market trends and oversupply factors affecting the availability of graphics processing units.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Question | Help"
+     }
+    },
+    {
+     "id": "reddit:1yt99vr",
+     "source": "reddit/subreddit_posts",
+     "title": "ETH Zurich found irregularity in 60+ submission to ICLR 2027, including 12 accepted papers. Randomly generated numbers passed off as results. [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yt99vr/eth_zurich_found_irregularity_in_60_submission_to/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 265,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 17,
+       "delta": null
+      }
+     ],
+     "metric_text": "265 upvotes · 17 comments · r/MachineLearning",
+     "why": "Examines research integrity concerns regarding irregularities and fabricated data found in conference submissions.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:541195e9dab4",
+     "source": "google_news/search",
+     "title": "Transmit Security Purchases RainGuard to Detect AI Agents",
+     "url": "https://www.bankinfosecurity.com/transmit-security-purchases-rainguard-to-detect-ai-agents-a-33804",
+     "summary": "Transmit Security bought RainGuard AI to expand its expertise in deepfake and consumer AI agent detection.",
+     "metrics": [],
+     "metric_text": "BankInfoSecurity · 35m ago",
+     "why": "Relevant for security professionals tracking corporate acquisitions in deepfake and AI agent detection technologies.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "BankInfoSecurity",
+      "published_at": "2026-12-25T18:35:17Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:04043324be24",
+     "source": "google_news/search",
+     "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
+     "url": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
+     "summary": "Lauren McCarthy used an A.I. personal assistant to shop for 10 members of her family. Dec. 25, 2026.",
+     "metrics": [],
+     "metric_text": "The New York Times · 9h ago",
+     "why": "Details a personal case study on utilizing automated assistants for holiday gift shopping.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "The New York Times",
+      "published_at": "2026-12-25T10:00:48Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:8b2cfc60d431",
+     "source": "google_news/search",
+     "title": "The most popular AI tools, tests and experiments of 2026",
+     "url": "https://www.zdnet.com/innovation/most-popular-ai-experiments-2026/",
+     "summary": "We recap a year of the AI tests you read most and see where experts' current advice stands now.",
+     "metrics": [],
+     "metric_text": "ZDNET · 7h ago",
+     "why": "Provides a yearly retrospective and expert recommendations on the most widely adopted artificial intelligence tools.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "ZDNET",
+      "published_at": "2026-12-25T12:00:00Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-25",
+  "title": "EveryInfra Trend Digest · Fri, Dec 25",
+  "keywords": [
+   "AI",
+   "agents",
+   "code"
+  ],
+  "count": 12
+ }
+}
