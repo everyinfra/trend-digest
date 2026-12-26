@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-26",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Sat, Dec 26",
+ "keywords": [
+  "AI",
+  "Agent",
+  "memory"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:Thysrael/Horizon",
+     "source": "github/trending",
+     "title": "Thysrael/Horizon",
+     "url": "https://github.com/Thysrael/Horizon",
+     "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 1,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 19298,
+       "delta": 1295
+      }
+     ],
+     "metric_text": "★ 19,298 (+1,295 today) · Python",
+     "why": "Useful for developers wanting automated daily news updates generated in English and Chinese by a custom radar tool.",
+     "extra": {
+      "platform": "github",
+      "rank": 1,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:0x0funky/agent-sprite-forge",
+     "source": "github/trending",
+     "title": "0x0funky/agent-sprite-forge",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 2,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 7885,
+       "delta": 519
+      }
+     ],
+     "metric_text": "★ 7,885 (+519 today) · Python",
+     "why": null,
+     "extra": {
+      "platform": "github",
+      "rank": 2,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:google/or-tools",
+     "source": "github/trending",
+     "title": "google/or-tools",
+     "url": "https://github.com/google/or-tools",
+     "summary": "Google's Operations Research tools:",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 15141,
+       "delta": 247
+      }
+     ],
+     "metric_text": "★ 15,141 (+247 today) · C++",
+     "why": "Useful for developers implementing operations research tools.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "C++"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:openai",
+     "source": "producthunt/trending",
+     "title": "GPT-6.2 Cyber",
+     "url": "https://www.producthunt.com/products/openai",
+     "summary": "OpenAI's security model for exploits, patches and binaries",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": null,
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:thinkrail",
+     "source": "producthunt/trending",
+     "title": "ThinkRail",
+     "url": "https://www.producthunt.com/products/thinkrail",
+     "summary": "the agentic IDE that gets better every time you use it",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": null,
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:second-brain-cloudflare",
+     "source": "producthunt/trending",
+     "title": "Second Brain for AI 4.2",
+     "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+     "summary": "One open-source memory for Claude, ChatGPT and Cursor",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": null,
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1ytgikf",
+     "source": "reddit/subreddit_posts",
+     "title": "2026 was the year of local AI, 2027 will be even better. Merry Christmas everyone!",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ytgikf/2026_was_the_year_of_local_ai_2027_will_be_even/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 822,
+       "delta": 645
+      },
+      {
+       "label": "comments",
+       "value": 142,
+       "delta": null
+      }
+     ],
+     "metric_text": "822 upvotes (+645 today) · 142 comments · r/LocalLLaMA",
+     "why": "Notable because 78% of its upvotes came today.",
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1ytkwuw",
+     "source": "reddit/subreddit_posts",
+     "title": "What happened to Ergo? Amazon released it weeks ago but I haven’t seen it discussed any further after the initial release hype.",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ytkwuw/what_happened_to_ergo_amazon_released_it_weeks/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 516,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 189,
+       "delta": null
+      }
+     ],
+     "metric_text": "516 upvotes · 189 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yu10p3",
+     "source": "reddit/subreddit_posts",
+     "title": "I trained a 885K-param 1.58-bit ternary LoopLM + 240 MiB O(1) Engram memory table from scratch, gets close to models that are more than 30x its active weights! [R]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yu10p3/i_trained_a_885kparam_158bit_ternary_looplm_240/",
+     "summary": "So i had a FPGA lying around with around 270kib of BRAM, basically really fast memory that we can use directly using the programmable logic, this memory can hit upto 190GiB/s on the FPGA i have, compared to ddr3 on the…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 26,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 2,
+       "delta": null
+      }
+     ],
+     "metric_text": "26 upvotes · 2 comments · r/MachineLearning",
+     "why": "Useful for developers experimenting with tiny ternary LoopLMs and fast FPGA memory tables.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:3c8637b14ebf",
+     "source": "google_news/search",
+     "title": "Palo Alto Networks Plans Clutch Purchase to Secure AI Agents",
+     "url": "https://www.bankinfosecurity.com/palo-alto-networks-plans-clutch-purchase-to-secure-ai-agents-a-33744",
+     "summary": "Palo Alto Networks plans to acquire Clutch Security to expand its AI security portfolio. Palo Alto is expected to pay $500 million for Clutch",
+     "metrics": [],
+     "metric_text": "BankInfoSecurity · 1h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "BankInfoSecurity",
+      "published_at": "2026-12-26T16:05:20Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:7f22519366e9",
+     "source": "google_news/search",
+     "title": "Your AI Agent Isn’t Working for You",
+     "url": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/",
+     "summary": "This is peak shopping season—and shoppers have been relying heavily on AI agents to find and score the best deals.",
+     "metrics": [],
+     "metric_text": "The Atlantic · 5h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "The Atlantic",
+      "published_at": "2026-12-26T12:00:00Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:19079e728e5c",
+     "source": "google_news/search",
+     "title": "Meet the coders searching for AI-proof careers in unexpected places",
+     "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
+     "summary": "AI can now do in minutes what some engineers once spent hours doing: write code, investigate bugs, draft fixes, and check the results.",
+     "metrics": [],
+     "metric_text": "Business Insider · 7h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Business Insider",
+      "published_at": "2026-12-26T10:00:00Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-26",
+  "title": "EveryInfra Trend Digest · Sat, Dec 26",
+  "keywords": [
+   "AI",
+   "Agent",
+   "memory"
+  ],
+  "count": 12
+ }
+}
