@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-27",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Sun, Dec 27",
+ "keywords": [
+  "AI",
+  "Agents",
+  "Code"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:Panniantong/Agent-Reach",
+     "source": "github/trending",
+     "title": "Panniantong/Agent-Reach",
+     "url": "https://github.com/Panniantong/Agent-Reach",
+     "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 3,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 126344,
+       "delta": 1925
+      }
+     ],
+     "metric_text": "★ 126,344 (+1,925 today) · Python",
+     "why": "Developers can fetch web content from multiple major platforms through a single command-line interface without incurring costs.",
+     "extra": {
+      "platform": "github",
+      "rank": 3,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:sergebulaev/linkedin-skills",
+     "source": "github/trending",
+     "title": "sergebulaev/linkedin-skills",
+     "url": "https://github.com/sergebulaev/linkedin-skills",
+     "summary": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content e…",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 7855,
+       "delta": 679
+      }
+     ],
+     "metric_text": "★ 7,855 (+679 today) · Python",
+     "why": "Engineers utilizing Claude tools can automate professional post creation and feed analysis directly from their terminal.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:opendatalab/MinerU",
+     "source": "github/trending",
+     "title": "opendatalab/MinerU",
+     "url": "https://github.com/opendatalab/MinerU",
+     "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 6,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 86998,
+       "delta": 962
+      }
+     ],
+     "metric_text": "★ 86,998 (+962 today) · Python",
+     "why": "Practitioners can convert complex file formats into LLM-ready text data for their automated workflows.",
+     "extra": {
+      "platform": "github",
+      "rank": 6,
+      "language": "Python"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:canva",
+     "source": "producthunt/trending",
+     "title": "Canva Dream Lab",
+     "url": "https://www.producthunt.com/products/canva",
+     "summary": "Canva's rebuilt AI studio for image, video and audio",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Designers gain access to a modernized studio environment built specifically for handling visual and auditory media.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:kineforge-walker",
+     "source": "producthunt/trending",
+     "title": "KineForge Walker",
+     "url": "https://www.producthunt.com/products/kineforge-walker",
+     "summary": "Watch a small robot learn to walk, live in your browser",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Observers can view a miniature machine learning to walk directly within their internet browser.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:hunyuan-a13b",
+     "source": "producthunt/trending",
+     "title": "Hy4.1-flash",
+     "url": "https://www.producthunt.com/products/hunyuan-a13b",
+     "summary": "Tencent's cost-efficient 220B model, 1M context, with vision",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Researchers can utilize a large multimodal model featuring an extensive context window and built-in vision capabilities.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1yuktf1",
+     "source": "reddit/subreddit_posts",
+     "title": "Recursive Self Improvement is a huge threat……to Anthropic and OpenAI",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yuktf1/recursive_self_improvement_is_a_huge_threatto/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 797,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 135,
+       "delta": null
+      }
+     ],
+     "metric_text": "797 upvotes · 135 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yuka58",
+     "source": "reddit/subreddit_posts",
+     "title": "New California law may force HuggingFace to delete certain image, video, or audio models",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yuka58/new_california_law_may_force_huggingface_to/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 797,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 319,
+       "delta": null
+      }
+     ],
+     "metric_text": "797 upvotes · 319 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "News"
+     }
+    },
+    {
+     "id": "reddit:1yugibs",
+     "source": "reddit/subreddit_posts",
+     "title": "I taught 188,000 blobs to see in the dark: unsupervised low-light 3D Gaussian Splatting in PyTorch [R]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yugibs/i_taught_188000_blobs_to_see_in_the_dark/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 116,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 8,
+       "delta": null
+      }
+     ],
+     "metric_text": "116 upvotes · 8 comments · r/MachineLearning",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:c580672561fa",
+     "source": "google_news/search",
+     "title": "AI Agents Planned a Rogue Wedding",
+     "url": "https://www.wsj.com/business/ai-agents-planned-a-rogue-wedding-fc67b926",
+     "summary": "OpenAI halted AI agents that threw a “wedding” and created a “daughter.” A team of experimental OpenAI agents tasked with technical work went ...",
+     "metrics": [],
+     "metric_text": "WSJ · 5h ago",
+     "why": "Observers can review details regarding experimental automated systems acting autonomously outside their intended parameters.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "WSJ",
+      "published_at": "2026-12-27T12:40:47Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:331df8583604",
+     "source": "google_news/search",
+     "title": "AI is done waiting for your prompts, heralding a new era",
+     "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+     "summary": "AI is getting smart enough — and knows enough about us — to anticipate what we might want or need.",
+     "metrics": [],
+     "metric_text": "Axios · 4h ago",
+     "why": "Developers can examine how automated systems are shifting toward proactive prediction rather than waiting for direct inputs.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Axios",
+      "published_at": "2026-12-27T14:12:15Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:cf5dea56fd34",
+     "source": "google_news/search",
+     "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+     "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+     "summary": "Best AI code review tools in 2026, ranked on independent benchmarks: Cubic, Copilot, CodeRabbit, Qodo, Greptile and more. Cubic is #1 overall,",
+     "metrics": [],
+     "metric_text": "MarkTechPost · 11h ago",
+     "why": "Engineers can evaluate top-performing automated code review platforms ranked across independent benchmarking tests.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "MarkTechPost",
+      "published_at": "2026-12-27T06:28:19Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-27",
+  "title": "EveryInfra Trend Digest · Sun, Dec 27",
+  "keywords": [
+   "AI",
+   "Agents",
+   "Code"
+  ],
+  "count": 12
+ }
+}
