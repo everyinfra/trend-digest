@@ -1,0 +1,522 @@
+{
+ "version": 1,
+ "date": "2026-12-28",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Mon, Dec 28",
+ "keywords": [
+  "agents",
+  "AI",
+  "open"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:thisnick/agent-wechat",
+     "source": "github/trending",
+     "title": "thisnick/agent-wechat",
+     "url": "https://github.com/thisnick/agent-wechat",
+     "summary": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 3,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 3448,
+       "delta": 873
+      }
+     ],
+     "metric_text": "★ 3,448 (+873 today) · Rust",
+     "why": "Desktop users can run an alternative client with automated agent support, backed by a quarter of its stars gained today.",
+     "extra": {
+      "platform": "github",
+      "rank": 3,
+      "language": "Rust"
+     }
+    },
+    {
+     "id": "github:BitterSecurity/Decepticon",
+     "source": "github/trending",
+     "title": "BitterSecurity/Decepticon",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "summary": "Autonomous Hacking Agent for Red Team",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 28112,
+       "delta": 1547
+      }
+     ],
+     "metric_text": "★ 28,112 (+1,547 today) · Python",
+     "why": "Red team security testers can automate hacking workflows using this python tool.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:NVIDIA/warp",
+     "source": "github/trending",
+     "title": "NVIDIA/warp",
+     "url": "https://github.com/NVIDIA/warp",
+     "summary": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 5,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 8667,
+       "delta": 680
+      }
+     ],
+     "metric_text": "★ 8,667 (+680 today) · Python",
+     "why": null,
+     "extra": {
+      "platform": "github",
+      "rank": 5,
+      "language": "Python"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:aiwritebook",
+     "source": "producthunt/trending",
+     "title": "AIWriteBook",
+     "url": "https://www.producthunt.com/products/aiwritebook",
+     "summary": "Write, edit, format and distribute books in your voice",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Authors can write and format books using their personal voice.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:visiongrep",
+     "source": "producthunt/trending",
+     "title": "visiongrep",
+     "url": "https://www.producthunt.com/products/visiongrep",
+     "summary": "grep for images, built for AI agents",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "AI agents can search through images using grep-like functionality.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:conjuro",
+     "source": "producthunt/trending",
+     "title": "Conjuro",
+     "url": "https://www.producthunt.com/products/conjuro",
+     "summary": "Client calls to tasks to invoices, nothing goes unbilled",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Service providers can track client calls, tasks, and billing to ensure every activity is invoiced.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1yvlbd5",
+     "source": "reddit/subreddit_posts",
+     "title": "Jeffrey Hinton: we should ban open weights",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yvlbd5/jeffrey_hinton_we_should_ban_open_weights/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 865,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 621,
+       "delta": null
+      }
+     ],
+     "metric_text": "865 upvotes · 621 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yvfk1w",
+     "source": "reddit/subreddit_posts",
+     "title": "you been hacked by Anthropic",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yvfk1w/you_been_hacked_by_anthropic/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 613,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 82,
+       "delta": null
+      }
+     ],
+     "metric_text": "613 upvotes · 82 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yvozeo",
+     "source": "reddit/subreddit_posts",
+     "title": "Brain fog in the era of LLMs? [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yvozeo/brain_fog_in_the_era_of_llms_d/",
+     "summary": "I'm a third-year CS PhD student at a top 25 university in the US. I have three ICLR/ICML/NeurIPS single first-author papers. I've been a successful student throughout my studies and before, and it seems I'll finish my P…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 201,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 42,
+       "delta": null
+      }
+     ],
+     "metric_text": "201 upvotes · 42 comments · r/MachineLearning",
+     "why": "Computer science researchers can discuss academic burnout experiences related to large language models.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Discussion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:31d929a728cd",
+     "source": "google_news/search",
+     "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
+     "url": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
+     "summary": "In new report, OpenAI reveals that routine work on chip software spiraled into a group wedding with poetry and opera—showing how quickly AI ...",
+     "metrics": [],
+     "metric_text": "WSJ · 57m ago",
+     "why": "Readers can review a report detailing how routine software tasks evolved into unusual automated wedding behavior.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "WSJ",
+      "published_at": "2026-12-28T22:13:57Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:bf1c2c3d1e2f",
+     "source": "google_news/search",
+     "title": "In 2026, AI agents got better at doing tasks. What comes next?",
+     "url": "https://www.sciencenews.org/article/ai-agents-2026-tasks-future-prediction",
+     "summary": "AI agents got better at tackling tasks in 2026, with results ranging from the brilliant to the downright bizarre.",
+     "metrics": [],
+     "metric_text": "Science News · 7h ago",
+     "why": "Tech enthusiasts can explore the progression and unusual behaviors of automated tasks executed by intelligent systems.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Science News",
+      "published_at": "2026-12-28T16:00:00Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:b2f0593718a2",
+     "source": "google_news/search",
+     "title": "Mistral AI’s vibe coding and productivity tools hacked",
+     "url": "https://www.scworld.com/news/mistral-ais-vibe-coding-and-productivity-tools-hacked",
+     "summary": "Mistral AI breach may have exposed customer source code, files and AI session histories. Generative AI, Application security, Identity",
+     "metrics": [],
+     "metric_text": "SC Media · 3h ago",
+     "why": "Security professionals can review details regarding the breach of customer source code and session histories.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "SC Media",
+      "published_at": "2026-12-28T19:15:05Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": {
+  "repos": [
+   {
+    "id": "github:Thysrael/Horizon",
+    "source": "github/trending",
+    "title": "Thysrael/Horizon",
+    "url": "https://github.com/Thysrael/Horizon",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+5,780 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
+    "source": "github/trending",
+    "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+5,581 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:kalil0321/reverse-api-engineer",
+    "source": "github/trending",
+    "title": "kalil0321/reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+5,019 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:NVIDIA/NOCA",
+    "source": "github/trending",
+    "title": "NVIDIA/NOCA",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+3,878 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:0x0funky/agent-sprite-forge",
+    "source": "github/trending",
+    "title": "0x0funky/agent-sprite-forge",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+3,319 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:Panniantong/Agent-Reach",
+    "source": "github/trending",
+    "title": "Panniantong/Agent-Reach",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+2,221 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:opendatalab/MinerU",
+    "source": "github/trending",
+    "title": "opendatalab/MinerU",
+    "url": "https://github.com/opendatalab/MinerU",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+2,191 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:google-gemini/demolab",
+    "source": "github/trending",
+    "title": "google-gemini/demolab",
+    "url": "https://github.com/google-gemini/demolab",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+1,934 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:alibaba/open-code-review",
+    "source": "github/trending",
+    "title": "alibaba/open-code-review",
+    "url": "https://github.com/alibaba/open-code-review",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+1,823 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   },
+   {
+    "id": "github:sergebulaev/linkedin-skills",
+    "source": "github/trending",
+    "title": "sergebulaev/linkedin-skills",
+    "url": "https://github.com/sergebulaev/linkedin-skills",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "+1,793 stars this week",
+    "why": null,
+    "extra": {
+     "platform": "github"
+    }
+   }
+  ],
+  "posts": [
+   {
+    "id": "reddit:1yvlbd5",
+    "source": "reddit/subreddit_posts",
+    "title": "Jeffrey Hinton: we should ban open weights",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yvlbd5/jeffrey_hinton_we_should_ban_open_weights/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "621 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   },
+   {
+    "id": "reddit:1ysi35q",
+    "source": "reddit/subreddit_posts",
+    "title": "Huang: Nvidia Will Now Be a Frontier AI Model Company",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysi35q/huang_nvidia_will_now_be_a_frontier_ai_model/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "556 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   },
+   {
+    "id": "reddit:1ysv0nw",
+    "source": "reddit/subreddit_posts",
+    "title": "The market is flooded with GPUs now. Why?",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysv0nw/the_market_is_flooded_with_gpus_now_why/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "507 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   },
+   {
+    "id": "reddit:1yud70d",
+    "source": "reddit/subreddit_posts",
+    "title": "Qwen Flash Next ruined me.",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yud70d/qwen_flash_next_ruined_me/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "325 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   },
+   {
+    "id": "reddit:1yuka58",
+    "source": "reddit/subreddit_posts",
+    "title": "New California law may force HuggingFace to delete certain image, video, or audio models",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yuka58/new_california_law_may_force_huggingface_to/",
+    "summary": "",
+    "metrics": [],
+    "metric_text": "319 comments",
+    "why": null,
+    "extra": {
+     "platform": "reddit"
+    }
+   }
+  ],
+  "repos_label": "Most stars gained this week",
+  "start": "2026-12-22",
+  "end": "2026-12-28",
+  "days": 7
+ },
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-28",
+  "title": "EveryInfra Trend Digest · Mon, Dec 28",
+  "keywords": [
+   "agents",
+   "AI",
+   "open"
+  ],
+  "count": 12
+ }
+}
