@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-29",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Tue, Dec 29",
+ "keywords": [
+  "AI",
+  "agents",
+  "code"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:shinyobjectz/raea",
+     "source": "github/trending",
+     "title": "shinyobjectz/raea",
+     "url": "https://github.com/shinyobjectz/raea",
+     "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 5,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 7584,
+       "delta": 222
+      }
+     ],
+     "metric_text": "★ 7,584 (+222 today) · TypeScript",
+     "why": "Useful for developers wanting to generate custom visual media locally via hardware acceleration.",
+     "extra": {
+      "platform": "github",
+      "rank": 5,
+      "language": "TypeScript"
+     }
+    },
+    {
+     "id": "github:infiniflow/ragflow",
+     "source": "github/trending",
+     "title": "infiniflow/ragflow",
+     "url": "https://github.com/infiniflow/ragflow",
+     "summary": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 6,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 96592,
+       "delta": 273
+      }
+     ],
+     "metric_text": "★ 96,592 (+273 today) · Go",
+     "why": "Helps developers building retrieval pipelines manage context infrastructure efficiently.",
+     "extra": {
+      "platform": "github",
+      "rank": 6,
+      "language": "Go"
+     }
+    },
+    {
+     "id": "github:mattpocock/skills",
+     "source": "github/trending",
+     "title": "mattpocock/skills",
+     "url": "https://github.com/mattpocock/skills",
+     "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 8,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 360602,
+       "delta": 1073
+      }
+     ],
+     "metric_text": "★ 360,602 (+1,073 today) · Shell",
+     "why": "Useful for engineers seeking configuration files for their terminal assistants.",
+     "extra": {
+      "platform": "github",
+      "rank": 8,
+      "language": "Shell"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:wee-woo",
+     "source": "producthunt/trending",
+     "title": "Wee Woo",
+     "url": "https://www.producthunt.com/products/wee-woo",
+     "summary": "A security guard for your MacBook",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Provides security monitoring for laptop owners.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:nvidia",
+     "source": "producthunt/trending",
+     "title": "NVIDIA Open Computer Agent (NOCA)",
+     "url": "https://www.producthunt.com/products/nvidia",
+     "summary": "Open-source AI agent for secure computer automation",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Useful for developers implementing secure automation workflows.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:latte",
+     "source": "producthunt/trending",
+     "title": "Latte",
+     "url": "https://www.producthunt.com/products/latte",
+     "summary": "Queue up Claude Code, close your laptop, go to bed",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Allows developers to queue coding jobs before ending their workday.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1ywi0i6",
+     "source": "reddit/subreddit_posts",
+     "title": "Gemini Carbon and Hydrogen weights / code may have been stolen",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ywi0i6/gemini_carbon_and_hydrogen_weights_code_may_have/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 2066,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 475,
+       "delta": null
+      }
+     ],
+     "metric_text": "2.1k upvotes · 475 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yw158n",
+     "source": "reddit/subreddit_posts",
+     "title": "Yale management professor: American companies must protect ‘open-weight’ AI from regulatory capture",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yw158n/yale_management_professor_american_companies_must/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1367,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 54,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.4k upvotes · 54 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1ywj4dh",
+     "source": "reddit/subreddit_posts",
+     "title": "\"Dynamics-informed machine learning\" : how did this get accepted in Nature Communications?? An EEG benchmark that is 50 Hz power line noise... [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1ywj4dh/dynamicsinformed_machine_learning_how_did_this/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 154,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 13,
+       "delta": null
+      }
+     ],
+     "metric_text": "154 upvotes · 13 comments · r/MachineLearning",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:b974a81ab18b",
+     "source": "google_news/search",
+     "title": "The invisible workforce: Where federal agencies should put AI agents to work",
+     "url": "https://fedscoop.com/federal-agencies-invisible-workforce-ai-agents/",
+     "summary": "Autonomous AI agents could help federal agencies overcome fragmented applications, workforce constraints and legacy modernization challenges ...",
+     "metrics": [],
+     "metric_text": "FedScoop · 3h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "FedScoop",
+      "published_at": "2026-12-29T17:32:25Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:a5812e08f35a",
+     "source": "google_news/search",
+     "title": "AI Agents Made 68 Million Crypto Payments Worth Pennies",
+     "url": "https://www.forbes.com/sites/murtuza-merchant/2026/12/29/ai-agents-made-68-million-crypto-payments-worth-pennies/",
+     "summary": "AI agents made more than 68 million crypto payments between July and September. Together, those payments were worth just $3.7 million, ...",
+     "metrics": [],
+     "metric_text": "Forbes · 1h ago",
+     "why": "Details transaction metrics for micro-payments processed by automated bots.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Forbes",
+      "published_at": "2026-12-29T18:41:45Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:2587d0507296",
+     "source": "google_news/search",
+     "title": "AI coding agents take on legacy government digital identity systems",
+     "url": "https://www.biometricupdate.com/202612/ai-coding-agents-take-on-legacy-government-digital-identity-systems",
+     "summary": "",
+     "metrics": [],
+     "metric_text": "Biometric Update · 26m ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Biometric Update",
+      "published_at": "2026-12-29T20:10:00Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-29",
+  "title": "EveryInfra Trend Digest · Tue, Dec 29",
+  "keywords": [
+   "AI",
+   "agents",
+   "code"
+  ],
+  "count": 12
+ }
+}
