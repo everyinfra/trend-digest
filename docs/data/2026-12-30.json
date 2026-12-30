@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2026-12-30",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Wed, Dec 30",
+ "keywords": [
+  "coding",
+  "agent",
+  "AI"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:cursor/plugins",
+     "source": "github/trending",
+     "title": "cursor/plugins",
+     "url": "https://github.com/cursor/plugins",
+     "summary": "Cursor plugin specification and official plugins",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 1,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 32583,
+       "delta": 2631
+      }
+     ],
+     "metric_text": "★ 32,583 (+2,631 today) · TypeScript",
+     "why": "Useful for developers extending their editor setup, allowing them to integrate official extensions and specifications with 8% of total stars gained today.",
+     "extra": {
+      "platform": "github",
+      "rank": 1,
+      "language": "TypeScript"
+     }
+    },
+    {
+     "id": "github:OpenBMB/VoxCPM",
+     "source": "github/trending",
+     "title": "OpenBMB/VoxCPM",
+     "url": "https://github.com/OpenBMB/VoxCPM",
+     "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 46666,
+       "delta": 487
+      }
+     ],
+     "metric_text": "★ 46,666 (+487 today) · Python",
+     "why": "Useful for developers building multilingual speech apps or performing voice cloning without tokenizers.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "Python"
+     }
+    },
+    {
+     "id": "github:pbakaus/impeccable",
+     "source": "github/trending",
+     "title": "pbakaus/impeccable",
+     "url": "https://github.com/pbakaus/impeccable",
+     "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 5,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 133966,
+       "delta": 1077
+      }
+     ],
+     "metric_text": "★ 133,966 (+1,077 today) · Rust",
+     "why": "Useful for developers who want to steer and audit their coding agents with a structured design vocabulary.",
+     "extra": {
+      "platform": "github",
+      "rank": 5,
+      "language": "Rust"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:workflou",
+     "source": "producthunt/trending",
+     "title": "workflou",
+     "url": "https://www.producthunt.com/products/workflou",
+     "summary": "AI wrote your app. Now see how it works.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": null,
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:left-on-readme",
+     "source": "producthunt/trending",
+     "title": "Left on README",
+     "url": "https://www.producthunt.com/products/left-on-readme",
+     "summary": "See how you treat your coding agents, and what they cost",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": null,
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:bloodmotion",
+     "source": "producthunt/trending",
+     "title": "Bloodmotion",
+     "url": "https://www.producthunt.com/products/bloodmotion",
+     "summary": "Open-source software to turn HTML to video without a browser",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": null,
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1yx803x",
+     "source": "reddit/subreddit_posts",
+     "title": "China Is Reinventing Local AI With a 13W Chip That Packs 24GB of Memory: Should NVIDIA Be Worried?",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yx803x/china_is_reinventing_local_ai_with_a_13w_chip/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 710,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 148,
+       "delta": null
+      }
+     ],
+     "metric_text": "710 upvotes · 148 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "News"
+     }
+    },
+    {
+     "id": "reddit:1yxjjo8",
+     "source": "reddit/subreddit_posts",
+     "title": "Kimi K3.2 Is A 335B MoE Model",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yxjjo8/kimi_k32_is_a_335b_moe_model/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 705,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 112,
+       "delta": null
+      }
+     ],
+     "metric_text": "705 upvotes · 112 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Discussion"
+     }
+    },
+    {
+     "id": "reddit:1yxic4w",
+     "source": "reddit/subreddit_posts",
+     "title": "[R] Gradient-Free Sampling from Generative Models via Stochastic Bounded Extremum Seeking (ICLR 2027) [R]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yxic4w/r_gradientfree_sampling_from_generative_models/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 160,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 10,
+       "delta": null
+      }
+     ],
+     "metric_text": "160 upvotes · 10 comments · r/MachineLearning",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:3f0182de02b4",
+     "source": "google_news/search",
+     "title": "Getting AI agents under control (hopefully): 2027 preview",
+     "url": "https://breakingdefense.com/2026/12/getting-ai-agents-under-control-hopefully-2027-preview/",
+     "summary": "AI probably won't kill us all. But thousand-strong swarms of AI agents can do unprecedented damage to the digital world that we depend on.",
+     "metrics": [],
+     "metric_text": "Breaking Defense · 3h ago",
+     "why": "Useful for readers tracking how large swarms of automated agents might impact the digital infrastructure.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Breaking Defense",
+      "published_at": "2026-12-30T20:03:21Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:0e092f53d86d",
+     "source": "google_news/search",
+     "title": "7 Actions To Take Before Handing Over More Control To AI Agents",
+     "url": "https://www.forbes.com/sites/joemckendrick/2026/12/30/7-actions-to-take-before-handing-over-more-control-to-ai-agents/",
+     "summary": "",
+     "metrics": [],
+     "metric_text": "Forbes · 1h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Forbes",
+      "published_at": "2026-12-30T22:12:16Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:304528d284e5",
+     "source": "google_news/search",
+     "title": "How to Build an AI Coding Agent (Step-by-Step)",
+     "url": "https://emergent.sh/learn/how-to-build-an-ai-coding-agent",
+     "summary": "Learn how to create an AI coding agent with the right tools, sandbox, and execution loop, from initial setup to testing and deployment. TL;DR.",
+     "metrics": [],
+     "metric_text": "Emergent · 5h ago",
+     "why": "Useful for builders looking for a step-by-step walkthrough to create their own automated coding assistant.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Emergent",
+      "published_at": "2026-12-30T18:31:43Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2026-12-30",
+  "title": "EveryInfra Trend Digest · Wed, Dec 30",
+  "keywords": [
+   "coding",
+   "agent",
+   "AI"
+  ],
+  "count": 12
+ }
+}
