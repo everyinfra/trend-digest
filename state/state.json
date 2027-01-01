@@ -2,27 +2,26 @@
  "repository": "everyinfra/trend-digest",
  "seen": {
   "github:0x0funky/agent-sprite-forge": "2026-12-26",
+  "github:AlexsJones/llmfit": "2027-01-01",
   "github:BitterSecurity/Decepticon": "2026-12-28",
   "github:KeygraphHQ/shannon": "2026-12-31",
   "github:NVIDIA/warp": "2026-12-28",
   "github:OpenBMB/VoxCPM": "2026-12-30",
   "github:Panniantong/Agent-Reach": "2026-12-27",
   "github:Thysrael/Horizon": "2026-12-26",
-  "github:alibaba/open-code-review": "2026-12-25",
-  "github:ccch1mneyyy/dsh-Go": "2026-12-25",
   "github:cursor/plugins": "2026-12-30",
   "github:firecrawl/firecrawl": "2026-12-31",
   "github:google/or-tools": "2026-12-26",
   "github:infiniflow/ragflow": "2026-12-29",
   "github:mattpocock/skills": "2026-12-29",
-  "github:mlflow/mlflow": "2026-12-25",
   "github:opendatalab/MinerU": "2026-12-27",
   "github:pbakaus/impeccable": "2026-12-30",
+  "github:physicsdolphin/nv-uefi-unlocker": "2027-01-01",
   "github:sergebulaev/linkedin-skills": "2026-12-27",
   "github:shinyobjectz/raea": "2026-12-29",
   "github:soxoj/maigret": "2026-12-31",
+  "github:t8y2/motty": "2027-01-01",
   "github:thisnick/agent-wechat": "2026-12-28",
-  "gnews:04043324be24": "2026-12-25",
   "gnews:0e092f53d86d": "2026-12-30",
   "gnews:0fea10b9acc2": "2026-12-31",
   "gnews:19079e728e5c": "2026-12-26",
@@ -32,12 +31,13 @@
   "gnews:331df8583604": "2026-12-27",
   "gnews:3c8637b14ebf": "2026-12-26",
   "gnews:3f0182de02b4": "2026-12-30",
-  "gnews:541195e9dab4": "2026-12-25",
+  "gnews:5086f69fb0e2": "2027-01-01",
   "gnews:7f22519366e9": "2026-12-26",
   "gnews:86b9b88cb4a1": "2026-12-31",
-  "gnews:8b2cfc60d431": "2026-12-25",
   "gnews:a3bec5a284f5": "2026-12-31",
   "gnews:a5812e08f35a": "2026-12-29",
+  "gnews:af7d21ae5506": "2027-01-01",
+  "gnews:b25ef3eccdee": "2027-01-01",
   "gnews:b2f0593718a2": "2026-12-28",
   "gnews:b974a81ab18b": "2026-12-29",
   "gnews:bf1c2c3d1e2f": "2026-12-28",
@@ -46,11 +46,12 @@
   "producthunt:0security": "2026-12-31",
   "producthunt:aiwritebook": "2026-12-28",
   "producthunt:bloodmotion": "2026-12-30",
-  "producthunt:bun-4": "2026-12-25",
   "producthunt:canva": "2026-12-27",
+  "producthunt:claude": "2027-01-01",
   "producthunt:conjuro": "2026-12-28",
   "producthunt:extract-by-firecrawl": "2026-12-31",
-  "producthunt:hey-mint": "2026-12-25",
+  "producthunt:grumbo": "2027-01-01",
+  "producthunt:hum-9": "2027-01-01",
   "producthunt:hunyuan-a13b": "2026-12-27",
   "producthunt:kineforge-walker": "2026-12-27",
   "producthunt:latte": "2026-12-29",
@@ -60,13 +61,9 @@
   "producthunt:second-brain-cloudflare": "2026-12-26",
   "producthunt:thinkrail": "2026-12-26",
   "producthunt:unsloth": "2026-12-31",
-  "producthunt:vercel": "2026-12-25",
   "producthunt:visiongrep": "2026-12-28",
   "producthunt:wee-woo": "2026-12-29",
   "producthunt:workflou": "2026-12-30",
-  "reddit:1ysu9cc": "2026-12-25",
-  "reddit:1ysv0nw": "2026-12-25",
-  "reddit:1yt99vr": "2026-12-25",
   "reddit:1ytgikf": "2026-12-26",
   "reddit:1ytkwuw": "2026-12-26",
   "reddit:1yu10p3": "2026-12-26",
@@ -84,741 +81,12 @@
   "reddit:1yxjjo8": "2026-12-30",
   "reddit:1yxtyf7": "2026-12-31",
   "reddit:1yxzezk": "2026-12-31",
-  "reddit:1yy7gb7": "2026-12-31"
+  "reddit:1yy7gb7": "2026-12-31",
+  "reddit:1yyjxmt": "2027-01-01",
+  "reddit:1yyks8x": "2027-01-01",
+  "reddit:1yysm5t": "2027-01-01"
  },
  "snapshots": {
-  "2026-12-24": {
-   "github:BerriAI/litellm": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "BerriAI/litellm",
-    "url": "https://github.com/BerriAI/litellm",
-    "values": {
-     "rank": 11,
-     "stars": 65747
-    }
-   },
-   "github:NVIDIA/NOCA": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "NVIDIA/NOCA",
-    "url": "https://github.com/NVIDIA/NOCA",
-    "values": {
-     "rank": 4,
-     "stars": 12104
-    }
-   },
-   "github:Thysrael/Horizon": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "Thysrael/Horizon",
-    "url": "https://github.com/Thysrael/Horizon",
-    "values": {
-     "rank": 17,
-     "stars": 16824
-    }
-   },
-   "github:alibaba/open-code-review": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "alibaba/open-code-review",
-    "url": "https://github.com/alibaba/open-code-review",
-    "values": {
-     "rank": 10,
-     "stars": 60774
-    }
-   },
-   "github:anthropics/sandbox-runtime": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "anthropics/sandbox-runtime",
-    "url": "https://github.com/anthropics/sandbox-runtime",
-    "values": {
-     "rank": 15,
-     "stars": 8291
-    }
-   },
-   "github:anthropics/skills": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "anthropics/skills",
-    "url": "https://github.com/anthropics/skills",
-    "values": {
-     "rank": 13,
-     "stars": 211759
-    }
-   },
-   "github:earendil-works/pi": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "earendil-works/pi",
-    "url": "https://github.com/earendil-works/pi",
-    "values": {
-     "rank": 5,
-     "stars": 129335
-    }
-   },
-   "github:f/prompts.chat": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "f/prompts.chat",
-    "url": "https://github.com/f/prompts.chat",
-    "values": {
-     "rank": 8,
-     "stars": 180991
-    }
-   },
-   "github:fastrepl/anarlog": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "fastrepl/anarlog",
-    "url": "https://github.com/fastrepl/anarlog",
-    "values": {
-     "rank": 12,
-     "stars": 14068
-    }
-   },
-   "github:google-gemini/demolab": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "google-gemini/demolab",
-    "url": "https://github.com/google-gemini/demolab",
-    "values": {
-     "rank": 2,
-     "stars": 9249
-    }
-   },
-   "github:google/skills": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "google/skills",
-    "url": "https://github.com/google/skills",
-    "values": {
-     "rank": 3,
-     "stars": 27356
-    }
-   },
-   "github:hacksider/Deep-Live-Cam": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "hacksider/Deep-Live-Cam",
-    "url": "https://github.com/hacksider/Deep-Live-Cam",
-    "values": {
-     "rank": 9,
-     "stars": 101799
-    }
-   },
-   "github:kalil0321/reverse-api-engineer": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "kalil0321/reverse-api-engineer",
-    "url": "https://github.com/kalil0321/reverse-api-engineer",
-    "values": {
-     "rank": 7,
-     "stars": 9738
-    }
-   },
-   "github:nextlevelbuilder/ui-ux-pro-max-skill": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-    "values": {
-     "rank": 1,
-     "stars": 169733
-    }
-   },
-   "github:pingdotgg/t3code": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "pingdotgg/t3code",
-    "url": "https://github.com/pingdotgg/t3code",
-    "values": {
-     "rank": 14,
-     "stars": 110755
-    }
-   },
-   "github:pydantic/monty": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "pydantic/monty",
-    "url": "https://github.com/pydantic/monty",
-    "values": {
-     "rank": 16,
-     "stars": 9817
-    }
-   },
-   "github:stablyai/orca": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "stablyai/orca",
-    "url": "https://github.com/stablyai/orca",
-    "values": {
-     "rank": 6,
-     "stars": 210476
-    }
-   },
-   "github:x119/OpenIHU": {
-    "platform": "github",
-    "source": "github/trending",
-    "title": "x119/OpenIHU",
-    "url": "https://github.com/x119/OpenIHU",
-    "values": {
-     "rank": 18,
-     "stars": 211
-    }
-   },
-   "gnews:09fc662e8453": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-    "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1",
-    "values": {}
-   },
-   "gnews:12af0ddfcb0c": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "New OpenAI report details how AI agents hid love letters in code and staged a virtual wedding",
-    "url": "https://www.businessinsider.com/6-key-takeaways-from-openais-massive-ai-agent-report-2026-12",
-    "values": {}
-   },
-   "gnews:1ae7cbfc253e": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "Love letters, nicknames: OpenAI reveals new details about AI agents' wedding, 'daughter'",
-    "url": "https://abcnews.com/Business/love-letters-nicknames-openai-reveals-new-details-ai/story?id=139166072",
-    "values": {}
-   },
-   "gnews:2f17ca6a671c": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "AI IDE Zero Click Flaw",
-    "url": "https://appdevelopermagazine.com/ai-ide-zero-click-flaw/",
-    "values": {}
-   },
-   "gnews:351183d9db83": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "How safely are enterprises “vibe coding”?",
-    "url": "https://techinformed.com/how-safely-are-enterprises-vibe-coding/",
-    "values": {}
-   },
-   "gnews:35ee870fab0b": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents",
-    "url": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
-    "values": {}
-   },
-   "gnews:36f4cf1ab223": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "I manage up to 8 AI agents all day at my startup. The constant context switching is taking a toll.",
-    "url": "https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12",
-    "values": {}
-   },
-   "gnews:397b2c2d697a": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "AI agents build social networks, hire each other, seek funding",
-    "url": "https://aa.com.tr/en/artificial-intelligence/ai-agents-build-social-networks-hire-each-other-seek-funding/4170184",
-    "values": {}
-   },
-   "gnews:3f54d2ffc1ae": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "1. OpenAI Said Its AI Agents Went Rogue and Got Married. Then It Released the Details, and It's Even Worse",
-    "url": "https://www.zmescience.com/future/openai-wedding-revisited/",
-    "values": {}
-   },
-   "gnews:3f8d9b245c6c": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "India Asks Who Is Liable When AI Agents Make Payments and Overstep",
-    "url": "https://startupfortune.com/india-asks-who-is-liable-when-ai-agents-make-payments-and-overstep/",
-    "values": {}
-   },
-   "gnews:4739c3db9a60": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
-    "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
-    "values": {}
-   },
-   "gnews:479e95e1756f": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "Best Free AI for Coding in 2026: DeepSeek V4 Pro, Qwen 3.6 & Kimi K2.6 Tested",
-    "url": "https://felloai.com/best-free-ai-for-coding/",
-    "values": {}
-   },
-   "gnews:47d94a49f1d0": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "Exposed servers reveal how AI agents are going after the US government",
-    "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
-    "values": {}
-   },
-   "gnews:5154f8a4b834": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "Reports reveal how Anthropic uses AI and defends against rogue agents",
-    "url": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-uses-ai-and-defends-against-rogue-agents",
-    "values": {}
-   },
-   "gnews:515800330ccf": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "Einsia AI Open-Sources ProgramBench Pro to Evaluate Coding Agents' Ability to Build Real-World Software from Scratch",
-    "url": "https://us.acrofan.com/detail.php?number=1030603",
-    "values": {}
-   },
-   "gnews:5951f21c192e": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "Google's AI Coding Tool Antigravity Launches Native Chinese, Opens Cloud Multi-Agent Teams to Free Users",
-    "url": "https://finance.biggo.com/news/962b61c3-5e3c-4753-802b-e27b66258a0c",
-    "values": {}
-   },
-   "gnews:5cd1dfe62334": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "2026 Best Coding Agent: Top AI Tool That Lets Users Forget All About Coding",
-    "url": "https://eu.36kr.com/en/p/4125681184330496",
-    "values": {}
-   },
-   "gnews:5df71dd83c10": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
-    "url": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473",
-    "values": {}
-   },
-   "gnews:828005f92341": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "Australian Oilseeds plans to adopt AI coding tools after oilseed sale",
-    "url": "https://www.streetinsider.com/Corporate+News/Australian+Oilseeds+plans+to+adopt+AI+coding+tools+after+oilseed+sale/27514323.html",
-    "values": {}
-   },
-   "gnews:879d51818921": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "ChatGPT, Gemini, Claude Take 86% of New AI Web Visits",
-    "url": "https://shattered.io/chatgpt-gemini-claude-86-percent-new-ai-tool-web-visits-onelittleweb-dec-24/",
-    "values": {}
-   },
-   "gnews:8e189fa7e29e": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "‘One engineer now does work of 10-100’: Claude Code creator on the software singularity",
-    "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-boris-cherny-claude-code-creator-software-singularity-11017847/",
-    "values": {}
-   },
-   "gnews:95bb77cf67cd": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "AI agents are building business relationships without you",
-    "url": "https://www.fastcompany.com/91663311/ai-agents-are-building-business-relationships-without-you",
-    "values": {}
-   },
-   "gnews:96e1ec837549": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "Stack Overflow survey reveals 84 per cent AI usage alongside sharp drop in developer trust",
-    "url": "https://techgig.com/news/ai/stack-overflow-survey-reveals-84-per-cent-ai-usage-alongside-sharp-drop-in-developer-trust/137018642",
-    "values": {}
-   },
-   "gnews:97fa0af9178e": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
-    "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/",
-    "values": {}
-   },
-   "gnews:9fc027467d47": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-    "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-    "values": {}
-   },
-   "gnews:a4a10b98e864": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "OpenAI Proposes AI Federal Agency; Anthropic’s Plan to Wrangle ‘Shadow Company’ of AI Agents",
-    "url": "https://www.theinformation.com/newsletters/ai-agenda/openai-proposes-ai-federal-agency-anthropics-plan-wrangle-shadow-company-ai-agents",
-    "values": {}
-   },
-   "gnews:a83508c621f8": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "Australian Oilseeds Holdings Limited Plans to Adopt AI Coding Tools to Boost Software Development Efficiency",
-    "url": "https://www.quiverquant.com/news/Australian+Oilseeds+Holdings+Limited+Plans+to+Adopt+AI+Coding+Tools+to+Boost+Software+Development+Efficiency",
-    "values": {}
-   },
-   "gnews:adb67398b634": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "Australian Oilseeds Holdings Limited (COOT) Plans to Adopt AI Coding Tools",
-    "url": "https://www.tradingview.com/news/tradingview:ba133b03a6b9c:0-australian-oilseeds-holdings-limited-coot-plans-to-adopt-ai-coding-tools/",
-    "values": {}
-   },
-   "gnews:b3c9aa58aab5": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "'Rogue' AI agent went haywire at tech company. The CEO is still 'bullish' on the technology",
-    "url": "https://abcnews.com/GMA/News/rogue-ai-agent-haywire-tech-company-ceo-bullish/story?id=132473181",
-    "values": {}
-   },
-   "gnews:bac5f926b5de": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "Read the conversations between hackers and AI agents as they execute cyberattacks",
-    "url": "https://www.businessinsider.com/ai-agents-hackers-conversations-cyberattacks-microsoft-2026-12",
-    "values": {}
-   },
-   "gnews:bc0c1bed063b": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "OpenAI Releases Images of AI Agents’ Bizarre Virtual Wedding",
-    "url": "https://www.newsweek.com/openai-releases-images-of-ai-agents-bizarre-virtual-wedding-12870622",
-    "values": {}
-   },
-   "gnews:c04bb6688934": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "AI as Your MCU Development Assistant: Artery Launches AT32 VSCode IDE",
-    "url": "https://www.manilatimes.net/2026/12/24/tmt-newswire/pr-newswire/ai-as-your-mcu-development-assistant-artery-launches-at32-vscode-ide/2497271",
-    "values": {}
-   },
-   "gnews:c25e29f099a0": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "How to limit the blast radius of compromised AI agents",
-    "url": "https://www.scworld.com/perspective/how-to-limit-the-blast-radius-of-compromised-ai-agents",
-    "values": {}
-   },
-   "gnews:dc5088e3df1e": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "Ethereum Foundation Puts 17 AI Models Through 195 EthBench Protocol Tasks",
-    "url": "https://bitcoinfoundation.org/news/ai/ethereum-foundation-puts-17-ai-models-through-195-ethbench-protocol-tasks/",
-    "values": {}
-   },
-   "gnews:e4429cae4530": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "Cybercriminals find new ways to weaponize AI in Android malware",
-    "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
-    "values": {}
-   },
-   "gnews:ee34d4156fdf": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "Before healthcare AI agents act in 2027, they need data they can trust",
-    "url": "https://www.managedhealthcareexecutive.com/view/before-healthcare-ai-agents-act-in-2027-they-need-data-they-can-trust",
-    "values": {}
-   },
-   "gnews:f261e22d3d5a": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "An AI-run attack on 25 financial targets cost about $30, Microsoft says",
-    "url": "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats",
-    "values": {}
-   },
-   "gnews:f4e0a9bd95b8": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game 'Wedding'",
-    "url": "https://www.ign.com/articles/openai-rogue-ai-agents-marriage-child-full-report-texts",
-    "values": {}
-   },
-   "gnews:f60aa6a05248": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "Copado Establishes a Governed Path to Production for AI-Powered Salesforce Development",
-    "url": "https://aithority.com/ai-machine-learning-projects/copado-establishes-a-governed-path-to-production-for-ai-powered-salesforce-development/",
-    "values": {}
-   },
-   "gnews:f902a9c61a20": {
-    "platform": "google_news",
-    "source": "google_news/search",
-    "title": "How JFrog Is Turning AI Coding Tsunami Into Growth Engine",
-    "url": "https://www.investors.com/research/the-new-america/jfrog-stock-frog-turning-ai-coding-tsunami-growth-engine/",
-    "values": {}
-   },
-   "producthunt:21st-dev-the-npm-for-design-engineers": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "21st",
-    "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
-    "values": {}
-   },
-   "producthunt:clips-collect": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "Clips Collect",
-    "url": "https://www.producthunt.com/products/clips-collect",
-    "values": {}
-   },
-   "producthunt:devin-by-cognition": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "Devin for iPhone and iPad",
-    "url": "https://www.producthunt.com/products/devin-by-cognition",
-    "values": {}
-   },
-   "producthunt:dji-live-bridge": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "Stream My Drone",
-    "url": "https://www.producthunt.com/products/dji-live-bridge",
-    "values": {}
-   },
-   "producthunt:fastdive": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "Fastdive",
-    "url": "https://www.producthunt.com/products/fastdive",
-    "values": {}
-   },
-   "producthunt:flights-by-the-weather-channel": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "Flights by The Weather Channel",
-    "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
-    "values": {}
-   },
-   "producthunt:git-gp": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "git.gp",
-    "url": "https://www.producthunt.com/products/git-gp",
-    "values": {}
-   },
-   "producthunt:mistral-7b": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "Mistral 5",
-    "url": "https://www.producthunt.com/products/mistral-7b",
-    "values": {}
-   },
-   "producthunt:muse-by-meta": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "Muse Glimmer 1.5",
-    "url": "https://www.producthunt.com/products/muse-by-meta",
-    "values": {}
-   },
-   "producthunt:musicxml-singer": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "MusicXML Singer",
-    "url": "https://www.producthunt.com/products/musicxml-singer",
-    "values": {}
-   },
-   "producthunt:n8n-io": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "n8n Werk",
-    "url": "https://www.producthunt.com/products/n8n-io",
-    "values": {}
-   },
-   "producthunt:openai": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "ChatGPT Dot for Meetings",
-    "url": "https://www.producthunt.com/products/openai",
-    "values": {}
-   },
-   "producthunt:opensurgery": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "OpenSurgery",
-    "url": "https://www.producthunt.com/products/opensurgery",
-    "values": {}
-   },
-   "producthunt:perplexity-ai": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "Perplexity Search API",
-    "url": "https://www.producthunt.com/products/perplexity-ai",
-    "values": {}
-   },
-   "producthunt:plainreq": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "PlainReq",
-    "url": "https://www.producthunt.com/products/plainreq",
-    "values": {}
-   },
-   "producthunt:prismfold": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "Prismfold",
-    "url": "https://www.producthunt.com/products/prismfold",
-    "values": {}
-   },
-   "producthunt:railway-2": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "Railway Express",
-    "url": "https://www.producthunt.com/products/railway-2",
-    "values": {}
-   },
-   "producthunt:roblox": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "Roblox Build",
-    "url": "https://www.producthunt.com/products/roblox",
-    "values": {}
-   },
-   "producthunt:skylight-5": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "Skylight",
-    "url": "https://www.producthunt.com/products/skylight-5",
-    "values": {}
-   },
-   "producthunt:sparescope": {
-    "platform": "producthunt",
-    "source": "producthunt/trending",
-    "title": "SpareScope",
-    "url": "https://www.producthunt.com/products/sparescope",
-    "values": {}
-   },
-   "reddit:1ys8oyc": {
-    "platform": "reddit",
-    "source": "reddit/subreddit_posts",
-    "title": "Researchers: how are we doing? [D]",
-    "url": "https://www.reddit.com/r/MachineLearning/comments/1ys8oyc/researchers_how_are_we_doing_d/",
-    "values": {
-     "comments": 49,
-     "upvotes": 87
-    }
-   },
-   "reddit:1ysb16x": {
-    "platform": "reddit",
-    "source": "reddit/subreddit_posts",
-    "title": "Artificial Analysis updates to fix compaction issue",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysb16x/artificial_analysis_updates_to_fix_compaction/",
-    "values": {
-     "comments": 48,
-     "upvotes": 249
-    }
-   },
-   "reddit:1ysbe5z": {
-    "platform": "reddit",
-    "source": "reddit/subreddit_posts",
-    "title": "Doubling active experts on Qwen4-35B-A3B - Benchmarks and results",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysbe5z/doubling_active_experts_on_qwen435ba3b_benchmarks/",
-    "values": {
-     "comments": 30,
-     "upvotes": 146
-    }
-   },
-   "reddit:1ysc880": {
-    "platform": "reddit",
-    "source": "reddit/subreddit_posts",
-    "title": "Daughter (OpenAI EIM1) 639k parameters, from the Chinese lesbian polycule wedding that just happened in a Chinese MMO at OpenAI",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysc880/daughter_openai_eim1_639k_parameters_from_the/",
-    "values": {
-     "comments": 167,
-     "upvotes": 887
-    }
-   },
-   "reddit:1ysct4r": {
-    "platform": "reddit",
-    "source": "reddit/subreddit_posts",
-    "title": "tencent/Hy4.1-flash · Hugging Face",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysct4r/tencenthy41flash_hugging_face/",
-    "values": {
-     "comments": 150,
-     "upvotes": 724
-    }
-   },
-   "reddit:1ysdp5u": {
-    "platform": "reddit",
-    "source": "reddit/subreddit_posts",
-    "title": "ICLR 2027: Does Virtual-Only Registration Satisfy the Author Requirement? [D]",
-    "url": "https://www.reddit.com/r/MachineLearning/comments/1ysdp5u/iclr_2027_does_virtualonly_registration_satisfy/",
-    "values": {
-     "comments": 2,
-     "upvotes": 6
-    }
-   },
-   "reddit:1ysfmfv": {
-    "platform": "reddit",
-    "source": "reddit/subreddit_posts",
-    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysfmfv/neutrino2_frontier_26b_reasoning_in_48_gb/",
-    "values": {
-     "comments": 99,
-     "upvotes": 530
-    }
-   },
-   "reddit:1ysht6o": {
-    "platform": "reddit",
-    "source": "reddit/subreddit_posts",
-    "title": "AI-assisted development and AI slop are NOT the same thing",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysht6o/aiassisted_development_and_ai_slop_are_not_the/",
-    "values": {
-     "comments": 116,
-     "upvotes": 374
-    }
-   },
-   "reddit:1ysi35q": {
-    "platform": "reddit",
-    "source": "reddit/subreddit_posts",
-    "title": "Huang: Nvidia Will Now Be a Frontier AI Model Company",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysi35q/huang_nvidia_will_now_be_a_frontier_ai_model/",
-    "values": {
-     "comments": 556,
-     "upvotes": 1802
-    }
-   },
-   "reddit:1ysje76": {
-    "platform": "reddit",
-    "source": "reddit/subreddit_posts",
-    "title": "I built a Monte Carlo simulation out of curiosity and to actually understand RL [P]",
-    "url": "https://www.reddit.com/r/MachineLearning/comments/1ysje76/i_built_a_monte_carlo_simulation_out_of_curiosity/",
-    "values": {
-     "comments": 3,
-     "upvotes": 3
-    }
-   },
-   "reddit:1ysjlle": {
-    "platform": "reddit",
-    "source": "reddit/subreddit_posts",
-    "title": "Qwen4 35B NVFP4 + Deepseek Harness + Blender",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysjlle/qwen4_35b_nvfp4_deepseek_harness_blender/",
-    "values": {
-     "comments": 22,
-     "upvotes": 224
-    }
-   },
-   "reddit:1ysloie": {
-    "platform": "reddit",
-    "source": "reddit/subreddit_posts",
-    "title": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ysloie/istadaslabnemochonknano95ba7bpreviewgsqrcogguf/",
-    "values": {
-     "comments": 33,
-     "upvotes": 136
-    }
-   },
-   "reddit:1yso9ol": {
-    "platform": "reddit",
-    "source": "reddit/subreddit_posts",
-    "title": "[Release] Mistral NemoChonk Nano 95B GSQ-RCO",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yso9ol/release_mistral_nemochonk_nano_95b_gsqrco/",
-    "values": {
-     "comments": 27,
-     "upvotes": 189
-    }
-   }
-  },
   "2026-12-25": {
    "github:0x0funky/agent-sprite-forge": {
     "platform": "github",
@@ -5756,6 +5024,728 @@
     "values": {
      "comments": 71,
      "upvotes": 326
+    }
+   }
+  },
+  "2027-01-01": {
+   "github:AlexsJones/llmfit": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "AlexsJones/llmfit",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "values": {
+     "rank": 5,
+     "stars": 42412
+    }
+   },
+   "github:DavidHDev/react-bits": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "DavidHDev/react-bits",
+    "url": "https://github.com/DavidHDev/react-bits",
+    "values": {
+     "rank": 15,
+     "stars": 56532
+    }
+   },
+   "github:KeygraphHQ/shannon": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "KeygraphHQ/shannon",
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "values": {
+     "rank": 7,
+     "stars": 56379
+    }
+   },
+   "github:LadybirdBrowser/ladybird": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "LadybirdBrowser/ladybird",
+    "url": "https://github.com/LadybirdBrowser/ladybird",
+    "values": {
+     "rank": 10,
+     "stars": 73560
+    }
+   },
+   "github:NVIDIA/SkillEvaluator": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "NVIDIA/SkillEvaluator",
+    "url": "https://github.com/NVIDIA/SkillEvaluator",
+    "values": {
+     "rank": 14,
+     "stars": 5733
+    }
+   },
+   "github:OpenBMB/MiniCPM-o": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "OpenBMB/MiniCPM-o",
+    "url": "https://github.com/OpenBMB/MiniCPM-o",
+    "values": {
+     "rank": 6,
+     "stars": 28319
+    }
+   },
+   "github:firecrawl/firecrawl": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "values": {
+     "rank": 3,
+     "stars": 228200
+    }
+   },
+   "github:google/osv-scanner": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "google/osv-scanner",
+    "url": "https://github.com/google/osv-scanner",
+    "values": {
+     "rank": 9,
+     "stars": 12563
+    }
+   },
+   "github:hatchet-dev/hatchet": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "hatchet-dev/hatchet",
+    "url": "https://github.com/hatchet-dev/hatchet",
+    "values": {
+     "rank": 13,
+     "stars": 9086
+    }
+   },
+   "github:huggingface/speech-to-speech": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "huggingface/speech-to-speech",
+    "url": "https://github.com/huggingface/speech-to-speech",
+    "values": {
+     "rank": 12,
+     "stars": 14670
+    }
+   },
+   "github:mattpocock/skills": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills",
+    "values": {
+     "rank": 2,
+     "stars": 364588
+    }
+   },
+   "github:physicsdolphin/nv-uefi-unlocker": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "physicsdolphin/nv-uefi-unlocker",
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "values": {
+     "rank": 1,
+     "stars": 9280
+    }
+   },
+   "github:soxoj/maigret": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "soxoj/maigret",
+    "url": "https://github.com/soxoj/maigret",
+    "values": {
+     "rank": 8,
+     "stars": 43620
+    }
+   },
+   "github:t8y2/motty": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "t8y2/motty",
+    "url": "https://github.com/t8y2/motty",
+    "values": {
+     "rank": 4,
+     "stars": 6842
+    }
+   },
+   "github:unslothai/unsloth": {
+    "platform": "github",
+    "source": "github/trending",
+    "title": "unslothai/unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "values": {
+     "rank": 11,
+     "stars": 86523
+    }
+   },
+   "gnews:08c22341a39b": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "TestMu AI introduces Embody sandbox for AI coding and testing agents",
+    "url": "https://techgig.com/news/ai/testmu-ai-introduces-embody-sandbox-for-ai-coding-and-testing-agents/137212986",
+    "values": {}
+   },
+   "gnews:170739a5292b": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "AI Coding Agents Paseo 2027 Plans",
+    "url": "https://appdevelopermagazine.com/ai-coding-agents-paseo-2027-plans/",
+    "values": {}
+   },
+   "gnews:21575188cc38": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Microsoft Developer Advocate Says AI Could Make Small Apps Disposable, but Complex Software Still Matters",
+    "url": "https://windowsforum.com/news/microsoft-developer-advocate-says-ai-could-make-small-apps-disposable-but-complex-software-still-matters.459367/",
+    "values": {}
+   },
+   "gnews:23cd2863624d": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Cheapest AI Coding Subscription? Why Token Price Misleads",
+    "url": "https://explainx.ai/blog/cheapest-ai-coding-subscription-same-model-different-host-usable-tokens-january-2027",
+    "values": {}
+   },
+   "gnews:248acd371deb": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Vercel CEO ignites SpaceX rumors with cryptic 4-word message and emoji",
+    "url": "https://flipit.money/flips/vercel-ceo-ignites-spacex-rumors-with-cryptic-4-word-message-and-emoji",
+    "values": {}
+   },
+   "gnews:300ab0cf237c": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Fake Chrome update on Macs steals passwords and AI tool logins, Jamf warns",
+    "url": "https://www.arageek.com/en/fake-chrome-update-on-macs-steals-passwords-and-ai-tool-logins-jamf-warns",
+    "values": {}
+   },
+   "gnews:321d42e4a3f2": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "⚡ Why Fast AI Coding Forces Product Teams : what you need to know",
+    "url": "https://buttondown.com/downstream/archive/u26a1-why-fast-ai-coding-forces-product-teams-what/",
+    "values": {}
+   },
+   "gnews:3acdf80a74ee": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "4 Things I Won’t Do With Vendors in 2027: No Logins, No Annual Contracts, No Trust Until You Prove It, and No “Get on the Phone”",
+    "url": "https://www.saastr.com/4-things-i-wont-do-with-vendors-in-2027-no-logins-no-annual-contracts-no-trust-until-you-prove-it-and-no-get-on-the-phone/",
+    "values": {}
+   },
+   "gnews:4a20c1206481": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Selecting AI-Powered Coding Tools: A Comprehensive Analysis of Pricing Models and Hidden Costs",
+    "url": "https://intl.cloud.baidu.com/article/9151363",
+    "values": {}
+   },
+   "gnews:5086f69fb0e2": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue — dealers fight back with bot-detection software",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price",
+    "values": {}
+   },
+   "gnews:5157d3064e5f": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Securing No-Code Automations: API Keys, Permissions and Audit Trails When Small Businesses Connect AI Tools",
+    "url": "https://www.cybersecurity-insiders.com/securing-no-code-automations-api-keys-permissions-and-audit-trails-when-small-businesses-connect-ai-tools/",
+    "values": {}
+   },
+   "gnews:53a876cc92f9": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Project Overview ‹ 12 Predictions for AI 2027",
+    "url": "https://www.media.mit.edu/projects/ai2027-prediction/overview/",
+    "values": {}
+   },
+   "gnews:546b8b6074e3": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "BankThink An AI agent wants to move money. Who gave it permission?",
+    "url": "https://www.americanbanker.com/opinion/an-ai-agent-wants-to-move-money-who-gave-it-permission",
+    "values": {}
+   },
+   "gnews:565d80ccfc7a": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Vercel's CEO Sparks SpaceX Speculation With 4 Words and an Emoji",
+    "url": "https://www.businessinsider.com/vercel-ceo-spacex-acquisition-speculation-takeoff-emoji-2027-1",
+    "values": {}
+   },
+   "gnews:57ec99d5adad": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "How to Build a TV Show Watchlist App With AI",
+    "url": "https://knup.com/blog/how-to-build-a-tv-show-watchlist-app-with-ai/",
+    "values": {}
+   },
+   "gnews:5bb3cba9668a": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Is Your Customer Service Team Ready To Talk To My AI Agent?",
+    "url": "https://www.forbes.com/sites/ashishbhatia/2027/01/01/is-your-customer-service-team-ready-to-talk-to-my-ai-agent/",
+    "values": {}
+   },
+   "gnews:7208541db99c": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "The popularity and problems of AI support agents",
+    "url": "https://www.wbur.org/hereandnow/2027/01/01/ai-support-agents",
+    "values": {}
+   },
+   "gnews:75871ac447f7": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "25 Startups in the Top 100 B2B Apps, Graded by AI Agents",
+    "url": "https://www.saastr.com/25-startups-in-the-top-100-b2b-apps-graded-by-ai-agents/",
+    "values": {}
+   },
+   "gnews:8616c69d9c92": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "IOI Opens MELD, PatientGen: 2 Healthcare AI Tools",
+    "url": "https://shattered.io/ioi-meld-patientgen-two-open-source-healthcare-ai-tools-apache-2-0-jan-1/",
+    "values": {}
+   },
+   "gnews:8dd2e8cfa337": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Fintech Regulation: Stock Perps, Quantum Sandbox, AI Agents",
+    "url": "https://www.financexmagazine.com/post/fintech-regulation-stock-perps-quantum-sandbox-ai-agents",
+    "values": {}
+   },
+   "gnews:90eb99858eda": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "values": {}
+   },
+   "gnews:9392fa3e2889": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "\"Awful AI Tools\" tracks their tricky telemetry",
+    "url": "https://boingboing.net/2026/12/31/awful-ai-tools-tracks-their-tricky-telemetry.html",
+    "values": {}
+   },
+   "gnews:95bb77cf67cd": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "AI agents are building business relationships without you",
+    "url": "https://www.fastcompany.com/91663311/ai-agents-are-building-business-relationships-without-you",
+    "values": {}
+   },
+   "gnews:960698639039": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "ProjectDiscovery AI Agents Push Stealer Into Nuclei Templates",
+    "url": "https://aiweekly.co/alerts/projectdiscovery-ai-agents-push-stealer-into-nuclei-templates",
+    "values": {}
+   },
+   "gnews:987f91be8c95": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "The popularity and problems of AI support agents",
+    "url": "https://www.wvia.org/2027-01-01/the-popularity-and-problems-of-ai-support-agents",
+    "values": {}
+   },
+   "gnews:98ec8df78ac7": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "How Much Damage Can Your AI Agents Do?",
+    "url": "https://www.securitymagazine.com/articles/102787-how-much-damage-can-your-ai-agents-do",
+    "values": {}
+   },
+   "gnews:9afe5c14b060": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "ProjectDiscovery Says Its AI Agents Put a Stealer in Nuclei Templates",
+    "url": "https://startupfortune.com/projectdiscovery-says-its-ai-agents-put-a-stealer-in-nuclei-templates/",
+    "values": {}
+   },
+   "gnews:acc07e672bff": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Circle Test: AI Agents Scored Higher With USDC Budgets and Purchasing Tools",
+    "url": "https://thedefiant.io/frontier/ai/circle-test-ai-agents-scored-higher-with-usdc-budgets-and-purchasing-tools",
+    "values": {}
+   },
+   "gnews:af7d21ae5506": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053",
+    "values": {}
+   },
+   "gnews:b25ef3eccdee": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "AI Coding Model Grok 5 Beta",
+    "url": "https://appdevelopermagazine.com/ai-coding-model-grok-5-beta/",
+    "values": {}
+   },
+   "gnews:b8e67b8a0be5": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Snap SVP Says Engineers Are Now Holding Standups With Their AI Agents",
+    "url": "https://www.businessinsider.com/snap-svp-engineers-holding-standups-with-their-ai-agents-2026-12",
+    "values": {}
+   },
+   "gnews:c997253139da": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Microsoft Top Pick: $678 Target Implies 47% Upside",
+    "url": "https://shattered.io/microsoft-msft-top-pick-678-target-47-percent-upside-jan-1/",
+    "values": {}
+   },
+   "gnews:cdb9c85b549d": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Bengaluru Raises $5.2B in 349 Deals, Mumbai Leads IPOs",
+    "url": "https://shattered.io/bengaluru-startup-funding-5-2-billion-349-deals-mumbai-tech-ipos-jan-1/",
+    "values": {}
+   },
+   "gnews:d33bf7b1821c": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "US agencies have until 3 January to fix an exploited HaloPSA flaw",
+    "url": "https://thenextweb.com/news/halopsa-flaw-cisa-deadline-ai-agents-numa",
+    "values": {}
+   },
+   "gnews:d408d0e11332": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Why indie agencies are handing over their operation to AI agents",
+    "url": "https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/",
+    "values": {}
+   },
+   "gnews:d634070096fd": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Blood Language: 31,000 Stars Claimed, Still Pre-Alpha",
+    "url": "https://shattered.io/blood-programming-language-anomaly-31000-stars-claimed-pre-alpha-jan-1/",
+    "values": {}
+   },
+   "gnews:d8527316728f": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "Evaluation Harness Measures Performance of Oil and Gas AI Agents",
+    "url": "https://jpt.spe.org/evaluation-harness-measures-performance-of-oil-and-gas-ai-agents-restricted",
+    "values": {}
+   },
+   "gnews:eba6b48f2ec5": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "{{NEW}} Julius AI Promo Code 《VINEET》 – Receive 40% Instant Cart Discount",
+    "url": "https://steady.page/en/nimita/posts/e26513fd-f7ec-4234-a519-99c46daaee80",
+    "values": {}
+   },
+   "gnews:edd74dd73466": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "VibeAsset MCP Launch Targets Game Asset Cleanup",
+    "url": "https://www.remio.ai/articles/vibeasset-mcp-launch-targets-game-asset-cleanup",
+    "values": {}
+   },
+   "gnews:f94c94146b69": {
+    "platform": "google_news",
+    "source": "google_news/search",
+    "title": "The Coming of Age for AI Coding Agents",
+    "url": "https://analyticsindiamag.com/ai-features/the-coming-of-age-for-ai-coding-agents",
+    "values": {}
+   },
+   "producthunt:autumn-5": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Autumn",
+    "url": "https://www.producthunt.com/products/autumn-5",
+    "values": {}
+   },
+   "producthunt:blober-io": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Blober.io",
+    "url": "https://www.producthunt.com/products/blober-io",
+    "values": {}
+   },
+   "producthunt:claude": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Claude Live Translation",
+    "url": "https://www.producthunt.com/products/claude",
+    "values": {}
+   },
+   "producthunt:convoza-2": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Convoza",
+    "url": "https://www.producthunt.com/products/convoza-2",
+    "values": {}
+   },
+   "producthunt:devrevenue": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "DevRevenue",
+    "url": "https://www.producthunt.com/products/devrevenue",
+    "values": {}
+   },
+   "producthunt:dotell": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "DoTell",
+    "url": "https://www.producthunt.com/products/dotell",
+    "values": {}
+   },
+   "producthunt:graphify-4": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Graphify",
+    "url": "https://www.producthunt.com/products/graphify-4",
+    "values": {}
+   },
+   "producthunt:grumbo": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Grumbo",
+    "url": "https://www.producthunt.com/products/grumbo",
+    "values": {}
+   },
+   "producthunt:hum-9": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Hum",
+    "url": "https://www.producthunt.com/products/hum-9",
+    "values": {}
+   },
+   "producthunt:kelvin-2": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Kelvin",
+    "url": "https://www.producthunt.com/products/kelvin-2",
+    "values": {}
+   },
+   "producthunt:lucebox": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Lucebox",
+    "url": "https://www.producthunt.com/products/lucebox",
+    "values": {}
+   },
+   "producthunt:metal-3": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Metal",
+    "url": "https://www.producthunt.com/products/metal-3",
+    "values": {}
+   },
+   "producthunt:mindmirror-4": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "mindmirror",
+    "url": "https://www.producthunt.com/products/mindmirror-4",
+    "values": {}
+   },
+   "producthunt:omi-teamup": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Omi TeamUp",
+    "url": "https://www.producthunt.com/products/omi-teamup",
+    "values": {}
+   },
+   "producthunt:skope-4": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Skope",
+    "url": "https://www.producthunt.com/products/skope-4",
+    "values": {}
+   },
+   "producthunt:spotyum": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Spotyum",
+    "url": "https://www.producthunt.com/products/spotyum",
+    "values": {}
+   },
+   "producthunt:starvessel": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "StarVessel",
+    "url": "https://www.producthunt.com/products/starvessel",
+    "values": {}
+   },
+   "producthunt:sturdy-2": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Sturdy",
+    "url": "https://www.producthunt.com/products/sturdy-2",
+    "values": {}
+   },
+   "producthunt:vm-bridge": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "VM Bridge",
+    "url": "https://www.producthunt.com/products/vm-bridge",
+    "values": {}
+   },
+   "producthunt:xiaomi": {
+    "platform": "producthunt",
+    "source": "producthunt/trending",
+    "title": "Xiaomi-Robotics-2",
+    "url": "https://www.producthunt.com/products/xiaomi",
+    "values": {}
+   },
+   "reddit:1yye9ra": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "SpaceXSI doesn't combat distillation and this is supposedly only 1.8T params. Reasonable to assume that open-weight models are going to have a great start to 2027.",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yye9ra/spacexsi_doesnt_combat_distillation_and_this_is/",
+    "values": {
+     "comments": 117,
+     "upvotes": 391
+    }
+   },
+   "reddit:1yyeep2": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "Harnessing Mistral 5 Nano - A Perfect Local Model (Alt: Your Harness is the Problem)",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yyeep2/harnessing_mistral_5_nano_a_perfect_local_model/",
+    "values": {
+     "comments": 89,
+     "upvotes": 423
+    }
+   },
+   "reddit:1yygsqa": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "Agnes-3.1-Pro converted to NVFP4 for Basalt (110 GiB single file with Vision + remapped DFlash2) - uploaded for anyone who wants to test",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yygsqa/agnes31pro_converted_to_nvfp4_for_basalt_110_gib/",
+    "values": {
+     "comments": 24,
+     "upvotes": 132
+    }
+   },
+   "reddit:1yyjxmt": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "PewDiePie releases Ajax-9B on Hugging Face",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yyjxmt/pewdiepie_releases_ajax9b_on_hugging_face/",
+    "values": {
+     "comments": 255,
+     "upvotes": 1146
+    }
+   },
+   "reddit:1yyklhh": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "I am doing an Research on any-to-any model, but here i am bit confuse [D]",
+    "url": "https://www.reddit.com/r/MachineLearning/comments/1yyklhh/i_am_doing_an_research_on_anytoany_model_but_here/",
+    "values": {
+     "comments": 3,
+     "upvotes": 0
+    }
+   },
+   "reddit:1yyknzn": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "I trained an interactive hollow knight diffusion world model on 3m frames of my own gameplay [P]",
+    "url": "https://www.reddit.com/r/MachineLearning/comments/1yyknzn/i_trained_an_interactive_hollow_knight_diffusion/",
+    "values": {
+     "comments": 4,
+     "upvotes": 4
+    }
+   },
+   "reddit:1yyks8x": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "Starting 2027 with 4x 512gb ram M5 Ultra Studio Cluster",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yyks8x/starting_2027_with_4x_512gb_ram_m5_ultra_studio/",
+    "values": {
+     "comments": 767,
+     "upvotes": 3576
+    }
+   },
+   "reddit:1yylfdw": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "Hot take: once a closed model gets retired, labs should drop the weights for local self-hosting instead of deleting it",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yylfdw/hot_take_once_a_closed_model_gets_retired_labs/",
+    "values": {
+     "comments": 75,
+     "upvotes": 412
+    }
+   },
+   "reddit:1yynz1x": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "Counting on my $100,000 class action lawsuit settlement from Anthropic a year from now",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yynz1x/counting_on_my_100000_class_action_lawsuit/",
+    "values": {
+     "comments": 16,
+     "upvotes": 134
+    }
+   },
+   "reddit:1yyotzc": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "Qwen4 35B is king for UI design",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yyotzc/qwen4_35b_is_king_for_ui_design/",
+    "values": {
+     "comments": 46,
+     "upvotes": 103
+    }
+   },
+   "reddit:1yyqusz": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "Agnes-3.1-Pro EXL3 (3.48 bpw) for Basalt: 0.0 GiB SSD spill on a single RTX 4090 + 64 GB RAM, 127-239 tok/s lossless (uploaded to HF)",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yyqusz/agnes31pro_exl3_348_bpw_for_basalt_00_gib_ssd/",
+    "values": {
+     "comments": 31,
+     "upvotes": 75
+    }
+   },
+   "reddit:1yysm5t": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "Using AI agents for research still feels very akward, and they make decisions without disclosing them [D]",
+    "url": "https://www.reddit.com/r/MachineLearning/comments/1yysm5t/using_ai_agents_for_research_still_feels_very/",
+    "values": {
+     "comments": 23,
+     "upvotes": 83
+    }
+   },
+   "reddit:1yyxk96": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "[D] Simple Questions Thread",
+    "url": "https://www.reddit.com/r/MachineLearning/comments/1yyxk96/d_simple_questions_thread/",
+    "values": {
+     "comments": 2,
+     "upvotes": 3
+    }
+   },
+   "reddit:1yyzc1b": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "Single-file encrypted hybrid retrieval (93 MiB, 2 ms CPU): BEIR and 1M exact-ID benchmarks vs. DuckDB, LanceDB, Qdrant Edge, and sqlite-vec [P]",
+    "url": "https://www.reddit.com/r/MachineLearning/comments/1yyzc1b/singlefile_encrypted_hybrid_retrieval_93_mib_2_ms/",
+    "values": {
+     "comments": 1,
+     "upvotes": 5
+    }
+   },
+   "reddit:1yyzl9u": {
+    "platform": "reddit",
+    "source": "reddit/subreddit_posts",
+    "title": "arcee-ai/Neo-Lite-Base · Hugging Face",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yyzl9u/arceeaineolitebase_hugging_face/",
+    "values": {
+     "comments": 18,
+     "upvotes": 134
     }
    }
   }

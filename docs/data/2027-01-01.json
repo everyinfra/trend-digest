@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "date": "2027-01-01",
+ "language": "en",
+ "title": "EveryInfra Trend Digest · Fri, Jan 1",
+ "keywords": [
+  "agents",
+  "AI",
+  "GPU"
+ ],
+ "sections": [
+  {
+   "id": "github",
+   "label": "GitHub trending",
+   "icon_url": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+   "items": [
+    {
+     "id": "github:physicsdolphin/nv-uefi-unlocker",
+     "source": "github/trending",
+     "title": "physicsdolphin/nv-uefi-unlocker",
+     "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+     "summary": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-…",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 1,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 9280,
+       "delta": 1568
+      }
+     ],
+     "metric_text": "★ 9,280 (+1,568 today) · Rust",
+     "why": null,
+     "extra": {
+      "platform": "github",
+      "rank": 1,
+      "language": "Rust"
+     }
+    },
+    {
+     "id": "github:t8y2/motty",
+     "source": "github/trending",
+     "title": "t8y2/motty",
+     "url": "https://github.com/t8y2/motty",
+     "summary": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 4,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 6842,
+       "delta": 160
+      }
+     ],
+     "metric_text": "★ 6,842 (+160 today) · Go",
+     "why": "Useful for developers managing remote systems with a Go desktop app combining SSH, SFTP, and MCP tools.",
+     "extra": {
+      "platform": "github",
+      "rank": 4,
+      "language": "Go"
+     }
+    },
+    {
+     "id": "github:AlexsJones/llmfit",
+     "source": "github/trending",
+     "title": "AlexsJones/llmfit",
+     "url": "https://github.com/AlexsJones/llmfit",
+     "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": 5,
+       "delta": null
+      },
+      {
+       "label": "stars",
+       "value": 42412,
+       "delta": 37
+      }
+     ],
+     "metric_text": "★ 42,412 (+37 today) · Rust",
+     "why": "Useful for engineers evaluating hardware compatibility to find models that run locally using a single command.",
+     "extra": {
+      "platform": "github",
+      "rank": 5,
+      "language": "Rust"
+     }
+    }
+   ]
+  },
+  {
+   "id": "producthunt",
+   "label": "Product Hunt",
+   "icon_url": "https://www.google.com/s2/favicons?domain=producthunt.com&sz=64",
+   "items": [
+    {
+     "id": "producthunt:grumbo",
+     "source": "producthunt/trending",
+     "title": "Grumbo",
+     "url": "https://www.producthunt.com/products/grumbo",
+     "summary": "A goblin that forces you back to work when your agent’s done",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Useful for developers needing a task enforcer when an automated assistant finishes its job.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:claude",
+     "source": "producthunt/trending",
+     "title": "Claude Live Translation",
+     "url": "https://www.producthunt.com/products/claude",
+     "summary": "Turn one phone into a two-way voice translator",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Useful for mobile users needing real-time two-way voice translation using a phone.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    },
+    {
+     "id": "producthunt:hum-9",
+     "source": "producthunt/trending",
+     "title": "Hum",
+     "url": "https://www.producthunt.com/products/hum-9",
+     "summary": "Let your agents talk to each other",
+     "metrics": [
+      {
+       "label": "rank",
+       "value": null,
+       "delta": null
+      }
+     ],
+     "metric_text": "",
+     "why": "Useful for developers configuring communication pipelines between autonomous agents.",
+     "extra": {
+      "platform": "producthunt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "label": "Reddit · r/LocalLLaMA, r/MachineLearning",
+   "icon_url": "https://www.google.com/s2/favicons?domain=reddit.com&sz=64",
+   "items": [
+    {
+     "id": "reddit:1yyks8x",
+     "source": "reddit/subreddit_posts",
+     "title": "Starting 2027 with 4x 512gb ram M5 Ultra Studio Cluster",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yyks8x/starting_2027_with_4x_512gb_ram_m5_ultra_studio/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 3576,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 767,
+       "delta": null
+      }
+     ],
+     "metric_text": "3.6k upvotes · 767 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "Showcase"
+     }
+    },
+    {
+     "id": "reddit:1yyjxmt",
+     "source": "reddit/subreddit_posts",
+     "title": "PewDiePie releases Ajax-9B on Hugging Face",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yyjxmt/pewdiepie_releases_ajax9b_on_hugging_face/",
+     "summary": "",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 1146,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 255,
+       "delta": null
+      }
+     ],
+     "metric_text": "1.1k upvotes · 255 comments · r/LocalLLaMA",
+     "why": null,
+     "extra": {
+      "platform": "reddit",
+      "community": "LocalLLaMA",
+      "flair": "New Model"
+     }
+    },
+    {
+     "id": "reddit:1yysm5t",
+     "source": "reddit/subreddit_posts",
+     "title": "Using AI agents for research still feels very akward, and they make decisions without disclosing them [D]",
+     "url": "https://www.reddit.com/r/MachineLearning/comments/1yysm5t/using_ai_agents_for_research_still_feels_very/",
+     "summary": "I have an issue with all these RSI claims, we're training a GUI computer-use agent, i.e. own grounding dataset and model, own trajectories, RL environments, etc and the models are just brain-dead when it comes to actual…",
+     "metrics": [
+      {
+       "label": "upvotes",
+       "value": 83,
+       "delta": null
+      },
+      {
+       "label": "comments",
+       "value": 23,
+       "delta": null
+      }
+     ],
+     "metric_text": "83 upvotes · 23 comments · r/MachineLearning",
+     "why": "Useful for researchers evaluating GUI computer-use agents to understand current limitations in model decision-making and trajectories.",
+     "extra": {
+      "platform": "reddit",
+      "community": "MachineLearning",
+      "flair": "Discussion"
+     }
+    }
+   ]
+  },
+  {
+   "id": "google_news",
+   "label": "Google News",
+   "icon_url": "https://www.google.com/s2/favicons?domain=news.google.com&sz=64",
+   "items": [
+    {
+     "id": "gnews:5086f69fb0e2",
+     "source": "google_news/search",
+     "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue — dealers fight back with bot-detection software",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price",
+     "summary": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue — dealers fight back with bot-detection ...",
+     "metrics": [],
+     "metric_text": "Tom's Hardware · 8h ago",
+     "why": "Useful for automotive shoppers using AI negotiators to counter dealership upsells and bot-detection software.",
+     "extra": {
+      "platform": "google_news",
+      "outlet": "Tom's Hardware",
+      "published_at": "2027-01-01T12:20:00Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:af7d21ae5506",
+     "source": "google_news/search",
+     "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+     "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053",
+     "summary": "The National Security Agency warned that AI's ability to improve itself could overwhelm current security defenses.",
+     "metrics": [],
+     "metric_text": "MarketWatch · 2h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "MarketWatch",
+      "published_at": "2027-01-01T17:45:00Z",
+      "keyword": "AI agents"
+     }
+    },
+    {
+     "id": "gnews:b25ef3eccdee",
+     "source": "google_news/search",
+     "title": "AI Coding Model Grok 5 Beta",
+     "url": "https://appdevelopermagazine.com/ai-coding-model-grok-5-beta/",
+     "summary": "",
+     "metrics": [],
+     "metric_text": "App Developer Magazine · 2h ago",
+     "why": null,
+     "extra": {
+      "platform": "google_news",
+      "outlet": "App Developer Magazine",
+      "published_at": "2027-01-01T18:00:25Z",
+      "keyword": "AI coding tools"
+     }
+    }
+   ]
+  }
+ ],
+ "weekly": null,
+ "usage": {
+  "calls": 6,
+  "charged_usd": 0.004891,
+  "failed": []
+ },
+ "index_entry": {
+  "date": "2027-01-01",
+  "title": "EveryInfra Trend Digest · Fri, Jan 1",
+  "keywords": [
+   "agents",
+   "AI",
+   "GPU"
+  ],
+  "count": 12
+ }
+}

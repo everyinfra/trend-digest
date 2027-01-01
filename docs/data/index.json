@@ -1,5 +1,16 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "EveryInfra Trend Digest · Fri, Jan 1",
+  "keywords": [
+   "agents",
+   "AI",
+   "GPU"
+  ],
+  "count": 12,
+  "repository": "everyinfra/trend-digest"
+ },
+ {
   "date": "2026-12-31",
   "title": "EveryInfra Trend Digest · Thu, Dec 31",
   "keywords": [
